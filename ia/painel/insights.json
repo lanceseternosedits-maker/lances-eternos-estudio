@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-11-28 07:46",
+ "em": "2026-11-28 19:47",
  "leitura": "metricool_2026-11-28.json",
- "resumo": "Leitura de 28/11 manhã: 9 dias sem post (último Reel 19/11 19:32); os 7 Reels da janela seguem parados (mediana 290, máximo 343), só o GTA/PS5 subiu 1 view. Sem post novo não há aprendizado novo; a fila caiu de 15 para 9 vídeos aguardando aprovação e o plano de recuperação acaba em 01/12.",
+ "resumo": "Leitura de 28/11 noite: nada mudou desde a manhã — os 7 Reels e os 7 TikToks da janela têm exatamente os mesmos números (mediana 290 no IG, 50 no TikTok) e o último post segue sendo de 19/11 19:32, já são 9 dias parados. Sem post novo não há aprendizado novo; há 15 vídeos com status 'aguardando aprovação' em posts/ e o plano de recuperação acaba em 01/12.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "9 dias sem post; janela está esvaziando",
-   "evidencia": "Último Reel no Metricool: 19/11 19:32. Desde a leitura de 27/11 19:42 só mudou o GTA/PS5 (276 → 277 views). A janela de 14 dias já perdeu os Reels de 13/11; na pasta posts/ há 9 vídeos em 'vídeo aguardando aprovação' (eram 15).",
-   "acao": "Vitor: aprovar hoje (sáb 28/11) os melhores com marca grande e agendar 13:00 e 19:30; se nada sair até 01/12, a janela do painel fica quase vazia e o plano de recuperação termina sem dado."
+   "titulo": "9 dias sem post; leitura da noite idêntica à da manhã",
+   "evidencia": "Último Reel no Metricool: 19/11 19:32. Entre a leitura de 28/11 07:43 e a de 19:45 nenhum número mudou (IG e TikTok). Em posts/ há 15 vídeos com status 'vídeo aguardando aprovação' no meta.json.",
+   "acao": "Vitor: aprovar no domingo (29/11) os melhores com marca grande e agendar 13:00 e 19:30; se nada sair até 01/12, a janela de 14 dias fica só com 4 Reels e o plano de recuperação termina sem dado."
   },
   {
    "tipo": "fazer_mais",
