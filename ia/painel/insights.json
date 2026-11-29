@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-11-29 07:46",
+ "em": "2026-11-29 19:42",
  "leitura": "metricool_2026-11-29.json",
- "resumo": "Leitura de 29/11 manhã: 10 dias sem post (último Reel 19/11 19:32) e o VOO (343, o melhor de 14/11) saiu da janela de 14 dias, que agora tem só 6 Reels (mediana 284 no IG, 29,5 no TikTok); desde ontem só a TV mudou (+1 view). Sem post novo não há aprendizado novo: o gargalo são os 15 vídeos 'aguardando aprovação' em posts/, e o plano de recuperação termina em 01/12.",
+ "resumo": "Leitura de 29/11 noite: nenhum número mudou desde a manhã (6 Reels na janela, mediana 284 no IG e 29,5 no TikTok) e já são 10 dias sem post (último 19/11 19:32). Sem post novo não há aprendizado novo: o gargalo segue nos 15 vídeos 'aguardando aprovação', e o plano de recuperação termina em 01/12.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "10 dias sem post; janela encolheu para 6 Reels",
-   "evidencia": "Último Reel: 19/11 19:32. VOO (343 views) saiu da janela; restam TV 327, NVIDIA 297, GAME 290, GTA/PS5 277, JOGOS 49, MARKETING 30. Entre 28/11 19:45 e 29/11 07:43 só a TV mudou (326→327). Em posts/ há 15 vídeos com 'vídeo aguardando aprovação'.",
-   "acao": "Vitor: aprovar hoje (domingo 29/11) os melhores e agendar 13:00 e 19:30; até 03/12 a janela fica com menos de 3 Reels e a leitura perde valor."
+   "titulo": "10 dias sem post; nada mudou desde a manhã",
+   "evidencia": "Último Reel: 19/11 19:32. Entre 29/11 07:43 e 19:40 os 6 Reels ficaram idênticos: TV 327, NVIDIA 297, GAME 290, GTA/PS5 277, JOGOS 49, MARKETING 30; TikTok igual (GAME 81, TELA 56, NVIDIA 50). Em posts/ seguem 15 vídeos com 'vídeo aguardando aprovação'.",
+   "acao": "Vitor: aprovar e agendar os melhores para segunda 30/11 (06:00 e 12:00); até 03/12 a janela de 14 dias fica com menos de 3 Reels e a leitura perde valor."
   },
   {
    "tipo": "fazer_mais",
