@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-11-30 19:46",
- "leitura": "metricool_2026-11-30.json",
- "resumo": "Leitura de 30/11 noite: números idênticos aos da manhã (mediana 284 IG, 29,5 TikTok) e 11 dias sem post (último 19/11 19:32). Sem post novo não há aprendizado novo; os 15 vídeos 'aguardando aprovação' seguem parados e o plano de recuperação vence amanhã, 01/12.",
+ "em": "2026-12-01 07:44",
+ "leitura": "metricool_2026-12-01.json",
+ "resumo": "Leitura de 01/12 manhã: 12 dias sem post (último 19/11 19:32) e a janela de 14 dias caiu para 4 Reels (mediana 164; TV e NVIDIA de 16/11 saíram). O plano de recuperação vence hoje sem nada novo para medir; 13 vídeos seguem 'aguardando aprovação'.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "11 dias sem post; janela de 14 dias esvaziando",
-   "evidencia": "Último Reel: 19/11 19:32. De 30/11 07:41 para 19:44 nada mudou em nenhum dos 6 Reels (TV 328, NVIDIA 297, GAME 290, GTA/PS5 278, JOGOS 49, MARKETING 32) nem no TikTok. Em posts/ seguem 15 vídeos 'aguardando aprovação'. Em 03/12 os primeiros (16/11) saem da janela.",
-   "acao": "Vitor: aprovar e agendar 2–4 dos prontos para amanhã, 01/12 (12:00 e 19:30); o plano de recuperação vence nesse dia sem nenhum post novo para medir."
+   "titulo": "12 dias sem post; janela com só 4 Reels",
+   "evidencia": "Último Reel: 19/11 19:32. Desde 30/11 19:44 só mudou +1 view em MARKETING (33) e JOGOS (50); GAME 290 e GTA/PS5 278 iguais. TV (328) e NVIDIA (297) saíram da janela. Em posts/: 13 vídeos 'aguardando aprovação'.",
+   "acao": "Vitor: aprovar e agendar 2–4 dos prontos já hoje (12:00 e 19:30). Sem post até 03/12 a janela fica vazia e o analista não terá o que medir."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Marca grande + 'o que a X não queria' vai primeiro na fila",
-   "evidencia": "Leituras anteriores: APPLE 1.940 views, 38 salvos, 23 comentários; COPIA 660. Nenhum dos 6 Reels atuais (sem marca grande + polêmica legal) passou de 327.",
-   "acao": "Começar pelos prontos com marca: 'A Microsoft não queria esses 5 programas grátis no seu Windows' e '5 projetos grátis que substituem apps do Google'; depois 'O Windows esconde 5 programas' e GTA 6/Nvidia."
+   "titulo": "Marca grande + 'o que a X não queria' primeiro na fila",
+   "evidencia": "Leituras anteriores: APPLE 1.940 views, 38 salvos, 23 comentários; COPIA 660. Nenhum Reel sem marca grande + polêmica legal passou de 330 desde 14/11.",
+   "acao": "Começar pelos prontos com marca: Nvidia 'não queria' (26/11), Google e Spotify 'não queria'; depois 'fãs refizeram 5 jogos'."
   },
   {
    "tipo": "corrigir",
    "titulo": "Noite segue fraca",
-   "evidencia": "Manhã (09h): TV 327, GAME 290, GTA/PS5 277 (salvos só de manhã: TV 5, GAME 3). Noite (19h30): NVIDIA 297, JOGOS 49, MARKETING 30, todos com 0 salvos.",
-   "acao": "O vídeo mais forte vai às 13:00 (fim de semana) / 12:00 (dia útil); o mais fraco às 19:30."
+   "evidencia": "Manhã (09h): GAME 290 (3 salvos), GTA/PS5 278. Noite (19h30): JOGOS 50, MARKETING 33, ambos com 0 salvos.",
+   "acao": "O vídeo mais forte vai às 12:00 (dia útil); o mais fraco às 19:30."
   },
   {
    "tipo": "testar",
    "titulo": "Gancho quente sem lista útil não vira salvar",
-   "evidencia": "GTA/PS5: 63,4% passam dos 3 s (o melhor), 277 views e 0 salvos. Mediana do gancho 44,5%, retenção média 17% do vídeo; quem salva é lista útil (TV 1,8% do alcance, GAME 1,1%).",
+   "evidencia": "GTA/PS5: 63,1% passam dos 3 s (o melhor da janela), 278 views e 0 salvos. Mediana do gancho 41,3%, retenção média 16% do vídeo; só GAME (lista útil) teve salvos (1,1% do alcance).",
    "acao": "Marca/jogo no 1º quadro, lista de 5 legível na tela + 'salva' na fala; CTA na nº 3."
   },
   {
    "tipo": "alerta",
-   "titulo": "Vídeos de 37–48 s seguem abaixo de 330",
-   "evidencia": "TV 44 s (327), NVIDIA 48 s (297), GAME 37 s (290), GTA/PS5 37 s (277): 17–28% assistido. O de 29 s (VOO, 343) era o maior antes de sair da janela.",
+   "titulo": "Vídeos de 36–41 s seguem abaixo de 300",
+   "evidencia": "GAME 37 s (290), GTA/PS5 37 s (278), JOGOS 41 s (50), MARKETING 36 s (33): tempo médio de 4,3–7,7 s. O de 29 s (VOO, 343) era o maior do período antes de sair da janela.",
    "acao": "Na aprovação, priorizar os de 25–32 s; acima de 35 s, cortar texto antes de agendar."
   },
   {
    "tipo": "alerta",
    "titulo": "TikTok parado e sem tração",
-   "evidencia": "6 vídeos na janela, mediana 29,5 views (GAME 81, TV 56, NVIDIA 50; os de 19/11 ficaram com 7 e 9); 1 comentário e 0 envios no total.",
-   "acao": "Manter o TikTok como espelho, sem esforço extra, até o Instagram voltar a postar."
+   "evidencia": "4 vídeos na janela, mediana 8 views (GAME 81, GTA/PS5 9, MARKETING 7, JOGOS 3); 1 comentário e 0 envios no total.",
+   "acao": "Manter o TikTok como espelho do Instagram, sem esforço extra, até o Instagram voltar a postar."
   }
  ]
 }

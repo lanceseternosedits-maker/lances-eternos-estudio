@@ -1,72 +1,24 @@
 {
- "gerado_em": "2026-11-30 19:44",
- "leitura": "metricool_2026-11-30.json",
- "lido_em": "2026-11-30 19:44",
+ "gerado_em": "2026-12-01 07:39",
+ "leitura": "metricool_2026-12-01.json",
+ "lido_em": "2026-12-01 07:42",
  "periodo": [
-  "2026-11-16",
-  "2026-11-30"
+  "2026-11-17",
+  "2026-12-01"
  ],
  "totais": {
-  "reels_medidos": 6,
-  "views_ig": 1274,
-  "alcance_ig": 1131,
-  "salvamentos": 8,
+  "reels_medidos": 4,
+  "views_ig": 651,
+  "alcance_ig": 594,
+  "salvamentos": 3,
   "envios": 0,
-  "comentarios": 15,
-  "mediana_views_ig": 284,
-  "views_tiktok_video": 206,
-  "mediana_tiktok_video": 29.5,
+  "comentarios": 11,
+  "mediana_views_ig": 164,
+  "views_tiktok_video": 100,
+  "mediana_tiktok_video": 8.0,
   "mediana_tiktok_fotos": null
  },
  "reels": [
-  {
-   "pasta": "2026-11-16-tv-sem-propaganda-lg-samsung",
-   "titulo": "TV sem propaganda",
-   "url": "https://www.instagram.com/reel/Dfy_hiiEjVe/",
-   "quando": "2026-11-16 06:06",
-   "faixa": "manhã (6–11h)",
-   "categoria": "novidade",
-   "formato": "mascote no palco (formato 1)",
-   "views": 328,
-   "alcance": 285,
-   "curtidas": 4,
-   "comentarios": 3,
-   "salvamentos": 5,
-   "envios": 0,
-   "tempo_medio_s": 7.097,
-   "duracao_s": 44.2,
-   "assistido_pct": 16.1,
-   "passou_3s_pct": 44.9,
-   "salvar_pct": 1.8,
-   "enviar_pct": 0.0,
-   "comentar_pct": 1.1,
-   "tiktok_views": 56,
-   "vs_mediana": 1.2
-  },
-  {
-   "pasta": "2026-11-16-nvidia-perdeu-o-chefe",
-   "titulo": "Nvidia perdeu o chefe",
-   "url": "https://www.instagram.com/reel/Df0buzojYkD/",
-   "quando": "2026-11-16 19:32",
-   "faixa": "noite (18h+)",
-   "categoria": "novidade",
-   "formato": "mascote no palco (formato 1)",
-   "views": 297,
-   "alcance": 253,
-   "curtidas": 3,
-   "comentarios": 1,
-   "salvamentos": 0,
-   "envios": 0,
-   "tempo_medio_s": 13.41,
-   "duracao_s": 47.7,
-   "assistido_pct": 28.1,
-   "passou_3s_pct": 48.0,
-   "salvar_pct": 0.0,
-   "enviar_pct": 0.0,
-   "comentar_pct": 0.4,
-   "tiktok_views": 50,
-   "vs_mediana": 1.0
-  },
   {
    "pasta": "2026-11-15-estudio-de-games-no-claude",
    "titulo": "Estúdio de games no Claude",
@@ -76,7 +28,7 @@
    "categoria": "novidade",
    "formato": "mascote no palco (formato 1)",
    "views": 290,
-   "alcance": 263,
+   "alcance": 264,
    "curtidas": 5,
    "comentarios": 5,
    "salvamentos": 3,
@@ -89,7 +41,7 @@
    "enviar_pct": 0.0,
    "comentar_pct": 1.9,
    "tiktok_views": 81,
-   "vs_mediana": 1.0
+   "vs_mediana": 1.8
   },
   {
    "pasta": "2026-11-19-ps5-grava-seu-gta-6",
@@ -113,7 +65,7 @@
    "enviar_pct": 0.0,
    "comentar_pct": 0.4,
    "tiktok_views": 9,
-   "vs_mediana": 1.0
+   "vs_mediana": 1.7
   },
   {
    "pasta": "2026-11-17-jogos-no-celular-e-no-mac",
@@ -123,21 +75,21 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "mascote no palco (formato 1)",
-   "views": 49,
+   "views": 50,
    "alcance": 41,
    "curtidas": 3,
    "comentarios": 4,
    "salvamentos": 0,
    "envios": 0,
-   "tempo_medio_s": 6.272,
+   "tempo_medio_s": 6.151,
    "duracao_s": 41.5,
-   "assistido_pct": 15.1,
-   "passou_3s_pct": 31.0,
+   "assistido_pct": 14.8,
+   "passou_3s_pct": 30.2,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
    "comentar_pct": 9.8,
    "tiktok_views": 3,
-   "vs_mediana": 0.2
+   "vs_mediana": 0.3
   },
   {
    "pasta": "2026-11-15-agencia-de-marketing-no-claude",
@@ -147,70 +99,69 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "mascote no palco (formato 1)",
-   "views": 32,
+   "views": 33,
    "alcance": 31,
    "curtidas": 2,
    "comentarios": 1,
    "salvamentos": 0,
    "envios": 0,
-   "tempo_medio_s": 4.213,
+   "tempo_medio_s": 4.339,
    "duracao_s": 36.0,
-   "assistido_pct": 11.7,
-   "passou_3s_pct": 36.7,
+   "assistido_pct": 12.1,
+   "passou_3s_pct": 38.7,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
    "comentar_pct": 3.2,
    "tiktok_views": 7,
-   "vs_mediana": 0.1
+   "vs_mediana": 0.2
   }
  ],
  "por_formato": [
-  {
-   "nome": "mascote no palco (formato 1)",
-   "n": 5,
-   "mediana_views": 290,
-   "salvar_pct": 0.0,
-   "passou_3s_pct": 43.8
-  },
   {
    "nome": "contagem (formato 3)",
    "n": 1,
    "mediana_views": 278,
    "salvar_pct": 0.0,
    "passou_3s_pct": 63.1
+  },
+  {
+   "nome": "mascote no palco (formato 1)",
+   "n": 3,
+   "mediana_views": 50,
+   "salvar_pct": 0.0,
+   "passou_3s_pct": 38.7
   }
  ],
  "por_categoria": [
   {
    "nome": "novidade",
-   "n": 6,
-   "mediana_views": 284,
+   "n": 4,
+   "mediana_views": 164,
    "salvar_pct": 0.0,
-   "passou_3s_pct": 44.349999999999994
+   "passou_3s_pct": 41.25
   }
  ],
  "por_faixa": [
   {
    "nome": "manhã (6–11h)",
-   "n": 3,
-   "mediana_views": 290,
-   "salvar_pct": 1.1,
-   "passou_3s_pct": 44.9
+   "n": 2,
+   "mediana_views": 284,
+   "salvar_pct": 0.55,
+   "passou_3s_pct": 53.45
   },
   {
    "nome": "noite (18h+)",
-   "n": 3,
-   "mediana_views": 49,
+   "n": 2,
+   "mediana_views": 42,
    "salvar_pct": 0.0,
-   "passou_3s_pct": 36.7
+   "passou_3s_pct": 34.45
   }
  ],
  "insights_auto": [
-  "Formato campeão: mascote no palco (formato 1) (mediana 290 views em 5 Reels), 1,0× o 2º (contagem (formato 3)).",
-  "Melhor Reel: TV sem propaganda com 328 views (1,2× a mediana); salvamento 1,8% e envio 0,0% do alcance.",
-  "Gancho: só 44,349999999999994% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
-  "Retenção: quem fica assiste em média 17% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
-  "TikTok travado: mediana de 29,5 views por vídeo contra 284 no Instagram."
+  "Melhor Reel: Estúdio de games no Claude com 290 views (1,8× a mediana); salvamento 1,1% e envio 0,0% do alcance.",
+  "Gancho: só 41,25% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
+  "Retenção: quem fica assiste em média 16% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
+  "TikTok travado: mediana de 8,0 views por vídeo contra 164 no Instagram."
  ],
  "semana_x_semana": {
   "semanas": [
@@ -237,7 +188,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 24.7,
+    "idade_mediana_dias": 25.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -289,7 +240,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 20.4,
+    "idade_mediana_dias": 20.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -332,12 +283,12 @@
     "dias": 5,
     "reels": 6,
     "reels_por_dia": 1.2,
-    "views": 1274,
+    "views": 1276,
     "views_por_dia": 255,
     "mediana_views": 284,
-    "media_views": 212,
+    "media_views": 213,
     "acima_1000": 0,
-    "alcance": 1131,
+    "alcance": 1132,
     "salvamentos": 8,
     "envios": 0,
     "comentarios": 15,
@@ -345,7 +296,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 12.8,
+    "idade_mediana_dias": 13.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -453,8 +404,8 @@
    {
     "data": "2026-11-17",
     "reels": 1,
-    "views": 49,
-    "mediana": 49
+    "views": 50,
+    "mediana": 50
    },
    {
     "data": "2026-11-18",
@@ -465,8 +416,8 @@
    {
     "data": "2026-11-19",
     "reels": 2,
-    "views": 310,
-    "mediana": 155
+    "views": 311,
+    "mediana": 156
    }
   ]
  },
@@ -494,18 +445,6 @@
    "views": 3,
    "foto": false,
    "pasta": "2026-11-17-jogos-no-celular-e-no-mac"
-  },
-  {
-   "titulo": "Nvidia perdeu o chefe",
-   "views": 50,
-   "foto": false,
-   "pasta": "2026-11-16-nvidia-perdeu-o-chefe"
-  },
-  {
-   "titulo": "TV sem propaganda",
-   "views": 56,
-   "foto": false,
-   "pasta": "2026-11-16-tv-sem-propaganda-lg-samsung"
   }
  ]
 }
