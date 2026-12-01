@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-01 07:44",
+ "em": "2026-12-01 19:43",
  "leitura": "metricool_2026-12-01.json",
- "resumo": "Leitura de 01/12 manhã: 12 dias sem post (último 19/11 19:32) e a janela de 14 dias caiu para 4 Reels (mediana 164; TV e NVIDIA de 16/11 saíram). O plano de recuperação vence hoje sem nada novo para medir; 13 vídeos seguem 'aguardando aprovação'.",
+ "resumo": "Leitura de 01/12 noite: nada mudou desde a manhã (mesmos 4 Reels, mesmos números; último post 19/11 19:32, 12 dias parados). O plano de recuperação venceu hoje sem dado novo, e agora são 15 vídeos 'aguardando aprovação' (eram 13) e nenhum agendado.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "12 dias sem post; janela com só 4 Reels",
-   "evidencia": "Último Reel: 19/11 19:32. Desde 30/11 19:44 só mudou +1 view em MARKETING (33) e JOGOS (50); GAME 290 e GTA/PS5 278 iguais. TV (328) e NVIDIA (297) saíram da janela. Em posts/: 13 vídeos 'aguardando aprovação'.",
-   "acao": "Vitor: aprovar e agendar 2–4 dos prontos já hoje (12:00 e 19:30). Sem post até 03/12 a janela fica vazia e o analista não terá o que medir."
+   "titulo": "12 dias sem post; nada agendado",
+   "evidencia": "Último Reel: 19/11 19:32. Entre 07:42 e 19:41 de hoje nenhum número mudou (GAME 290, GTA/PS5 278, JOGOS 50, MARKETING 33). Em posts/: 15 vídeos 'aguardando aprovação' (+2 desde a manhã) e 0 agendados.",
+   "acao": "Vitor: aprovar e agendar 2–3 dos prontos para amanhã (02/12: 06:00, 12:00, 19:30). Sem post até 03/12 a janela de 14 dias fica vazia e o analista não terá o que medir."
   },
   {
    "tipo": "fazer_mais",
