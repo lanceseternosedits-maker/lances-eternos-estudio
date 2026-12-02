@@ -1,0 +1,111 @@
+{
+ "lido_em": "2026-12-02 07:43",
+ "periodo": [
+  "2026-11-18",
+  "2026-12-02"
+ ],
+ "instagram_campos": [
+  "data_utc",
+  "url",
+  "views",
+  "alcance",
+  "curtidas",
+  "comentarios",
+  "salvamentos",
+  "envios",
+  "tempo_medio_s",
+  "taxa_3s",
+  "titulo",
+  "pasta"
+ ],
+ "instagram": [
+  [
+   "20261119223237",
+   "https://www.instagram.com/reel/Df8KH2IAlO2/",
+   33,
+   33,
+   2,
+   1,
+   0,
+   0,
+   4.339,
+   38.7,
+   "Agência de marketing no Claude",
+   "2026-11-15-agencia-de-marketing-no-claude"
+  ],
+  [
+   "20261119090647",
+   "https://www.instagram.com/reel/Df6t5eLmfAm/",
+   280,
+   260,
+   9,
+   1,
+   0,
+   0,
+   7.805,
+   63.4,
+   "PS5 grava seu GTA 6",
+   "2026-11-19-ps5-grava-seu-gta-6"
+  ],
+  [
+   "20261118090604",
+   "https://www.instagram.com/reel/Df4JG1xgu70/",
+   290,
+   264,
+   5,
+   5,
+   3,
+   0,
+   6.343,
+   43.8,
+   "Estúdio de games no Claude",
+   "2026-11-15-estudio-de-games-no-claude"
+  ]
+ ],
+ "tiktok_campos": [
+  "data_utc",
+  "url",
+  "duracao_s",
+  "views",
+  "curtidas",
+  "comentarios",
+  "envios",
+  "titulo",
+  "pasta"
+ ],
+ "tiktok": [
+  [
+   "20261119223054",
+   "https://www.tiktok.com/@lanceseternoss/video/7710013692443626765",
+   36,
+   7,
+   0,
+   0,
+   0,
+   "Agência de marketing no Claude",
+   "2026-11-15-agencia-de-marketing-no-claude"
+  ],
+  [
+   "20261119090537",
+   "https://www.tiktok.com/@lanceseternoss/video/7709805848532372749",
+   36,
+   9,
+   0,
+   0,
+   0,
+   "PS5 grava seu GTA 6",
+   "2026-11-19-ps5-grava-seu-gta-6"
+  ],
+  [
+   "20261118090203",
+   "https://www.tiktok.com/@lanceseternoss/video/7709434009381637390",
+   37,
+   81,
+   0,
+   0,
+   0,
+   "Estúdio de games no Claude",
+   "2026-11-15-estudio-de-games-no-claude"
+  ]
+ ]
+}

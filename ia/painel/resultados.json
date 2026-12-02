@@ -1,21 +1,21 @@
 {
- "gerado_em": "2026-12-01 19:42",
- "leitura": "metricool_2026-12-01.json",
- "lido_em": "2026-12-01 19:41",
+ "gerado_em": "2026-12-02 07:43",
+ "leitura": "metricool_2026-12-02.json",
+ "lido_em": "2026-12-02 07:43",
  "periodo": [
-  "2026-11-17",
-  "2026-12-01"
+  "2026-11-18",
+  "2026-12-02"
  ],
  "totais": {
-  "reels_medidos": 4,
-  "views_ig": 651,
-  "alcance_ig": 594,
+  "reels_medidos": 3,
+  "views_ig": 603,
+  "alcance_ig": 557,
   "salvamentos": 3,
   "envios": 0,
-  "comentarios": 11,
-  "mediana_views_ig": 164,
-  "views_tiktok_video": 100,
-  "mediana_tiktok_video": 8.0,
+  "comentarios": 7,
+  "mediana_views_ig": 280,
+  "views_tiktok_video": 97,
+  "mediana_tiktok_video": 9,
   "mediana_tiktok_fotos": null
  },
  "reels": [
@@ -41,7 +41,7 @@
    "enviar_pct": 0.0,
    "comentar_pct": 1.9,
    "tiktok_views": 81,
-   "vs_mediana": 1.8
+   "vs_mediana": 1.0
   },
   {
    "pasta": "2026-11-19-ps5-grava-seu-gta-6",
@@ -51,45 +51,21 @@
    "faixa": "manhã (6–11h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 278,
-   "alcance": 258,
+   "views": 280,
+   "alcance": 260,
    "curtidas": 9,
    "comentarios": 1,
    "salvamentos": 0,
    "envios": 0,
-   "tempo_medio_s": 7.717,
+   "tempo_medio_s": 7.805,
    "duracao_s": 36.7,
-   "assistido_pct": 21.0,
-   "passou_3s_pct": 63.1,
+   "assistido_pct": 21.3,
+   "passou_3s_pct": 63.4,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
    "comentar_pct": 0.4,
    "tiktok_views": 9,
-   "vs_mediana": 1.7
-  },
-  {
-   "pasta": "2026-11-17-jogos-no-celular-e-no-mac",
-   "titulo": "Jogos no celular e no Mac",
-   "url": "https://www.instagram.com/reel/Df3AhO1lIb4/",
-   "quando": "2026-11-17 19:31",
-   "faixa": "noite (18h+)",
-   "categoria": "novidade",
-   "formato": "mascote no palco (formato 1)",
-   "views": 50,
-   "alcance": 41,
-   "curtidas": 3,
-   "comentarios": 4,
-   "salvamentos": 0,
-   "envios": 0,
-   "tempo_medio_s": 6.151,
-   "duracao_s": 41.5,
-   "assistido_pct": 14.8,
-   "passou_3s_pct": 30.2,
-   "salvar_pct": 0.0,
-   "enviar_pct": 0.0,
-   "comentar_pct": 9.8,
-   "tiktok_views": 3,
-   "vs_mediana": 0.3
+   "vs_mediana": 1.0
   },
   {
    "pasta": "2026-11-15-agencia-de-marketing-no-claude",
@@ -100,7 +76,7 @@
    "categoria": "novidade",
    "formato": "mascote no palco (formato 1)",
    "views": 33,
-   "alcance": 31,
+   "alcance": 33,
    "curtidas": 2,
    "comentarios": 1,
    "salvamentos": 0,
@@ -111,57 +87,57 @@
    "passou_3s_pct": 38.7,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
-   "comentar_pct": 3.2,
+   "comentar_pct": 3.0,
    "tiktok_views": 7,
-   "vs_mediana": 0.2
+   "vs_mediana": 0.1
   }
  ],
  "por_formato": [
   {
    "nome": "contagem (formato 3)",
    "n": 1,
-   "mediana_views": 278,
+   "mediana_views": 280,
    "salvar_pct": 0.0,
-   "passou_3s_pct": 63.1
+   "passou_3s_pct": 63.4
   },
   {
    "nome": "mascote no palco (formato 1)",
-   "n": 3,
-   "mediana_views": 50,
-   "salvar_pct": 0.0,
-   "passou_3s_pct": 38.7
+   "n": 2,
+   "mediana_views": 162,
+   "salvar_pct": 0.55,
+   "passou_3s_pct": 41.25
   }
  ],
  "por_categoria": [
   {
    "nome": "novidade",
-   "n": 4,
-   "mediana_views": 164,
+   "n": 3,
+   "mediana_views": 280,
    "salvar_pct": 0.0,
-   "passou_3s_pct": 41.25
+   "passou_3s_pct": 43.8
   }
  ],
  "por_faixa": [
   {
    "nome": "manhã (6–11h)",
    "n": 2,
-   "mediana_views": 284,
+   "mediana_views": 285,
    "salvar_pct": 0.55,
-   "passou_3s_pct": 53.45
+   "passou_3s_pct": 53.599999999999994
   },
   {
    "nome": "noite (18h+)",
-   "n": 2,
-   "mediana_views": 42,
+   "n": 1,
+   "mediana_views": 33,
    "salvar_pct": 0.0,
-   "passou_3s_pct": 34.45
+   "passou_3s_pct": 38.7
   }
  ],
  "insights_auto": [
-  "Melhor Reel: Estúdio de games no Claude com 290 views (1,8× a mediana); salvamento 1,1% e envio 0,0% do alcance.",
-  "Gancho: só 41,25% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
-  "Retenção: quem fica assiste em média 16% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
-  "TikTok travado: mediana de 8,0 views por vídeo contra 164 no Instagram."
+  "Melhor Reel: Estúdio de games no Claude com 290 views (1,0× a mediana); salvamento 1,1% e envio 0,0% do alcance.",
+  "Gancho: só 43,8% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
+  "Retenção: quem fica assiste em média 17% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
+  "TikTok travado: mediana de 9 views por vídeo contra 280 no Instagram."
  ],
  "semana_x_semana": {
   "semanas": [
@@ -188,7 +164,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 25.7,
+    "idade_mediana_dias": 26.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -240,7 +216,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 21.4,
+    "idade_mediana_dias": 21.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -283,12 +259,12 @@
     "dias": 5,
     "reels": 6,
     "reels_por_dia": 1.2,
-    "views": 1276,
-    "views_por_dia": 255,
-    "mediana_views": 284,
+    "views": 1278,
+    "views_por_dia": 256,
+    "mediana_views": 285,
     "media_views": 213,
     "acima_1000": 0,
-    "alcance": 1132,
+    "alcance": 1136,
     "salvamentos": 8,
     "envios": 0,
     "comentarios": 15,
@@ -296,7 +272,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 13.8,
+    "idade_mediana_dias": 14.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -314,7 +290,7 @@
     "por_categoria": {
      "novidade": {
       "n": 6,
-      "mediana_views": 284
+      "mediana_views": 285
      }
     },
     "tiktok_videos": 6,
@@ -416,7 +392,7 @@
    {
     "data": "2026-11-19",
     "reels": 2,
-    "views": 311,
+    "views": 313,
     "mediana": 156
    }
   ]
@@ -439,12 +415,6 @@
    "views": 81,
    "foto": false,
    "pasta": "2026-11-15-estudio-de-games-no-claude"
-  },
-  {
-   "titulo": "Jogos no celular e no Mac",
-   "views": 3,
-   "foto": false,
-   "pasta": "2026-11-17-jogos-no-celular-e-no-mac"
   }
  ]
 }
