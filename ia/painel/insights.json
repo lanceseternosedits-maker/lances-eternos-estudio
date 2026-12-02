@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-02 07:45",
+ "em": "2026-12-02 19:45",
  "leitura": "metricool_2026-12-02.json",
- "resumo": "Leitura de 02/12 manhã: 13 dias sem post (último 19/11 19:32) e a janela de 14 dias encolheu para 3 Reels; JOGOS (17/11) saiu e os números dos que ficaram quase não mudaram (GTA/PS5 278→280). Seguem 15 vídeos 'aguardando aprovação' e nenhum agendado: amanhã a janela fica com 2 Reels e no dia 04/12 zera.",
+ "resumo": "Leitura de 02/12 noite: nada mudou desde a manhã — 13 dias sem post (último 19/11 19:32), os 3 Reels da janela com os mesmos números (GAME 290, GTA/PS5 280, MARKETING 33). Os 15 vídeos seguem 'aguardando aprovação' e nenhum foi agendado: amanhã GAME sai da janela (fica 2 Reels) e em 04/12 ela zera.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "13 dias sem post; janela quase vazia",
-   "evidencia": "Último Reel 19/11 19:32. Janela 18/11–02/12: só 3 Reels (GAME 290, GTA/PS5 280, MARKETING 33), mediana 280. Desde ontem à noite: GTA/PS5 +2 views, demais iguais. Em posts/: 15 vídeos 'aguardando aprovação', 0 agendados.",
-   "acao": "Chefe: aprovar e agendar 2–3 dos prontos ainda hoje (02/12: 12:00 e 19:30; 03/12: 06:00). Sem post até 04/12 o analista não terá Reel nenhum para medir."
+   "titulo": "13 dias sem post; janela zera em 04/12",
+   "evidencia": "Último Reel 19/11 19:32. Janela 18/11–02/12: 3 Reels (GAME 290, GTA/PS5 280, MARKETING 33), mediana 280, idênticos à leitura das 07:43. Em posts/: 15 'vídeo aguardando aprovação', 0 agendados.",
+   "acao": "Chefe: aprovar e agendar 2–3 dos prontos para 03/12 (06:00 e 12:00) e 04/12 06:00. Sem post até 04/12 o analista não terá Reel nenhum para medir."
   },
   {
    "tipo": "fazer_mais",
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok parado e sem tração",
-   "evidencia": "3 vídeos na janela, mediana 9 views (GAME 81, GTA/PS5 9, MARKETING 7); 0 comentários e 0 envios.",
+   "evidencia": "3 vídeos na janela, mediana 9 views (GAME 81, GTA/PS5 9, MARKETING 7), sem mudança desde a manhã; 0 comentários e 0 envios.",
    "acao": "Manter o TikTok como espelho do Instagram, sem esforço extra, até voltar a postar."
   }
  ]
