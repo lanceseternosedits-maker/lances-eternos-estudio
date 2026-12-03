@@ -1,43 +1,43 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-02 19:45",
- "leitura": "metricool_2026-12-02.json",
- "resumo": "Leitura de 02/12 noite: nada mudou desde a manhã — 13 dias sem post (último 19/11 19:32), os 3 Reels da janela com os mesmos números (GAME 290, GTA/PS5 280, MARKETING 33). Os 15 vídeos seguem 'aguardando aprovação' e nenhum foi agendado: amanhã GAME sai da janela (fica 2 Reels) e em 04/12 ela zera.",
+ "em": "2026-12-03 07:45",
+ "leitura": "metricool_2026-12-03.json",
+ "resumo": "Leitura de 03/12 manhã: 14 dias sem post (último 19/11 19:32); o GAME (290) saiu da janela e sobraram 2 Reels (GTA/PS5 280, MARKETING 33), números iguais aos de ontem. Os 15 vídeos seguem 'aguardando aprovação' e amanhã (04/12) a janela de 14 dias zera — é cedo e não há dado novo para tirar conclusão.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "13 dias sem post; janela zera em 04/12",
-   "evidencia": "Último Reel 19/11 19:32. Janela 18/11–02/12: 3 Reels (GAME 290, GTA/PS5 280, MARKETING 33), mediana 280, idênticos à leitura das 07:43. Em posts/: 15 'vídeo aguardando aprovação', 0 agendados.",
-   "acao": "Chefe: aprovar e agendar 2–3 dos prontos para 03/12 (06:00 e 12:00) e 04/12 06:00. Sem post até 04/12 o analista não terá Reel nenhum para medir."
+   "titulo": "14 dias sem post; janela zera amanhã (04/12)",
+   "evidencia": "Último Reel 19/11 19:32. Janela 19/11–03/12: só 2 Reels (GTA/PS5 280, MARKETING 33), mediana 156; GAME (290) saiu hoje. Em posts/: 15 'vídeo aguardando aprovação' e 4 roteiros aguardando, 0 agendados.",
+   "acao": "Chefe: aprovar e agendar 2–3 dos prontos ainda hoje (12:00) e 04/12 06:00. Sem post, a partir de amanhã o analista não terá Reel nenhum para medir."
   },
   {
    "tipo": "fazer_mais",
    "titulo": "Marca grande + 'o que a X não queria' primeiro na fila",
-   "evidencia": "Histórico: APPLE 1.914 views, PLAY 1.713, MOBILE 1.722; sem marca grande nada passou de ~340 desde 14/11 (GAME 290, GTA/PS5 280).",
+   "evidencia": "Histórico: APPLE 1.914 views, PLAY 1.713, MOBILE 1.722; sem marca grande nada passou de ~340 desde 14/11 (GAME 290, GTA/PS5 280, MARKETING 33).",
    "acao": "Ordem sugerida dos prontos: Google 'não queria' (28/11, 33,4 s) e Nvidia/Spotify 'não queria'; depois 'fãs refizeram 5 jogos'."
   },
   {
    "tipo": "corrigir",
    "titulo": "Noite segue fraca",
-   "evidencia": "Manhã 06h: GAME 290 (3 salvos), GTA/PS5 280. Noite 19h30: MARKETING 33 (0 salvos); JOGOS (50) já saiu da janela.",
+   "evidencia": "Manhã 06h: GTA/PS5 280 (63,4% nos 3 s). Noite 19h30: MARKETING 33 (38,7% nos 3 s, 0 salvos); GAME (06h, 290) e JOGOS (noite, 50) já saíram da janela.",
    "acao": "Vídeo mais forte às 12:00 ou 06:00; à noite só o mais fraco do dia."
   },
   {
    "tipo": "testar",
    "titulo": "Gancho quente sem lista útil não vira salvar",
-   "evidencia": "GTA/PS5: 63,4% passam dos 3 s (o melhor da janela), 280 views e 0 salvos; GAME (lista) 43,8% e 3 salvos (1,1% do alcance). Retenção média 17% do vídeo.",
+   "evidencia": "GTA/PS5: 63,4% passam dos 3 s, 280 views e 0 salvos/0 envios; MARKETING 38,7% e 0 salvos. Retenção média 17% do vídeo (tempo médio 4,3–7,8 s).",
    "acao": "Marca/jogo no 1º quadro, lista de 5 legível + 'salva' na fala; CTA na nº 3."
   },
   {
    "tipo": "alerta",
    "titulo": "Vídeos de 36–37 s abaixo de 300",
-   "evidencia": "GAME 37 s (290), GTA/PS5 37 s (280), MARKETING 36 s (33), tempo médio 4,3–7,8 s. Os prontos de 26–28/11 têm 32–34 s.",
+   "evidencia": "GTA/PS5 37 s (280), MARKETING 36 s (33), tempo médio 7,8 s e 4,3 s. Os prontos de 26–28/11 têm 32–34 s.",
    "acao": "Na aprovação, priorizar os de até 33 s; acima de 35 s, cortar texto."
   },
   {
    "tipo": "alerta",
    "titulo": "TikTok parado e sem tração",
-   "evidencia": "3 vídeos na janela, mediana 9 views (GAME 81, GTA/PS5 9, MARKETING 7), sem mudança desde a manhã; 0 comentários e 0 envios.",
+   "evidencia": "2 vídeos na janela: GTA/PS5 9 views, MARKETING 7 (mediana 8); 0 comentários e 0 envios, sem mudança desde ontem.",
    "acao": "Manter o TikTok como espelho do Instagram, sem esforço extra, até voltar a postar."
   }
  ]

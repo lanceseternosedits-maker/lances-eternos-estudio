@@ -1,48 +1,24 @@
 {
- "gerado_em": "2026-12-02 19:44",
- "leitura": "metricool_2026-12-02.json",
- "lido_em": "2026-12-02 19:44",
+ "gerado_em": "2026-12-03 07:42",
+ "leitura": "metricool_2026-12-03.json",
+ "lido_em": "2026-12-03 07:43",
  "periodo": [
-  "2026-11-18",
-  "2026-12-02"
+  "2026-11-19",
+  "2026-12-03"
  ],
  "totais": {
-  "reels_medidos": 3,
-  "views_ig": 603,
-  "alcance_ig": 557,
-  "salvamentos": 3,
+  "reels_medidos": 2,
+  "views_ig": 313,
+  "alcance_ig": 293,
+  "salvamentos": 0,
   "envios": 0,
-  "comentarios": 7,
-  "mediana_views_ig": 280,
-  "views_tiktok_video": 97,
-  "mediana_tiktok_video": 9,
+  "comentarios": 2,
+  "mediana_views_ig": 156,
+  "views_tiktok_video": 16,
+  "mediana_tiktok_video": 8.0,
   "mediana_tiktok_fotos": null
  },
  "reels": [
-  {
-   "pasta": "2026-11-15-estudio-de-games-no-claude",
-   "titulo": "Estúdio de games no Claude",
-   "url": "https://www.instagram.com/reel/Df4JG1xgu70/",
-   "quando": "2026-11-18 06:06",
-   "faixa": "manhã (6–11h)",
-   "categoria": "novidade",
-   "formato": "mascote no palco (formato 1)",
-   "views": 290,
-   "alcance": 264,
-   "curtidas": 5,
-   "comentarios": 5,
-   "salvamentos": 3,
-   "envios": 0,
-   "tempo_medio_s": 6.343,
-   "duracao_s": 37.2,
-   "assistido_pct": 17.1,
-   "passou_3s_pct": 43.8,
-   "salvar_pct": 1.1,
-   "enviar_pct": 0.0,
-   "comentar_pct": 1.9,
-   "tiktok_views": 81,
-   "vs_mediana": 1.0
-  },
   {
    "pasta": "2026-11-19-ps5-grava-seu-gta-6",
    "titulo": "PS5 grava seu GTA 6",
@@ -65,7 +41,7 @@
    "enviar_pct": 0.0,
    "comentar_pct": 0.4,
    "tiktok_views": 9,
-   "vs_mediana": 1.0
+   "vs_mediana": 1.8
   },
   {
    "pasta": "2026-11-15-agencia-de-marketing-no-claude",
@@ -89,7 +65,7 @@
    "enviar_pct": 0.0,
    "comentar_pct": 3.0,
    "tiktok_views": 7,
-   "vs_mediana": 0.1
+   "vs_mediana": 0.2
   }
  ],
  "por_formato": [
@@ -102,28 +78,28 @@
   },
   {
    "nome": "mascote no palco (formato 1)",
-   "n": 2,
-   "mediana_views": 162,
-   "salvar_pct": 0.55,
-   "passou_3s_pct": 41.25
+   "n": 1,
+   "mediana_views": 33,
+   "salvar_pct": 0.0,
+   "passou_3s_pct": 38.7
   }
  ],
  "por_categoria": [
   {
    "nome": "novidade",
-   "n": 3,
-   "mediana_views": 280,
+   "n": 2,
+   "mediana_views": 156,
    "salvar_pct": 0.0,
-   "passou_3s_pct": 43.8
+   "passou_3s_pct": 51.05
   }
  ],
  "por_faixa": [
   {
    "nome": "manhã (6–11h)",
-   "n": 2,
-   "mediana_views": 285,
-   "salvar_pct": 0.55,
-   "passou_3s_pct": 53.599999999999994
+   "n": 1,
+   "mediana_views": 280,
+   "salvar_pct": 0.0,
+   "passou_3s_pct": 63.4
   },
   {
    "nome": "noite (18h+)",
@@ -134,10 +110,9 @@
   }
  ],
  "insights_auto": [
-  "Melhor Reel: Estúdio de games no Claude com 290 views (1,0× a mediana); salvamento 1,1% e envio 0,0% do alcance.",
-  "Gancho: só 43,8% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
+  "Melhor Reel: PS5 grava seu GTA 6 com 280 views (1,8× a mediana); salvamento 0,0% e envio 0,0% do alcance.",
   "Retenção: quem fica assiste em média 17% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
-  "TikTok travado: mediana de 9 views por vídeo contra 280 no Instagram."
+  "TikTok travado: mediana de 8,0 views por vídeo contra 156 no Instagram."
  ],
  "semana_x_semana": {
   "semanas": [
@@ -164,7 +139,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 26.7,
+    "idade_mediana_dias": 27.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -216,7 +191,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 22.4,
+    "idade_mediana_dias": 22.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -272,7 +247,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 14.8,
+    "idade_mediana_dias": 15.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -409,12 +384,6 @@
    "views": 9,
    "foto": false,
    "pasta": "2026-11-19-ps5-grava-seu-gta-6"
-  },
-  {
-   "titulo": "Estúdio de games no Claude",
-   "views": 81,
-   "foto": false,
-   "pasta": "2026-11-15-estudio-de-games-no-claude"
   }
  ]
 }
