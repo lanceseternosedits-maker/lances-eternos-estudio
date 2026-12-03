@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "GATO",
+ "tese": "A IA do Google descobriu o que é um gato sem ninguém ensinar",
+ "conceito": "historia: contagem 5→1; a IA do Google que descobriu o gato sozinha; sala de servidores com telas de vídeos, mascote de jaleco, olhando monitores",
+ "brinde": "Link do artigo + 1 curiosidade",
+ "fontes": [
+  "https://www.nytimes.com/2012/06/26/technology/in-a-big-network-of-computers-evidence-of-machine-learning.html",
+  "https://arxiv.org/abs/1112.6209"
+ ],
+ "prova_viral": "NYT (26/06/2012) e artigo 'Building high-level features using large scale unsupervised learning' (Le et al., Google, arXiv 1112.6209): rede com 1 bilhão de conexões, 16 mil processadores, 10 milhões de imagens do YouTube; um neurônio respondia a rostos de gato.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA QUE DESCOBRIU O GATO SOZINHA",
+   "fala": "Ninguém ensinou o que é um gato, e a IA do Google descobriu sozinha.",
+   "legenda": "Ninguém ensinou o que é um gato, e a IA do Google descobriu sozinha.",
+   "visual": "A IA QUE DESCOBRIU O GATO SOZINHA",
+   "itens": "gato-do-google",
+   "etiqueta": [
+    "A IA QUE DESCOBRIU O GATO SOZINHA",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Sem rótulo",
+   "fala": "Quinto: Sem rótulo. Ninguém disse o que era um gato.",
+   "legenda": "Quinto: Sem rótulo. Ninguém disse o que era um gato.",
+   "visual": "Ninguém disse o que era um gato.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Dez milhões de vídeos",
+   "fala": "Quarto: Dez milhões de vídeos. Viu imagens do YouTube.",
+   "legenda": "Quarto: Dez milhões de vídeos. Viu imagens do YouTube.",
+   "visual": "Viu imagens do YouTube.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Dezesseis mil computadores",
+   "fala": "Terceiro: Dezesseis mil computadores. Rodou numa rede de 16 mil processadores. Essa é legalzinha… comenta GATO que eu mando os cinco.",
+   "legenda": "Terceiro: Dezesseis mil computadores. Rodou numa rede de 16 mil processadores. Essa é legalzinha… comenta GATO que eu mando os cinco.",
+   "visual": "Rodou numa rede de 16 mil processadores.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "O neurônio do gato",
+   "fala": "Segundo: O neurônio do gato. Um neurônio dela reagia só a rostos de gato.",
+   "legenda": "Segundo: O neurônio do gato. Um neurônio dela reagia só a rostos de gato.",
+   "visual": "Um neurônio dela reagia só a rostos de gato.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "A virada",
+   "fala": "E o primeiro: A virada. Dali veio parte do reconhecimento de imagens de hoje.",
+   "legenda": "E o primeiro: A virada. Dali veio parte do reconhecimento de imagens de hoje.",
+   "visual": "Dali veio parte do reconhecimento de imagens de hoje.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta GATO e me segue. Que vídeo você assistiria 10 milhões de vezes?",
+   "legenda": "Comenta GATO e me segue. Que vídeo você assistiria 10 milhões de vezes?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "a) número + barra de blocos",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "a) flash branco",
+  "camera": "c) travelling lateral",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "e) Caveat",
+  "mascote": "de jaleco, olhando monitores",
+  "cenario": "sala de servidores com telas de vídeos"
+ },
+ "palavras": 95,
+ "duracao_estimada_s": 33.9
+}

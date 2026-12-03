@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "XADREZ",
+ "tese": "Uma IA jogou milhões de partidas contra ela mesma e virou campeã",
+ "conceito": "historia: contagem 5→1; a IA que aprendeu xadrez sozinha; tabuleiro gigante num salão de museu, mascote de boné e gravata, mexendo as peças",
+ "brinde": "Link do artigo + 1 curiosidade extra",
+ "fontes": [
+  "https://arxiv.org/abs/1712.01815",
+  "https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/"
+ ],
+ "prova_viral": "Artigo da DeepMind (arXiv 1712.01815, 05/12/2017): AlphaZero x Stockfish, 100 partidas, 28 vitórias, 72 empates, 0 derrotas; treino só com as regras e jogando contra si mesma. Aniversário de 9 anos em 05/12.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "UMA IA JOGOU CONTRA ELA MESMA",
+   "fala": "Uma IA jogou milhões de partidas contra ela mesma e ficou imbatível.",
+   "legenda": "Uma IA jogou milhões de partidas contra ela mesma e ficou imbatível.",
+   "visual": "UMA IA JOGOU CONTRA ELA MESMA",
+   "itens": "alphazero",
+   "etiqueta": [
+    "UMA IA JOGOU CONTRA ELA MESMA",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Sem aula",
+   "fala": "Quinto: Sem aula. Ela recebeu só as regras do jogo, nenhuma abertura.",
+   "legenda": "Quinto: Sem aula. Ela recebeu só as regras do jogo, nenhuma abertura.",
+   "visual": "Ela recebeu só as regras do jogo, nenhuma abertura.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Contra si mesma",
+   "fala": "Quarto: Contra si mesma. Jogou milhões de partidas contra ela mesma.",
+   "legenda": "Quarto: Contra si mesma. Jogou milhões de partidas contra ela mesma.",
+   "visual": "Jogou milhões de partidas contra ela mesma.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Menos de um dia",
+   "fala": "Terceiro: Menos de um dia. Treinou menos de um dia antes do duelo. Essa é legalzinha… comenta XADREZ que eu mando os cinco.",
+   "legenda": "Terceiro: Menos de um dia. Treinou menos de um dia antes do duelo. Essa é legalzinha… comenta XADREZ que eu mando os cinco.",
+   "visual": "Treinou menos de um dia antes do duelo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Cem partidas",
+   "fala": "Segundo: Cem partidas. Contra o Stockfish: 28 vitórias, 72 empates e zero derrotas.",
+   "legenda": "Segundo: Cem partidas. Contra o Stockfish: 28 vitórias, 72 empates e zero derrotas.",
+   "visual": "Contra o Stockfish: 28 vitórias, 72 empates e zero derrotas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Estilo alienígena",
+   "fala": "E o primeiro: Estilo alienígena. Mestres disseram que ela jogava como de outro planeta.",
+   "legenda": "E o primeiro: Estilo alienígena. Mestres disseram que ela jogava como de outro planeta.",
+   "visual": "Mestres disseram que ela jogava como de outro planeta.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta XADREZ e me segue. Você ensinaria isso pro seu filho?",
+   "legenda": "Comenta XADREZ e me segue. Você ensinaria isso pro seu filho?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "e) glitch RGB",
+  "camera": "d) órbita",
+  "fechamento": "e) página de caderno",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de boné e gravata, mexendo as peças",
+  "cenario": "tabuleiro gigante num salão de museu"
+ },
+ "palavras": 96,
+ "duracao_estimada_s": 34.3
+}

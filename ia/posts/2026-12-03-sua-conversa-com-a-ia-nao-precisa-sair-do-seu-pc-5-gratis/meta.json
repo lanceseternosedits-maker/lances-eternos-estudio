@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-05",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "ChatGPT",
+  "IA local",
+  "offline",
+  "grátis",
+  "Ollama",
+  "privacidade"
+ ],
+ "fontes": [
+  "https://github.com/ollama/ollama",
+  "https://github.com/open-webui/open-webui",
+  "https://github.com/ggml-org/llama.cpp",
+  "https://github.com/nomic-ai/gpt4all",
+  "https://github.com/janhq/jan"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Jan 46.357, GPT4All 77.332, llama.cpp 137.079, Open WebUI 160.113, Ollama 188.945; total 609.826.",
+ "cta": "OFFLINE",
+ "polemica": false,
+ "candidato": "ia-sem-internet-chatgpt-c2",
+ "primeiro_comentario": "💬 Comenta OFFLINE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "19:00",
+ "horarios": {
+  "instagram": "2026-12-05 19:00",
+  "tiktok": "2026-12-05 19:00"
+ },
+ "vaga": 5,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 47%, abaixo do corte"
+}

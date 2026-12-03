@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-04",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "jogos",
+  "PC",
+  "Nvidia",
+  "TV",
+  "celular",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/moonlight-stream/moonlight-qt",
+  "https://github.com/Blinue/Magpie",
+  "https://github.com/libretro/RetroArch",
+  "https://github.com/JosefNemec/Playnite",
+  "https://github.com/Genymobile/scrcpy"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Playnite 14.666, RetroArch 14.770, Magpie 16.709, Moonlight 19.949, scrcpy 156.432; total 222.526.",
+ "cta": "JOGO",
+ "polemica": true,
+ "candidato": "jogue-em-qualquer-tela-c1",
+ "primeiro_comentario": "💬 Comenta JOGO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-04 19:30",
+  "tiktok": "2026-12-04 19:30"
+ },
+ "vaga": 1,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 40%, abaixo do corte"
+}

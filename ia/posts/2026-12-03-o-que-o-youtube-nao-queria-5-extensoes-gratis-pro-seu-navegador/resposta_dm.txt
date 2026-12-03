@@ -1,0 +1,10 @@
+Aqui estão as 5 extensões grátis pro seu navegador:
+1. uBlock Origin: github.com/gorhill/uBlock
+2. Dark Reader: github.com/darkreader/darkreader
+3. Bitwarden: github.com/bitwarden/clients
+4. SponsorBlock: github.com/ajayyy/SponsorBlock
+5. Return YouTube Dislike: github.com/Anarios/return-youtube-dislike
+Baixe sempre pela loja oficial do seu navegador.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.
+Extensões podem parar de funcionar quando o YouTube muda.

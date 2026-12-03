@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "EXTENSAO",
+ "tese": "O que o YouTube não queria: 5 extensões grátis pro seu navegador",
+ "conceito": "novidade: contagem 5→1; extensões grátis pro navegador; mesa de manhã com notebook e café, mascote de fone e xícara, abrindo abas",
+ "brinde": "Links dos 5 + como instalar em 1 minuto",
+ "fontes": [
+  "https://github.com/gorhill/uBlock",
+  "https://github.com/darkreader/darkreader",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/Anarios/return-youtube-dislike"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Return YouTube Dislike 13.878, SponsorBlock 14.224, Bitwarden 14.368, Dark Reader 22.652, uBlock Origin 69.926; total 135.048.",
+ "obs": "Bitwarden tem plano pago e licença mista; extensões podem parar de funcionar quando o YouTube muda.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O YOUTUBE NÃO QUERIA: 5 GRÁTIS",
+   "fala": "O YouTube não queria isso: cinco extensões grátis tiram anúncio e patrocínio.",
+   "legenda": "O YouTube não queria isso: cinco extensões grátis tiram anúncio e patrocínio.",
+   "visual": "O QUE O YOUTUBE NÃO QUERIA: 5 GRÁTIS",
+   "itens": "extensoes-navegador",
+   "etiqueta": [
+    "O QUE O YOUTUBE NÃO QUERIA: 5 GRÁTIS",
+    "+135 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Return YouTube Dislike",
+   "fala": "Quinto: Return YouTube Dislike. Mostra uma estimativa de quem não curtiu.",
+   "legenda": "Quinto: Return YouTube Dislike. Mostra uma estimativa de quem não curtiu.",
+   "visual": "Mostra de novo o número de dislikes.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Anarios/return-youtube-dislike",
+   "estrelas": 13878
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "SponsorBlock",
+   "fala": "Quarto: SponsorBlock. Pula sozinho os trechos de propaganda dos vídeos.",
+   "legenda": "Quarto: SponsorBlock. Pula sozinho os trechos de propaganda dos vídeos.",
+   "visual": "Pula a parte de patrocínio dos vídeos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ajayyy/SponsorBlock",
+   "estrelas": 14224
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Bitwarden",
+   "fala": "Terceiro: Bitwarden. Guarda suas senhas, com plano grátis. Essa é legalzinha… comenta EXTENSAO que eu mando as cinco.",
+   "legenda": "Terceiro: Bitwarden. Guarda suas senhas, com plano grátis. Essa é legalzinha… comenta EXTENSAO que eu mando as cinco.",
+   "visual": "Guarda todas as suas senhas, de graça.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bitwarden/clients",
+   "estrelas": 14368
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Dark Reader",
+   "fala": "Segundo: Dark Reader. Deixa qualquer site em modo escuro.",
+   "legenda": "Segundo: Dark Reader. Deixa qualquer site em modo escuro.",
+   "visual": "Deixa qualquer site em modo escuro.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "darkreader/darkreader",
+   "estrelas": 22652
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "uBlock Origin",
+   "fala": "E o primeiro: uBlock Origin. Bloqueia anúncio e rastreador. No Chrome, só a versão Lite.",
+   "legenda": "E o primeiro: uBlock Origin. Bloqueia anúncio e rastreador. No Chrome, só a versão Lite.",
+   "visual": "Bloqueia anúncio e rastreador.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "gorhill/uBlock",
+   "estrelas": 69926
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta EXTENSAO e me segue. Quantas abas você tem abertas agora?",
+   "legenda": "Comenta EXTENSAO e me segue. Quantas abas você tem abertas agora?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "c) máquina de escrever",
+  "contador": "c) velocímetro circular",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "c) íris circular",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de fone e xícara, abrindo abas",
+  "cenario": "mesa de manhã com notebook e café"
+ },
+ "palavras": 86,
+ "duracao_estimada_s": 30.7
+}

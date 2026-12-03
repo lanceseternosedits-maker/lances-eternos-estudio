@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "ADOBE",
+ "tese": "O que a Adobe não queria: 5 programas grátis fazem boa parte do que os pagos fazem",
+ "conceito": "novidade: contagem 5→1; alternativas grátis a programas pagos de design, vídeo, áudio e foto; ilha de edição moderna com telas e rolos de filme, mascote de boina e óculos, desenhando",
+ "brinde": "Links dos 5 + qual troca cada programa pago",
+ "fontes": [
+  "https://github.com/penpot/penpot",
+  "https://github.com/mltframework/shotcut",
+  "https://github.com/audacity/audacity",
+  "https://github.com/darktable-org/darktable",
+  "https://github.com/KDE/krita"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Krita 10.863, darktable 13.554, Shotcut 15.857, Audacity 19.237, Penpot 63.099; total 122.610.",
+ "obs": "",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE A ADOBE NÃO QUERIA: 5 GRÁTIS",
+   "fala": "A Adobe não queria isso: cinco programas grátis fazem boa parte do mesmo.",
+   "legenda": "A Adobe não queria isso: cinco programas grátis fazem boa parte do mesmo.",
+   "visual": "O QUE A ADOBE NÃO QUERIA: 5 GRÁTIS",
+   "itens": "adobe-gratis",
+   "etiqueta": [
+    "O QUE A ADOBE NÃO QUERIA: 5 GRÁTIS",
+    "+122 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Krita",
+   "fala": "Quinto: Krita. Desenho e pintura digital, de graça.",
+   "legenda": "Quinto: Krita. Desenho e pintura digital, de graça.",
+   "visual": "Desenho e pintura digital, de graça.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "KDE/krita",
+   "estrelas": 10863
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "darktable",
+   "fala": "Quarto: darktable. Revela fotos RAW, o arquivo bruto da câmera.",
+   "legenda": "Quarto: darktable. Revela fotos RAW, o arquivo bruto da câmera.",
+   "visual": "Revela fotos RAW, como o Lightroom.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "darktable-org/darktable",
+   "estrelas": 13554
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Shotcut",
+   "fala": "Terceiro: Shotcut. Edita vídeo sem marca d'água. Essa é legalzinha… comenta ADOBE que eu mando os cinco.",
+   "legenda": "Terceiro: Shotcut. Edita vídeo sem marca d'água. Essa é legalzinha… comenta ADOBE que eu mando os cinco.",
+   "visual": "Edita vídeo sem marca d'água.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mltframework/shotcut",
+   "estrelas": 15857
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Audacity",
+   "fala": "Segundo: Audacity. Edita áudio, podcast e voz.",
+   "legenda": "Segundo: Audacity. Edita áudio, podcast e voz.",
+   "visual": "Edita áudio, podcast e voz.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "audacity/audacity",
+   "estrelas": 19237
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Penpot",
+   "fala": "E o primeiro: Penpot. Design de telas e posts no navegador, como o Figma.",
+   "legenda": "E o primeiro: Penpot. Design de telas e posts no navegador, como o Figma.",
+   "visual": "Design de telas e posts, direto no navegador.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "penpot/penpot",
+   "estrelas": 63099
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta ADOBE e me segue. Que programa pago você mais usa no trabalho?",
+   "legenda": "Comenta ADOBE e me segue. Que programa pago você mais usa no trabalho?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "c) letreiro neon",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "e) glitch RGB",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "e) página de caderno",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de boina e óculos, desenhando",
+  "cenario": "ilha de edição moderna com telas e rolos de filme"
+ },
+ "palavras": 82,
+ "duracao_estimada_s": 29.3
+}

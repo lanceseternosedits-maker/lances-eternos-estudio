@@ -1,0 +1,126 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "ROBO",
+ "tese": "Você notaria que o texto do jornal era de um robô?",
+ "conceito": "historia: contagem 5→1; a IA que escreveu um artigo inteiro para o jornal The Guardian; redação de jornal à noite com máquinas de escrever, mascote de visor de jornalista e caneta",
+ "brinde": "Link do artigo + 1 curiosidade",
+ "fontes": [
+  "https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3"
+ ],
+ "prova_viral": "The Guardian (08/09/2020): 'A robot wrote this entire article. Are you scared yet, human?', escrito pelo GPT-3 da OpenAI a partir de um pedido; o jornal informa que juntou partes de 8 versões.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ NOTARIA QUE ERA UM ROBÔ?",
+   "fala": "Você leria esse texto sem notar que foi escrito por um robô?",
+   "legenda": "Você leria esse texto sem notar que foi escrito por um robô?",
+   "visual": "VOCÊ NOTARIA QUE ERA UM ROBÔ?",
+   "itens": "guardian-gpt3",
+   "etiqueta": [
+    "VOCÊ NOTARIA QUE ERA UM ROBÔ?",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "O pedido",
+   "fala": "Quinto: O pedido. Em 2020, o Guardian pediu um texto ao GPT-3.",
+   "legenda": "Quinto: O pedido. Em 2020, o Guardian pediu um texto ao GPT-3.",
+   "visual": "Em 2020, o Guardian pediu um texto ao GPT-3.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "O tema",
+   "fala": "Quarto: O tema. Convencer as pessoas de que robôs vêm em paz.",
+   "legenda": "Quarto: O tema. Convencer as pessoas de que robôs vêm em paz.",
+   "visual": "Convencer as pessoas de que robôs vêm em paz.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Oito versões",
+   "fala": "Terceiro: Oito versões. A IA gerou oito versões do texto. Essa é legalzinha… comenta ROBO que eu mando os cinco.",
+   "legenda": "Terceiro: Oito versões. A IA gerou oito versões do texto. Essa é legalzinha… comenta ROBO que eu mando os cinco.",
+   "visual": "A IA gerou oito versões do texto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "A edição",
+   "fala": "Segundo: A edição. Editores juntaram as melhores partes, como num texto humano.",
+   "legenda": "Segundo: A edição. Editores juntaram as melhores partes, como num texto humano.",
+   "visual": "Editores juntaram as melhores partes, como num texto humano.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "O alerta",
+   "fala": "E o primeiro: O alerta. O jornal avisou: o texto foi editado por pessoas.",
+   "legenda": "E o primeiro: O alerta. O jornal avisou: o texto foi editado por pessoas.",
+   "visual": "O jornal avisou: o texto foi editado por pessoas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta ROBO e me segue. Você notaria se o texto fosse de robô?",
+   "legenda": "Comenta ROBO e me segue. Você notaria se o texto fosse de robô?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "d) letreiro split-flap",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "d) virada de página",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "d) tela CONTINUE?",
+  "tipografia": "c) Fraunces",
+  "mascote": "de visor de jornalista e caneta",
+  "cenario": "redação de jornal à noite com máquinas de escrever"
+ },
+ "palavras": 95,
+ "duracao_estimada_s": 33.9
+}

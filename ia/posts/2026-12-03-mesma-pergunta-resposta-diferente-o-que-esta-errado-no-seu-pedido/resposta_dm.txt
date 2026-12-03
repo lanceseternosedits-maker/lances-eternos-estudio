@@ -1,0 +1,3 @@
+Aqui está o modelo de pedido pra colar: "Eu sou [quem você é]. Quero [o que você quer]. Exemplo do que eu gosto: [exemplo]. Pense passo a passo, me pergunte o que faltar antes e responda em [lista/tabela/texto curto]."
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis pra rodar IA no seu PC, sem internet:
+1. Ollama: github.com/ollama/ollama
+2. Open WebUI: github.com/open-webui/open-webui
+3. llama.cpp: github.com/ggml-org/llama.cpp
+4. GPT4All: github.com/nomic-ai/gpt4all
+5. Jan: github.com/janhq/jan
+Comece pelo Ollama: baixe, instale e rode um modelo pequeno. Vale lembrar que PC fraco roda modelo menor.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

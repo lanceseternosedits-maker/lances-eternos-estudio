@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "PLAY",
+ "tese": "O que o PlayStation não queria: 5 programas grátis no seu PC",
+ "conceito": "novidade: contagem 5→1; jogar o PC na TV e no celular; sala de estar à noite com TV de tubo e fliperama, mascote de fone e controle, deitado no sofá",
+ "brinde": "Links dos 5 + como ligar o jogo do PC na TV",
+ "fontes": [
+  "https://github.com/RPCS3/rpcs3",
+  "https://github.com/Blinue/Magpie",
+  "https://github.com/libretro/RetroArch",
+  "https://github.com/JosefNemec/Playnite",
+  "https://github.com/moonlight-stream/moonlight-qt"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Playnite 14.666, RetroArch 14.770, Magpie 16.709, Moonlight 19.949, RPCS3 20.566; total 86.660.",
+ "obs": "",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O PLAYSTATION NÃO QUERIA: 5 GRÁTIS",
+   "fala": "O PlayStation não queria isso: cinco programas grátis levam seus jogos pro PC.",
+   "legenda": "O PlayStation não queria isso: cinco programas grátis levam seus jogos pro PC.",
+   "visual": "O QUE O PLAYSTATION NÃO QUERIA: 5 GRÁTIS",
+   "itens": "playstation-no-pc",
+   "etiqueta": [
+    "O QUE O PLAYSTATION NÃO QUERIA: 5 GRÁTIS",
+    "+86 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Playnite",
+   "fala": "Quinto: Playnite. Junta Steam, Epic e GOG numa tela.",
+   "legenda": "Quinto: Playnite. Junta Steam, Epic e GOG numa tela.",
+   "visual": "Junta Steam, Epic e GOG numa tela.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "JosefNemec/Playnite",
+   "estrelas": 14666
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "RetroArch",
+   "fala": "Quarto: RetroArch. Consoles clássicos num app só, com jogo seu.",
+   "legenda": "Quarto: RetroArch. Consoles clássicos num app só, com jogo seu.",
+   "visual": "Consoles clássicos num app só, com jogo seu.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "libretro/RetroArch",
+   "estrelas": 14770
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Magpie",
+   "fala": "Terceiro: Magpie. Estica o jogo pra tela cheia sem borrar. Essa é legalzinha… comenta PLAY que eu mando os cinco.",
+   "legenda": "Terceiro: Magpie. Estica o jogo pra tela cheia sem borrar. Essa é legalzinha… comenta PLAY que eu mando os cinco.",
+   "visual": "Estica o jogo pra tela cheia sem borrar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Blinue/Magpie",
+   "estrelas": 16709
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Moonlight",
+   "fala": "Segundo: Moonlight. Joga o jogo do seu PC na TV.",
+   "legenda": "Segundo: Moonlight. Joga o jogo do seu PC na TV.",
+   "visual": "Joga o jogo do seu PC na TV.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "moonlight-stream/moonlight-qt",
+   "estrelas": 19949
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "RPCS3",
+   "fala": "E o primeiro: RPCS3. Roda jogo de PS3 no PC, só com jogo seu.",
+   "legenda": "E o primeiro: RPCS3. Roda jogo de PS3 no PC, só com jogo seu.",
+   "visual": "Roda jogo de PS3 no PC, só com jogo seu.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "RPCS3/rpcs3",
+   "estrelas": 20566
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta PLAY e me segue. Qual jogo antigo você jogaria de novo?",
+   "legenda": "Comenta PLAY e me segue. Qual jogo antigo você jogaria de novo?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "a) número + barra de blocos",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "a) flash branco",
+  "camera": "e) câmera na mão",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de fone e controle, deitado no sofá",
+  "cenario": "sala de estar à noite com TV de tubo e fliperama"
+ },
+ "palavras": 88,
+ "duracao_estimada_s": 31.4
+}

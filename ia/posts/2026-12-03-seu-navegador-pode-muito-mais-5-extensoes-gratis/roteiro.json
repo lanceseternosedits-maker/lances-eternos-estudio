@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "EXTENSAO",
+ "tese": "Seu navegador pode muito mais: 5 extensões grátis",
+ "conceito": "novidade: contagem 5→1; extensões grátis pro navegador; mesa de manhã com notebook e café, mascote de fone e xícara, abrindo abas",
+ "brinde": "Links dos 5 + como instalar em 1 minuto",
+ "fontes": [
+  "https://github.com/gorhill/uBlock",
+  "https://github.com/darkreader/darkreader",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/Anarios/return-youtube-dislike"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Return YouTube Dislike 13.878, SponsorBlock 14.224, Bitwarden 14.368, Dark Reader 22.652, uBlock Origin 69.926; total 135.048.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEU NAVEGADOR PODE MUITO MAIS",
+   "fala": "Seu navegador faz isso de graça e ninguém te conta. A nº 1 é bizarra.",
+   "legenda": "Seu navegador faz isso de graça e ninguém te conta. A nº 1 é bizarra.",
+   "visual": "SEU NAVEGADOR PODE MUITO MAIS",
+   "itens": "extensoes-navegador",
+   "etiqueta": [
+    "SEU NAVEGADOR PODE MUITO MAIS",
+    "+135 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Return YouTube Dislike",
+   "fala": "Quinto: Return YouTube Dislike. Mostra de novo o número de dislikes.",
+   "legenda": "Quinto: Return YouTube Dislike. Mostra de novo o número de dislikes.",
+   "visual": "Mostra de novo o número de dislikes.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Anarios/return-youtube-dislike",
+   "estrelas": 13878
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "SponsorBlock",
+   "fala": "Quarto: SponsorBlock. Pula a parte de patrocínio dos vídeos.",
+   "legenda": "Quarto: SponsorBlock. Pula a parte de patrocínio dos vídeos.",
+   "visual": "Pula a parte de patrocínio dos vídeos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ajayyy/SponsorBlock",
+   "estrelas": 14224
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Bitwarden",
+   "fala": "Terceiro: Bitwarden. Guarda todas as suas senhas, de graça. Essa é legalzinha… comenta EXTENSAO que eu mando os cinco.",
+   "legenda": "Terceiro: Bitwarden. Guarda todas as suas senhas, de graça. Essa é legalzinha… comenta EXTENSAO que eu mando os cinco.",
+   "visual": "Guarda todas as suas senhas, de graça.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bitwarden/clients",
+   "estrelas": 14368
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Dark Reader",
+   "fala": "Segundo: Dark Reader. Deixa qualquer site em modo escuro.",
+   "legenda": "Segundo: Dark Reader. Deixa qualquer site em modo escuro.",
+   "visual": "Deixa qualquer site em modo escuro.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "darkreader/darkreader",
+   "estrelas": 22652
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "uBlock Origin",
+   "fala": "E o primeiro: uBlock Origin. Bloqueia anúncio e rastreador.",
+   "legenda": "E o primeiro: uBlock Origin. Bloqueia anúncio e rastreador.",
+   "visual": "Bloqueia anúncio e rastreador.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "gorhill/uBlock",
+   "estrelas": 69926
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta EXTENSAO e me segue. Quantas abas você tem abertas agora?",
+   "legenda": "Comenta EXTENSAO e me segue. Quantas abas você tem abertas agora?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "d) letreiro split-flap",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "d) virada de página",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "d) tela CONTINUE?",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de fone e xícara, abrindo abas",
+  "cenario": "mesa de manhã com notebook e café"
+ },
+ "palavras": 83,
+ "duracao_estimada_s": 29.6
+}

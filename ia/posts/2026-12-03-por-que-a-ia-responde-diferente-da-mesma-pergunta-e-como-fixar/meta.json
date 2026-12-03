@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-07",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "prompt",
+  "resposta",
+  "ChatGPT",
+  "truque"
+ ],
+ "fontes": [
+  "https://arxiv.org/abs/2205.11916",
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Pedir 'pense passo a passo' levou o acerto em problemas de matemática de 17,7% para 78,7% (Kojima et al., NeurIPS 2022, arXiv 2205.11916); a IA gera respostas por probabilidade, por isso a mesma pergunta pode ter respostas diferentes.",
+ "cta": "PEDIDO",
+ "polemica": false,
+ "candidato": "resposta-diferente-c1",
+ "primeiro_comentario": "💬 Comenta PEDIDO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-07 12:00",
+  "tiktok": "2026-12-07 12:00"
+ },
+ "vaga": 12,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 24%, abaixo do corte"
+}

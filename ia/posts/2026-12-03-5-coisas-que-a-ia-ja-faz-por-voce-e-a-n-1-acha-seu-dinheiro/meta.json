@@ -1,0 +1,32 @@
+{
+ "data": "2026-12-07",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "kit",
+  "assistente",
+  "contas",
+  "dinheiro",
+  "ChatGPT"
+ ],
+ "fontes": [
+  "https://www.science.org/doi/10.1126/science.adh2586",
+  "https://arxiv.org/abs/2205.11916"
+ ],
+ "prova_viral": "Estudo publicado na Science (2023): profissionais com ChatGPT levaram 40% menos tempo em tarefas de escrita, com 18% mais qualidade. Assistentes do kit Super Assistente de IA (R$ 17).",
+ "cta": "KIT",
+ "polemica": false,
+ "candidato": "5-coisas-ia-faz-por-voce-contas-c1",
+ "primeiro_comentario": "💬 Comenta KIT que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-07 19:30",
+  "tiktok": "2026-12-07 19:30"
+ },
+ "vaga": 13,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 38%, abaixo do corte"
+}

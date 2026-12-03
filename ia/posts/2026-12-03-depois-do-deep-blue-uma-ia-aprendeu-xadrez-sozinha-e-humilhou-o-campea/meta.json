@@ -1,0 +1,63 @@
+{
+ "data": "2026-12-04",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "história",
+  "xadrez",
+  "Deep Blue",
+  "Kasparov",
+  "campeão",
+  "AlphaZero",
+  "DeepMind"
+ ],
+ "fontes": [
+  "https://arxiv.org/abs/1712.01815",
+  "https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/"
+ ],
+ "prova_viral": "Artigo da DeepMind (arXiv 1712.01815, 05/12/2017): AlphaZero x Stockfish, 100 partidas, 28 vitórias, 72 empates, 0 derrotas; treino só com as regras e jogando contra si mesma. Aniversário de 9 anos em 05/12.",
+ "cta": "XADREZ",
+ "polemica": true,
+ "candidato": "alphazero-c4",
+ "primeiro_comentario": "💬 Comenta XADREZ que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "roteiro aguardando aprovação",
+ "horario": "21:30",
+ "horarios": {
+  "instagram": "2026-12-04 21:30",
+  "tiktok": "2026-12-04 21:30"
+ },
+ "vaga": 2,
+ "revisao": {
+  "veredito": "ajustado",
+  "resumo": "fatos e clareza ajustados",
+  "pareceres": [
+   {
+    "revisor": "vitor",
+    "veredito": "ajustar",
+    "nota": "Curiosidade sem ganho prático; gancho tem apelo e a história de xadrez já deu view."
+   },
+   {
+    "revisor": "fatos",
+    "veredito": "ajustar",
+    "nota": "Números batem com o artigo da DeepMind; 'campeão' é o Stockfish, frase do grande mestre atribuída."
+   },
+   {
+    "revisor": "gancho",
+    "veredito": "ajustar",
+    "nota": "Pergunta final virou de vida; 'salva' na fala."
+   },
+   {
+    "revisor": "clareza",
+    "veredito": "ajustar",
+    "nota": "Stockfish e abertura sem tradução."
+   }
+  ],
+  "ajustes": [
+   "falas, gancho e legenda ajustados conforme fatos, clareza e gancho"
+  ],
+  "em": "2026-12-03 05:09"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação"
+}

@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "JOGO",
+ "tese": "Seu PC joga e sua TV não? 5 programas grátis resolvem",
+ "conceito": "novidade: contagem 5→1; jogar o PC na TV e no celular; sala de estar à noite com TV de tubo e fliperama, mascote de fone e controle, deitado no sofá",
+ "brinde": "Links dos 5 + como ligar o jogo do PC na TV",
+ "fontes": [
+  "https://github.com/moonlight-stream/moonlight-qt",
+  "https://github.com/Blinue/Magpie",
+  "https://github.com/libretro/RetroArch",
+  "https://github.com/JosefNemec/Playnite",
+  "https://github.com/Genymobile/scrcpy"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Playnite 14.666, RetroArch 14.770, Magpie 16.709, Moonlight 19.949, scrcpy 156.432; total 222.526.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEU PC JOGA. SUA TV NÃO? 5 GRÁTIS",
+   "fala": "Seu PC joga pesado, mas sua TV não? Cinco programas grátis resolvem.",
+   "legenda": "Seu PC joga pesado, mas sua TV não? Cinco programas grátis resolvem.",
+   "visual": "SEU PC JOGA. SUA TV NÃO? 5 GRÁTIS",
+   "itens": "jogue-em-qualquer-tela",
+   "etiqueta": [
+    "SEU PC JOGA. SUA TV NÃO? 5 GRÁTIS",
+    "+222 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Playnite",
+   "fala": "Quinto: Playnite. Junta Steam, Epic e GOG numa tela.",
+   "legenda": "Quinto: Playnite. Junta Steam, Epic e GOG numa tela.",
+   "visual": "Junta Steam, Epic e GOG numa tela.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "JosefNemec/Playnite",
+   "estrelas": 14666
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "RetroArch",
+   "fala": "Quarto: RetroArch. Consoles clássicos num app só, com jogo seu.",
+   "legenda": "Quarto: RetroArch. Consoles clássicos num app só, com jogo seu.",
+   "visual": "Consoles clássicos num app só, com jogo seu.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "libretro/RetroArch",
+   "estrelas": 14770
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Magpie",
+   "fala": "Terceiro: Magpie. Estica o jogo pra tela cheia sem borrar. Essa é legalzinha… comenta JOGO que eu mando os cinco.",
+   "legenda": "Terceiro: Magpie. Estica o jogo pra tela cheia sem borrar. Essa é legalzinha… comenta JOGO que eu mando os cinco.",
+   "visual": "Estica o jogo pra tela cheia sem borrar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Blinue/Magpie",
+   "estrelas": 16709
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Moonlight",
+   "fala": "Segundo: Moonlight. Joga o jogo do seu PC na TV.",
+   "legenda": "Segundo: Moonlight. Joga o jogo do seu PC na TV.",
+   "visual": "Joga o jogo do seu PC na TV.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "moonlight-stream/moonlight-qt",
+   "estrelas": 19949
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "scrcpy",
+   "fala": "E o primeiro: scrcpy. Mostra e controla o celular no PC.",
+   "legenda": "E o primeiro: scrcpy. Mostra e controla o celular no PC.",
+   "visual": "Mostra e controla o celular no PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Genymobile/scrcpy",
+   "estrelas": 156432
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta JOGO e me segue. Você jogaria da cama ou do sofá?",
+   "legenda": "Comenta JOGO e me segue. Você jogaria da cama ou do sofá?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "b) carimbo batendo",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "b) chicote de câmera",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "b) pódio",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de fone e controle, deitado no sofá",
+  "cenario": "sala de estar à noite com TV de tubo e fliperama"
+ },
+ "palavras": 84,
+ "duracao_estimada_s": 30.0
+}

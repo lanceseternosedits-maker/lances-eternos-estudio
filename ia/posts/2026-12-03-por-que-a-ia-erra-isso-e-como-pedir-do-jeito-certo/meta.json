@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-06",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "limites",
+  "ChatGPT",
+  "truque",
+  "expectativa"
+ ],
+ "fontes": [
+  "https://arxiv.org/abs/2307.03172",
+  "https://arxiv.org/abs/2205.11916"
+ ],
+ "prova_viral": "Limites documentados: modelos perdem informação no meio de contextos longos (Liu et al., Lost in the Middle, arXiv 2307.03172, 2023) e erram contas longas sem ferramenta; dicas são práticas de uso, sem número inventado.",
+ "cta": "LIMITE",
+ "polemica": false,
+ "candidato": "ia-nao-faz-c2",
+ "primeiro_comentario": "💬 Comenta LIMITE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "13:00",
+ "horarios": {
+  "instagram": "2026-12-06 13:00",
+  "tiktok": "2026-12-06 13:00"
+ },
+ "vaga": 8,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 40%, abaixo do corte"
+}

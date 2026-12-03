@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-07",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "história",
+  "GPT-3",
+  "Guardian",
+  "jornalismo"
+ ],
+ "fontes": [
+  "https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3"
+ ],
+ "prova_viral": "The Guardian (08/09/2020): 'A robot wrote this entire article. Are you scared yet, human?', escrito pelo GPT-3 da OpenAI a partir de um pedido; o jornal informa que juntou partes de 8 versões.",
+ "cta": "ROBO",
+ "polemica": false,
+ "candidato": "guardian-gpt3-c1",
+ "primeiro_comentario": "💬 Comenta ROBO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "21:30",
+ "horarios": {
+  "instagram": "2026-12-07 21:30",
+  "tiktok": "2026-12-07 21:30"
+ },
+ "vaga": 14,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 36%, abaixo do corte"
+}

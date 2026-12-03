@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Você perde horas nisso toda semana e a IA faz em minutos",
+ "conceito": "novidade: contagem 5→1; 5 coisas que a IA faz por você; nº 1 = assistente Cardápio da semana (kit); cozinha clara de manhã com geladeira cheia de post-its, mascote de avental e touca, anotando",
+ "brinde": "DM do KIT (checkout do Super Assistente de IA)",
+ "fontes": [
+  "https://www.science.org/doi/10.1126/science.adh2586",
+  "https://arxiv.org/abs/2205.11916"
+ ],
+ "prova_viral": "Estudo publicado na Science (2023): profissionais com ChatGPT levaram 40% menos tempo em tarefas de escrita, com 18% mais qualidade. Assistentes do kit Super Assistente de IA (R$ 17).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ PERDE TEMPO COM ISSO. A IA NÃO",
+   "fala": "Você perde horas com isso toda semana, e a IA faz em minutos.",
+   "legenda": "Você perde horas com isso toda semana, e a IA faz em minutos.",
+   "visual": "VOCÊ PERDE TEMPO COM ISSO. A IA NÃO",
+   "itens": "5-coisas-ia-faz-por-voce-cardapio",
+   "etiqueta": [
+    "VOCÊ PERDE TEMPO COM ISSO. A IA NÃO",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Revisor de mensagens",
+   "fala": "Quinto: Revisor de mensagens. Melhora o texto antes de você mandar.",
+   "legenda": "Quinto: Revisor de mensagens. Melhora o texto antes de você mandar.",
+   "visual": "Melhora o texto antes de você mandar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Personal de treino",
+   "fala": "Quarto: Personal de treino. Monta o treino pro seu tempo livre.",
+   "legenda": "Quarto: Personal de treino. Monta o treino pro seu tempo livre.",
+   "visual": "Monta o treino pro seu tempo livre.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Organizador da semana",
+   "fala": "Terceiro: Organizador da semana. Coloca seus compromissos em ordem. Essa é legalzinha… comenta KIT que eu mando os cinco.",
+   "legenda": "Terceiro: Organizador da semana. Coloca seus compromissos em ordem. Essa é legalzinha… comenta KIT que eu mando os cinco.",
+   "visual": "Coloca seus compromissos em ordem.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Professor de inglês",
+   "fala": "Segundo: Professor de inglês. Corrige você e explica o erro.",
+   "legenda": "Segundo: Professor de inglês. Corrige você e explica o erro.",
+   "visual": "Corrige você e explica o erro.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Cardápio da semana",
+   "fala": "E o primeiro: Cardápio da semana. Faz o menu e a lista de compras com o que você tem.",
+   "legenda": "E o primeiro: Cardápio da semana. Faz o menu e a lista de compras com o que você tem.",
+   "visual": "Faz o menu e a lista de compras com o que você tem.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. O que você mais cansa de decidir toda semana?",
+   "legenda": "Comenta KIT e me segue. O que você mais cansa de decidir toda semana?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "f) escrito à mão",
+  "contador": "f) termômetro",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "f) zoom atravessando uma tela",
+  "camera": "e) câmera na mão",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de avental e touca, anotando",
+  "cenario": "cozinha clara de manhã com geladeira cheia de post-its"
+ },
+ "palavras": 97,
+ "duracao_estimada_s": 34.6
+}

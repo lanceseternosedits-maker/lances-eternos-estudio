@@ -1,0 +1,4 @@
+Comenta XADREZ que eu te mando os links ♟️
+Em 2017 a AlphaZero, da DeepMind, aprendeu xadrez só com as regras e venceu o Stockfish sem perder nenhuma de 100 partidas. 3 fatos: 1) treinou jogando contra si mesma; 2) 28 vitórias e 72 empates; 3) ninguém ensinou abertura. Salva pra contar pra alguém.
+Você ensinaria isso pro seu filho?
+#xadrez #ia #deepmind #historia #tecnologia

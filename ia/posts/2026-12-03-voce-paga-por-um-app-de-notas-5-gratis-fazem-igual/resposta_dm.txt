@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis no lugar do Notion:
+1. AFFiNE: github.com/toeverything/AFFiNE
+2. AppFlowy: github.com/AppFlowy-IO/AppFlowy
+3. Joplin: github.com/laurent22/joplin
+4. Logseq: github.com/logseq/logseq
+5. Outline: github.com/outline/outline
+Pra começar: Joplin é o mais simples; AppFlowy é o mais parecido com o Notion.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-07",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "navegador",
+  "extensões",
+  "YouTube",
+  "senhas",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/gorhill/uBlock",
+  "https://github.com/darkreader/darkreader",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/Anarios/return-youtube-dislike"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Return YouTube Dislike 13.878, SponsorBlock 14.224, Bitwarden 14.368, Dark Reader 22.652, uBlock Origin 69.926; total 135.048.",
+ "cta": "EXTENSAO",
+ "polemica": false,
+ "candidato": "extensoes-navegador-c3",
+ "primeiro_comentario": "💬 Comenta EXTENSAO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-07 06:00",
+  "tiktok": "2026-12-07 06:00"
+ },
+ "vaga": 11,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 43%, abaixo do corte"
+}

@@ -1,0 +1,3 @@
+Aqui está o prompt que faz a IA admitir quando não sabe: "Responda só com o que você tem certeza. Se não tiver certeza, diga 'não sei'. Dê a fonte de cada fato e diga onde eu posso conferir." Cola no começo da conversa.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

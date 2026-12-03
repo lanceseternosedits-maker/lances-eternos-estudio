@@ -1,0 +1,4 @@
+Aqui está a fonte da história: o artigo da DeepMind (arxiv.org/abs/1712.01815) e o resumo oficial deles: deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/. Curiosidade extra: ela aprendeu xadrez, shogi e go com o mesmo método.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.
+O resultado é do artigo de 2017 (100 partidas); a versão revisada na Science (2018) usou mais partidas.

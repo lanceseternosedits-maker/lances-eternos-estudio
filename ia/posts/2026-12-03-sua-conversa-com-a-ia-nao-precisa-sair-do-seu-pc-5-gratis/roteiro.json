@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "OFFLINE",
+ "tese": "Sua conversa com a IA não precisa sair do seu PC: 5 grátis",
+ "conceito": "novidade: contagem 5→1; IA de conversa que roda no PC sem internet; escritório à noite com cofre aberto e notebook brilhando, mascote de capuz e fone, digitando",
+ "brinde": "Links dos 5 + passo a passo pra instalar o primeiro",
+ "fontes": [
+  "https://github.com/ollama/ollama",
+  "https://github.com/open-webui/open-webui",
+  "https://github.com/ggml-org/llama.cpp",
+  "https://github.com/nomic-ai/gpt4all",
+  "https://github.com/janhq/jan"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Jan 46.357, GPT4All 77.332, llama.cpp 137.079, Open WebUI 160.113, Ollama 188.945; total 609.826.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SUA CONVERSA SAI DO SEU PC. DESNECESSÁRIO",
+   "fala": "Tudo que você digita no chat vai pra nuvem. Cinco IAs grátis não mandam nada.",
+   "legenda": "Tudo que você digita no chat vai pra nuvem. Cinco IAs grátis não mandam nada.",
+   "visual": "SUA CONVERSA SAI DO SEU PC. DESNECESSÁRIO",
+   "itens": "ia-sem-internet-chatgpt",
+   "etiqueta": [
+    "SUA CONVERSA SAI DO SEU PC. DESNECESSÁRIO",
+    "+609 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Jan",
+   "fala": "Quinto: Jan. Chat de IA que roda 100% sem internet.",
+   "legenda": "Quinto: Jan. Chat de IA que roda 100% sem internet.",
+   "visual": "Chat de IA que roda 100% sem internet.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "janhq/jan",
+   "estrelas": 46357
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "GPT4All",
+   "fala": "Quarto: GPT4All. IA no seu PC, sem mandar nada pra fora.",
+   "legenda": "Quarto: GPT4All. IA no seu PC, sem mandar nada pra fora.",
+   "visual": "IA no seu PC, sem mandar nada pra fora.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "nomic-ai/gpt4all",
+   "estrelas": 77332
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "llama.cpp",
+   "fala": "Terceiro: llama.cpp. O motor que faz a IA caber no seu PC. Essa é legalzinha… comenta OFFLINE que eu mando os cinco.",
+   "legenda": "Terceiro: llama.cpp. O motor que faz a IA caber no seu PC. Essa é legalzinha… comenta OFFLINE que eu mando os cinco.",
+   "visual": "O motor que faz a IA caber no seu PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ggml-org/llama.cpp",
+   "estrelas": 137079
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Open WebUI",
+   "fala": "Segundo: Open WebUI. Uma tela igual ao ChatGPT, só sua.",
+   "legenda": "Segundo: Open WebUI. Uma tela igual ao ChatGPT, só sua.",
+   "visual": "Uma tela igual ao ChatGPT, só sua.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "open-webui/open-webui",
+   "estrelas": 160113
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Ollama",
+   "fala": "E o primeiro: Ollama. Instala uma IA no PC com um comando.",
+   "legenda": "E o primeiro: Ollama. Instala uma IA no PC com um comando.",
+   "visual": "Instala uma IA no PC com um comando.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ollama/ollama",
+   "estrelas": 188945
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta OFFLINE e me segue. O que você nunca colocaria num chat online?",
+   "legenda": "Comenta OFFLINE e me segue. O que você nunca colocaria num chat online?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "c) letreiro neon",
+  "nome": "d) letreiro split-flap",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "d) virada de página",
+  "camera": "d) órbita",
+  "fechamento": "d) tela CONTINUE?",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de capuz e fone, digitando",
+  "cenario": "escritório à noite com cofre aberto e notebook brilhando"
+ },
+ "palavras": 93,
+ "duracao_estimada_s": 33.2
+}

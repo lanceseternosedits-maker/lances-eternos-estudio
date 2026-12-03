@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-06",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Notion",
+  "notas",
+  "produtividade",
+  "grátis",
+  "organização"
+ ],
+ "fontes": [
+  "https://github.com/toeverything/AFFiNE",
+  "https://github.com/AppFlowy-IO/AppFlowy",
+  "https://github.com/laurent22/joplin",
+  "https://github.com/logseq/logseq",
+  "https://github.com/outline/outline"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Outline 41.461, Logseq 45.785, Joplin 57.460, AppFlowy 79.902, AFFiNE 81.878; total 306.486.",
+ "cta": "NOTAS",
+ "polemica": false,
+ "candidato": "notion-gratis-c2",
+ "primeiro_comentario": "💬 Comenta NOTAS que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "09:00",
+ "horarios": {
+  "instagram": "2026-12-06 09:00",
+  "tiktok": "2026-12-06 09:00"
+ },
+ "vaga": 7,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 51%, abaixo do corte"
+}

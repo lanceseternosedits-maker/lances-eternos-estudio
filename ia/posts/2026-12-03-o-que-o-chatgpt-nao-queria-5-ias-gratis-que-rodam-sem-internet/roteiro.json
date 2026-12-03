@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "OFFLINE",
+ "tese": "O que o ChatGPT não queria: 5 programas grátis que rodam IA sem internet",
+ "conceito": "novidade: contagem 5→1; IA de conversa que roda no PC sem internet; escritório à noite com cofre aberto e notebook brilhando, mascote de capuz e fone, digitando",
+ "brinde": "Links dos 5 + passo a passo pra instalar o primeiro",
+ "fontes": [
+  "https://github.com/ollama/ollama",
+  "https://github.com/open-webui/open-webui",
+  "https://github.com/ggml-org/llama.cpp",
+  "https://github.com/nomic-ai/gpt4all",
+  "https://github.com/janhq/jan"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Jan 46.357, GPT4All 77.332, llama.cpp 137.079, Open WebUI 160.113, Ollama 188.945; total 609.826.",
+ "obs": "GPT4All sem atualização desde 05/2025 (aviso do revisor); Open WebUI usa licença própria (não é open source OSI); 'sem internet' vale depois de baixar o modelo.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O CHATGPT NÃO QUERIA: IA OFFLINE",
+   "fala": "O ChatGPT não queria isso: cinco programas grátis rodam IA sem internet.",
+   "legenda": "O ChatGPT não queria isso: cinco programas grátis rodam IA sem internet.",
+   "visual": "O QUE O CHATGPT NÃO QUERIA: IA OFFLINE",
+   "itens": "ia-sem-internet-chatgpt",
+   "etiqueta": [
+    "O QUE O CHATGPT NÃO QUERIA: IA OFFLINE",
+    "+609 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Jan",
+   "fala": "Quinto: Jan. Chat de IA que roda 100% sem internet.",
+   "legenda": "Quinto: Jan. Chat de IA que roda 100% sem internet.",
+   "visual": "Chat de IA que roda 100% sem internet.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "janhq/jan",
+   "estrelas": 46357
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "GPT4All",
+   "fala": "Quarto: GPT4All. IA no seu PC, sem mandar nada pra fora.",
+   "legenda": "Quarto: GPT4All. IA no seu PC, sem mandar nada pra fora.",
+   "visual": "IA no seu PC, sem mandar nada pra fora.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "nomic-ai/gpt4all",
+   "estrelas": 77332
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "llama.cpp",
+   "fala": "Terceiro: llama.cpp. O motor que faz a IA caber no seu PC. Essa é legalzinha… comenta OFFLINE que eu mando os cinco.",
+   "legenda": "Terceiro: llama.cpp. O motor que faz a IA caber no seu PC. Essa é legalzinha… comenta OFFLINE que eu mando os cinco.",
+   "visual": "O motor que faz a IA caber no seu PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ggml-org/llama.cpp",
+   "estrelas": 137079
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Open WebUI",
+   "fala": "Segundo: Open WebUI. Uma tela estilo ChatGPT pra usar com o Ollama.",
+   "legenda": "Segundo: Open WebUI. Uma tela estilo ChatGPT pra usar com o Ollama.",
+   "visual": "Uma tela igual ao ChatGPT, só sua.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "open-webui/open-webui",
+   "estrelas": 160113
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Ollama",
+   "fala": "E o primeiro: Ollama. Roda IAs tipo ChatGPT no seu PC, de graça.",
+   "legenda": "E o primeiro: Ollama. Roda IAs tipo ChatGPT no seu PC, de graça.",
+   "visual": "Instala uma IA no PC com um comando.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ollama/ollama",
+   "estrelas": 188945
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta OFFLINE e me segue. O que você nunca colocaria num chat online?",
+   "legenda": "Comenta OFFLINE e me segue. O que você nunca colocaria num chat online?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "c) máquina de escrever",
+  "contador": "c) velocímetro circular",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "c) íris circular",
+  "camera": "c) travelling lateral",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "e) Caveat",
+  "mascote": "de capuz e fone, digitando",
+  "cenario": "escritório à noite com cofre aberto e notebook brilhando"
+ },
+ "palavras": 93,
+ "duracao_estimada_s": 33.2
+}

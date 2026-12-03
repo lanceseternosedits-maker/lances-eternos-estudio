@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "NOTAS",
+ "tese": "O que o Notion não queria: 5 programas grátis fazem boa parte do que ele faz",
+ "conceito": "novidade: contagem 5→1; alternativas grátis ao Notion; mesa de trabalho de manhã com caderno e janela ensolarada, mascote de óculos e crachá, digitando",
+ "brinde": "Links dos 5 + qual serve pra cada uso",
+ "fontes": [
+  "https://github.com/toeverything/AFFiNE",
+  "https://github.com/AppFlowy-IO/AppFlowy",
+  "https://github.com/laurent22/joplin",
+  "https://github.com/logseq/logseq",
+  "https://github.com/outline/outline"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Outline 41.461, Logseq 45.785, Joplin 57.460, AppFlowy 79.902, AFFiNE 81.878; total 306.486.",
+ "obs": "Outline usa licença BSL (não é open source OSI); Logseq: versão estável de 2024, versão nova em teste.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O NOTION NÃO QUERIA: 5 GRÁTIS",
+   "fala": "Você paga o Notion? Cinco programas grátis fazem boa parte do que ele faz.",
+   "legenda": "Você paga o Notion? Cinco programas grátis fazem boa parte do que ele faz.",
+   "visual": "O QUE O NOTION NÃO QUERIA: 5 GRÁTIS",
+   "itens": "notion-gratis",
+   "etiqueta": [
+    "O QUE O NOTION NÃO QUERIA: 5 GRÁTIS",
+    "+306 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Outline",
+   "fala": "Quinto: Outline. Central de documentos pra equipe; você hospeda o servidor.",
+   "legenda": "Quinto: Outline. Central de documentos pra equipe; você hospeda o servidor.",
+   "visual": "Base de conhecimento bonita pra equipe.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "outline/outline",
+   "estrelas": 41461
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Logseq",
+   "fala": "Quarto: Logseq. Notas em tópicos, guardadas no seu PC.",
+   "legenda": "Quarto: Logseq. Notas em tópicos, guardadas no seu PC.",
+   "visual": "Notas em tópicos, guardadas no seu PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "logseq/logseq",
+   "estrelas": 45785
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Joplin",
+   "fala": "Terceiro: Joplin. Notas iguais em todos os aparelhos, com senha. Essa é legalzinha… comenta NOTAS que eu mando os cinco.",
+   "legenda": "Terceiro: Joplin. Notas iguais em todos os aparelhos, com senha. Essa é legalzinha… comenta NOTAS que eu mando os cinco.",
+   "visual": "Notas com sincronização e criptografia.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "laurent22/joplin",
+   "estrelas": 57460
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "AppFlowy",
+   "fala": "Segundo: AppFlowy. Páginas e tarefas estilo Notion.",
+   "legenda": "Segundo: AppFlowy. Páginas e tarefas estilo Notion.",
+   "visual": "Páginas e tarefas estilo Notion.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "AppFlowy-IO/AppFlowy",
+   "estrelas": 79902
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "AFFiNE",
+   "fala": "E o primeiro: AFFiNE. Notas, lousa e tarefas num lugar só.",
+   "legenda": "E o primeiro: AFFiNE. Notas, lousa e tarefas num lugar só.",
+   "visual": "Notas, lousa e tarefas num lugar só.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "toeverything/AFFiNE",
+   "estrelas": 81878
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta NOTAS e me segue. O que você anota no celular todo dia?",
+   "legenda": "Comenta NOTAS e me segue. O que você anota no celular todo dia?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "a) número + barra de blocos",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "a) flash branco",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de óculos e crachá, digitando",
+  "cenario": "mesa de trabalho de manhã com caderno e janela ensolarada"
+ },
+ "palavras": 85,
+ "duracao_estimada_s": 30.4
+}

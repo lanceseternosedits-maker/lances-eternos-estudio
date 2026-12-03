@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-05",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "alucinação",
+  "ChatGPT",
+  "fonte",
+  "truque"
+ ],
+ "fontes": [
+  "https://arxiv.org/abs/2205.11916",
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Modelos de linguagem podem gerar texto errado com tom confiante (documentado em estudos e nas próprias páginas de ajuda de OpenAI, Anthropic e Google); as 5 checagens são práticas de verificação, sem número inventado.",
+ "cta": "CHECA",
+ "polemica": false,
+ "candidato": "ia-inventando-c1",
+ "primeiro_comentario": "💬 Comenta CHECA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "13:00",
+ "horarios": {
+  "instagram": "2026-12-05 13:00",
+  "tiktok": "2026-12-05 13:00"
+ },
+ "vaga": 4,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 37%, abaixo do corte"
+}

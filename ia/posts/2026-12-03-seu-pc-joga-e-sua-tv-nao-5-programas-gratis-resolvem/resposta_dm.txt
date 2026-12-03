@@ -1,0 +1,8 @@
+Aqui estão os 5 programas grátis pra jogar em qualquer tela (RetroArch só com jogo que é seu):
+1. Moonlight: github.com/moonlight-stream/moonlight-qt
+2. Magpie: github.com/Blinue/Magpie
+3. RetroArch: github.com/libretro/RetroArch
+4. Playnite: github.com/JosefNemec/Playnite
+5. scrcpy: github.com/Genymobile/scrcpy
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

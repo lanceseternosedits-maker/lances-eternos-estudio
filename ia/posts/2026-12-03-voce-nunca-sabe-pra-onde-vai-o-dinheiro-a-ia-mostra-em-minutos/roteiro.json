@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Você nunca sabe pra onde vai o dinheiro? A IA mostra em minutos",
+ "conceito": "novidade: contagem 5→1; 5 coisas que a IA faz por você; nº 1 = assistente Contas da casa (kit); escritório em casa com calculadora e envelopes, mascote de visor verde e calculadora",
+ "brinde": "DM do KIT (checkout do Super Assistente de IA)",
+ "fontes": [
+  "https://www.science.org/doi/10.1126/science.adh2586",
+  "https://arxiv.org/abs/2205.11916"
+ ],
+ "prova_viral": "Estudo publicado na Science (2023): profissionais com ChatGPT levaram 40% menos tempo em tarefas de escrita, com 18% mais qualidade. Assistentes do kit Super Assistente de IA (R$ 17).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ DESCONFIA DA SUA FATURA?",
+   "fala": "Você fecha o mês sem saber onde foi o dinheiro? A IA mostra.",
+   "legenda": "Você fecha o mês sem saber onde foi o dinheiro? A IA mostra.",
+   "visual": "VOCÊ DESCONFIA DA SUA FATURA?",
+   "itens": "5-coisas-ia-faz-por-voce-contas",
+   "etiqueta": [
+    "VOCÊ DESCONFIA DA SUA FATURA?",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Parceiro de estudos",
+   "fala": "Quinto: Parceiro de estudos. Explica a matéria e faz perguntas pra você.",
+   "legenda": "Quinto: Parceiro de estudos. Explica a matéria e faz perguntas pra você.",
+   "visual": "Explica a matéria e faz perguntas pra você.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Revisor de mensagens",
+   "fala": "Quarto: Revisor de mensagens. Deixa o texto claro antes de enviar.",
+   "legenda": "Quarto: Revisor de mensagens. Deixa o texto claro antes de enviar.",
+   "visual": "Deixa o texto claro antes de enviar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Professor de inglês",
+   "fala": "Terceiro: Professor de inglês. Treina conversa e corrige. Essa é legalzinha… comenta KIT que eu mando os cinco.",
+   "legenda": "Terceiro: Professor de inglês. Treina conversa e corrige. Essa é legalzinha… comenta KIT que eu mando os cinco.",
+   "visual": "Treina conversa e corrige.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Organizador da semana",
+   "fala": "Segundo: Organizador da semana. Põe seus compromissos em ordem.",
+   "legenda": "Segundo: Organizador da semana. Põe seus compromissos em ordem.",
+   "visual": "Põe seus compromissos em ordem.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Contas da casa",
+   "fala": "E o primeiro: Contas da casa. Organiza gastos e mostra pra onde vai o dinheiro.",
+   "legenda": "E o primeiro: Contas da casa. Organiza gastos e mostra pra onde vai o dinheiro.",
+   "visual": "Organiza gastos e mostra pra onde vai o dinheiro.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Pra onde vai o seu dinheiro todo mês?",
+   "legenda": "Comenta KIT e me segue. Pra onde vai o seu dinheiro todo mês?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "b) carimbo batendo",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "b) chicote de câmera",
+  "camera": "e) câmera na mão",
+  "fechamento": "b) pódio",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de visor verde e calculadora",
+  "cenario": "escritório em casa com calculadora e envelopes"
+ },
+ "palavras": 91,
+ "duracao_estimada_s": 32.5
+}

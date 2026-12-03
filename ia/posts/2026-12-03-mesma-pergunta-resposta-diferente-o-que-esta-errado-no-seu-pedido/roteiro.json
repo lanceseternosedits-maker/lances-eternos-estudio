@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "PEDIDO",
+ "tese": "Mesma pergunta, resposta diferente: o que está errado no seu pedido",
+ "conceito": "como funciona: contagem 5→1; por que a IA responde diferente da mesma pergunta e 5 ajustes; cassino de mentirinha com dados gigantes, mascote de gravata borboleta, jogando dados",
+ "brinde": "Modelo de pedido pronto",
+ "fontes": [
+  "https://arxiv.org/abs/2205.11916",
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Pedir 'pense passo a passo' levou o acerto em problemas de matemática de 17,7% para 78,7% (Kojima et al., NeurIPS 2022, arXiv 2205.11916); a IA gera respostas por probabilidade, por isso a mesma pergunta pode ter respostas diferentes.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "MESMA PERGUNTA, RESPOSTA DIFERENTE",
+   "fala": "Mesma pergunta, resposta diferente. O problema está no seu pedido.",
+   "legenda": "Mesma pergunta, resposta diferente. O problema está no seu pedido.",
+   "visual": "MESMA PERGUNTA, RESPOSTA DIFERENTE",
+   "itens": "resposta-diferente",
+   "etiqueta": [
+    "MESMA PERGUNTA, RESPOSTA DIFERENTE",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Diga quem você é",
+   "fala": "Quinto: Diga quem você é. Conte seu contexto pra resposta ficar sua.",
+   "legenda": "Quinto: Diga quem você é. Conte seu contexto pra resposta ficar sua.",
+   "visual": "Conte seu contexto pra resposta ficar sua.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Dê um exemplo",
+   "fala": "Quarto: Dê um exemplo. Mostre como você quer a resposta.",
+   "legenda": "Quarto: Dê um exemplo. Mostre como você quer a resposta.",
+   "visual": "Mostre como você quer a resposta.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Peça passo a passo",
+   "fala": "Terceiro: Peça passo a passo. Pedir pra pensar por etapas melhora a resposta. Essa é legalzinha… comenta PEDIDO que eu mando os cinco.",
+   "legenda": "Terceiro: Peça passo a passo. Pedir pra pensar por etapas melhora a resposta. Essa é legalzinha… comenta PEDIDO que eu mando os cinco.",
+   "visual": "Pedir pra pensar por etapas melhora a resposta.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Peça perguntas antes",
+   "fala": "Segundo: Peça perguntas antes. Deixe ela te perguntar o que falta.",
+   "legenda": "Segundo: Peça perguntas antes. Deixe ela te perguntar o que falta.",
+   "visual": "Deixe ela te perguntar o que falta.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Defina o formato",
+   "fala": "E o primeiro: Defina o formato. Diga se quer lista, tabela ou texto curto.",
+   "legenda": "E o primeiro: Defina o formato. Diga se quer lista, tabela ou texto curto.",
+   "visual": "Diga se quer lista, tabela ou texto curto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta PEDIDO e me segue. O que você mais pede pra IA no dia a dia?",
+   "legenda": "Comenta PEDIDO e me segue. O que você mais pede pra IA no dia a dia?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "c) letreiro neon",
+  "nome": "f) escrito à mão",
+  "contador": "f) termômetro",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "f) zoom atravessando uma tela",
+  "camera": "c) travelling lateral",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "e) Caveat",
+  "mascote": "de gravata borboleta, jogando dados",
+  "cenario": "cassino de mentirinha com dados gigantes"
+ },
+ "palavras": 96,
+ "duracao_estimada_s": 34.3
+}

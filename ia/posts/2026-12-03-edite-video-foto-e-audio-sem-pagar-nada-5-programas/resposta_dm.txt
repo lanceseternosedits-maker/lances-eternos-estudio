@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis no lugar dos pagos da Adobe:
+1. Penpot: github.com/penpot/penpot
+2. Shotcut: github.com/mltframework/shotcut
+3. Audacity: github.com/audacity/audacity
+4. darktable: github.com/darktable-org/darktable
+5. Krita: github.com/KDE/krita
+Todos são legais e gratuitos, é só baixar do site oficial.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

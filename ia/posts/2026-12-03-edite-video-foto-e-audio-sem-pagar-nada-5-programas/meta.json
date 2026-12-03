@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-06",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Adobe",
+  "edição",
+  "design",
+  "vídeo",
+  "foto",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/penpot/penpot",
+  "https://github.com/mltframework/shotcut",
+  "https://github.com/audacity/audacity",
+  "https://github.com/darktable-org/darktable",
+  "https://github.com/KDE/krita"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Krita 10.863, darktable 13.554, Shotcut 15.857, Audacity 19.237, Penpot 63.099; total 122.610.",
+ "cta": "ADOBE",
+ "polemica": false,
+ "candidato": "adobe-gratis-c3",
+ "primeiro_comentario": "💬 Comenta ADOBE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "19:00",
+ "horarios": {
+  "instagram": "2026-12-06 19:00",
+  "tiktok": "2026-12-06 19:00"
+ },
+ "vaga": 9,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 48%, abaixo do corte"
+}

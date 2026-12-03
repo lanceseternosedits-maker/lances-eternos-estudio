@@ -8110,6 +8110,556 @@
    "label": "sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github",
    "data": "2026-11-29",
    "score": null
+  },
+  {
+   "id": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "tipo": "post",
+   "label": "10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "cta:GATO",
+   "tipo": "cta",
+   "label": "GATO"
+  },
+  {
+   "id": "tema:Google Brain",
+   "tipo": "tema",
+   "label": "Google Brain"
+  },
+  {
+   "id": "tema:gato",
+   "tipo": "tema",
+   "label": "gato"
+  },
+  {
+   "id": "tema:visão computacional",
+   "tipo": "tema",
+   "label": "visão computacional"
+  },
+  {
+   "id": "fonte:https://www.nytimes.com/2012/06/26/technology/in-a-big-network-of-computers-evidence-of-machine-learning.html",
+   "tipo": "fonte",
+   "label": "https://www.nytimes.com/2012/06/26/technology/in-a-big-network-of-computers-evidence-of-machine-learning.html"
+  },
+  {
+   "id": "fonte:https://arxiv.org/abs/1112.6209",
+   "tipo": "fonte",
+   "label": "https://arxiv.org/abs/1112.6209"
+  },
+  {
+   "id": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia",
+   "tipo": "post",
+   "label": "5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "cta:PEDIDO",
+   "tipo": "cta",
+   "label": "PEDIDO"
+  },
+  {
+   "id": "tema:resposta",
+   "tipo": "tema",
+   "label": "resposta"
+  },
+  {
+   "id": "tema:truque",
+   "tipo": "tema",
+   "label": "truque"
+  },
+  {
+   "id": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje",
+   "tipo": "post",
+   "label": "5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "tema:rotina",
+   "tipo": "tema",
+   "label": "rotina"
+  },
+  {
+   "id": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas",
+   "tipo": "post",
+   "label": "5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "tema:dinheiro",
+   "tipo": "tema",
+   "label": "dinheiro"
+  },
+  {
+   "id": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma",
+   "tipo": "post",
+   "label": "5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "cta:LIMITE",
+   "tipo": "cta",
+   "label": "LIMITE"
+  },
+  {
+   "id": "tema:limites",
+   "tipo": "tema",
+   "label": "limites"
+  },
+  {
+   "id": "tema:expectativa",
+   "tipo": "tema",
+   "label": "expectativa"
+  },
+  {
+   "id": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro",
+   "tipo": "post",
+   "label": "5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana",
+   "tipo": "post",
+   "label": "5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar",
+   "tipo": "post",
+   "label": "a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar",
+   "tipo": "post",
+   "label": "a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "cta:CHECA",
+   "tipo": "cta",
+   "label": "CHECA"
+  },
+  {
+   "id": "tema:alucinação",
+   "tipo": "tema",
+   "label": "alucinação"
+  },
+  {
+   "id": "tema:fonte",
+   "tipo": "tema",
+   "label": "fonte"
+  },
+  {
+   "id": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha",
+   "tipo": "post",
+   "label": "a-ia-que-aprendeu-a-jogar-em-equipe-sozinha",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv",
+   "tipo": "post",
+   "label": "a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis",
+   "tipo": "post",
+   "label": "acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "cta:EXTENSAO",
+   "tipo": "cta",
+   "label": "EXTENSAO"
+  },
+  {
+   "id": "fonte:https://github.com/darkreader/darkreader",
+   "tipo": "fonte",
+   "label": "https://github.com/darkreader/darkreader"
+  },
+  {
+   "id": "fonte:https://github.com/bitwarden/clients",
+   "tipo": "fonte",
+   "label": "https://github.com/bitwarden/clients"
+  },
+  {
+   "id": "fonte:https://github.com/Anarios/return-youtube-dislike",
+   "tipo": "fonte",
+   "label": "https://github.com/Anarios/return-youtube-dislike"
+  },
+  {
+   "id": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu",
+   "tipo": "post",
+   "label": "cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro",
+   "tipo": "post",
+   "label": "de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra",
+   "tipo": "post",
+   "label": "de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "tipo": "post",
+   "label": "depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "tema:xadrez",
+   "tipo": "tema",
+   "label": "xadrez"
+  },
+  {
+   "id": "tema:Kasparov",
+   "tipo": "tema",
+   "label": "Kasparov"
+  },
+  {
+   "id": "tema:campeão",
+   "tipo": "tema",
+   "label": "campeão"
+  },
+  {
+   "id": "tema:AlphaZero",
+   "tipo": "tema",
+   "label": "AlphaZero"
+  },
+  {
+   "id": "tema:DeepMind",
+   "tipo": "tema",
+   "label": "DeepMind"
+  },
+  {
+   "id": "fonte:https://arxiv.org/abs/1712.01815",
+   "tipo": "fonte",
+   "label": "https://arxiv.org/abs/1712.01815"
+  },
+  {
+   "id": "fonte:https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/",
+   "tipo": "fonte",
+   "label": "https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/"
+  },
+  {
+   "id": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas",
+   "tipo": "post",
+   "label": "edite-video-foto-e-audio-sem-pagar-nada-5-programas",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "fonte:https://github.com/audacity/audacity",
+   "tipo": "fonte",
+   "label": "https://github.com/audacity/audacity"
+  },
+  {
+   "id": "fonte:https://github.com/KDE/krita",
+   "tipo": "fonte",
+   "label": "https://github.com/KDE/krita"
+  },
+  {
+   "id": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada",
+   "tipo": "post",
+   "label": "ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis",
+   "tipo": "post",
+   "label": "jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido",
+   "tipo": "post",
+   "label": "mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar",
+   "tipo": "post",
+   "label": "o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia",
+   "tipo": "post",
+   "label": "o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia",
+   "tipo": "post",
+   "label": "o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos",
+   "tipo": "post",
+   "label": "o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro",
+   "tipo": "post",
+   "label": "o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet",
+   "tipo": "post",
+   "label": "o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce",
+   "tipo": "post",
+   "label": "o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "tipo": "post",
+   "label": "o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "cta:NOTAS",
+   "tipo": "cta",
+   "label": "NOTAS"
+  },
+  {
+   "id": "tema:Notion",
+   "tipo": "tema",
+   "label": "Notion"
+  },
+  {
+   "id": "tema:notas",
+   "tipo": "tema",
+   "label": "notas"
+  },
+  {
+   "id": "fonte:https://github.com/toeverything/AFFiNE",
+   "tipo": "fonte",
+   "label": "https://github.com/toeverything/AFFiNE"
+  },
+  {
+   "id": "fonte:https://github.com/outline/outline",
+   "tipo": "fonte",
+   "label": "https://github.com/outline/outline"
+  },
+  {
+   "id": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc",
+   "tipo": "post",
+   "label": "o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "fonte:https://github.com/RPCS3/rpcs3",
+   "tipo": "fonte",
+   "label": "https://github.com/RPCS3/rpcs3"
+  },
+  {
+   "id": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador",
+   "tipo": "post",
+   "label": "o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal",
+   "tipo": "post",
+   "label": "o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "tema:GPT-3",
+   "tipo": "tema",
+   "label": "GPT-3"
+  },
+  {
+   "id": "tema:Guardian",
+   "tipo": "tema",
+   "label": "Guardian"
+  },
+  {
+   "id": "tema:jornalismo",
+   "tipo": "tema",
+   "label": "jornalismo"
+  },
+  {
+   "id": "fonte:https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3",
+   "tipo": "fonte",
+   "label": "https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3"
+  },
+  {
+   "id": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples",
+   "tipo": "post",
+   "label": "pegue-a-ia-mentindo-em-5-passos-simples",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo",
+   "tipo": "post",
+   "label": "por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar",
+   "tipo": "post",
+   "label": "por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis",
+   "tipo": "post",
+   "label": "seu-navegador-pode-muito-mais-5-extensoes-gratis",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis",
+   "tipo": "post",
+   "label": "seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem",
+   "tipo": "post",
+   "label": "seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis",
+   "tipo": "post",
+   "label": "sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis",
+   "tipo": "post",
+   "label": "suas-notas-guardadas-so-no-seu-pc-5-apps-gratis",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo",
+   "tipo": "post",
+   "label": "uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea",
+   "tipo": "post",
+   "label": "uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea",
+   "data": "2026-12-04",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis",
+   "tipo": "post",
+   "label": "uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive",
+   "tipo": "post",
+   "label": "uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo",
+   "tipo": "post",
+   "label": "voce-notaria-que-o-texto-do-jornal-era-de-um-robo",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos",
+   "tipo": "post",
+   "label": "voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos",
+   "data": "2026-12-07",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem",
+   "tipo": "post",
+   "label": "voce-paga-assinatura-por-isso-5-programas-gratis-fazem",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual",
+   "tipo": "post",
+   "label": "voce-paga-por-um-app-de-notas-5-gratis-fazem-igual",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir",
+   "tipo": "post",
+   "label": "voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir",
+   "data": "2026-12-06",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos",
+   "tipo": "post",
+   "label": "voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos",
+   "data": "2026-12-05",
+   "score": null
+  },
+  {
+   "id": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez",
+   "tipo": "post",
+   "label": "zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez",
+   "data": "2026-12-04",
+   "score": null
   }
  ],
  "links": [
@@ -8288,6 +8838,18 @@
   {
    "source": "tema:senhas",
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
   },
   {
    "source": "empresa:1Password",
@@ -9470,6 +10032,206 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "rede:instagram",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
    "source": "rede:tiktok",
    "target": "2026-11-01-anthropic-ipo-p3"
   },
@@ -10560,6 +11322,206 @@
   {
    "source": "rede:tiktok",
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
    "source": "rede:youtube",
@@ -11830,6 +12792,206 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "horario:20h",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
    "source": "2026-11-01-github-agentes",
    "target": "tema:programação"
   },
@@ -11978,6 +13140,30 @@
    "target": "2026-11-22-5-projetos-gratis-pra-ia-trabalhar-por-voce"
   },
   {
+   "source": "tema:IA local",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "tema:IA local",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "tema:IA local",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "tema:navegador",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:navegador",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "tema:navegador",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
    "source": "tema:privacidade",
    "target": "2026-11-02-trend-esculacho"
   },
@@ -11996,6 +13182,18 @@
   {
    "source": "tema:privacidade",
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
+  },
+  {
+   "source": "tema:privacidade",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "tema:privacidade",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "tema:privacidade",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
   },
   {
    "source": "empresa:Opera",
@@ -12192,6 +13390,30 @@
   {
    "source": "tema:produtividade",
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
+  },
+  {
+   "source": "tema:produtividade",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "tema:produtividade",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "tema:produtividade",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "tema:organização",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "tema:organização",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "tema:organização",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
   },
   {
    "source": "2026-11-01-semana-em-ia",
@@ -12438,6 +13660,18 @@
    "target": "2026-11-02-trend-esculacho"
   },
   {
+   "source": "tema:extensões",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:extensões",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "tema:extensões",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
    "source": "2026-11-02-ferramentas-gratis",
    "target": "cta:GRATIS"
   },
@@ -12610,6 +13844,38 @@
    "target": "2026-11-26-o-que-a-nvidia-nao-queria-5-programas-gratis-no-seu-pc"
   },
   {
+   "source": "tema:jogos",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
    "source": "2026-11-02-gemini-carbon",
    "target": "cta:CARBON"
   },
@@ -12780,6 +14046,18 @@
   {
    "source": "cta:FOTO",
    "target": "2026-11-11-ia-edita-foto"
+  },
+  {
+   "source": "tema:design",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "tema:design",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "tema:design",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
    "source": "2026-11-03-riverside-agentes",
@@ -14142,6 +15420,206 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
    "source": "empresa:Anthropic (Claude)",
    "target": "2026-11-07-5-skills"
   },
@@ -15470,6 +16948,206 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "pilar:reel",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
    "source": "formato:palco",
    "target": "2026-11-07-ia-erra-morango"
   },
@@ -15764,6 +17442,26 @@
   {
    "source": "formato:palco",
    "target": "2026-11-16-treinar-custa-milhoes"
+  },
+  {
+   "source": "cta:XADREZ",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "cta:XADREZ",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "cta:XADREZ",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "cta:XADREZ",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "cta:XADREZ",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
    "source": "fonte:https://www.chessprogramming.org/Kasparov_versus_Deep_Blue_1997",
@@ -16438,6 +18136,46 @@
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
   },
   {
+   "source": "cta:KIT",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
    "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
    "target": "2026-11-16-5-coisas-que-a-ia-faz-por-voce"
   },
@@ -16490,6 +18228,70 @@
    "target": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-semana"
   },
   {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
    "source": "fonte:https://www.hbs.edu/faculty/Pages/item.aspx?num=64700",
    "target": "2026-11-21-5-coisas-que-a-ia-faz-por-voce-golpe"
   },
@@ -16524,6 +18326,82 @@
   {
    "source": "fonte:https://arxiv.org/abs/2205.11916",
    "target": "2026-11-23-5-truques-pra-ia-parar-de-inventar"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2205.11916",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
    "source": "2026-11-08-nintendo",
@@ -16580,6 +18458,18 @@
   {
    "source": "cta:JOGO",
    "target": "2026-11-26-o-que-a-nvidia-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "cta:JOGO",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "cta:JOGO",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "cta:JOGO",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
    "source": "tema:games",
@@ -16922,6 +18812,18 @@
    "target": "2026-11-23-5-truques-pra-ia-nao-esquecer-o-que-voce-disse"
   },
   {
+   "source": "fonte:https://arxiv.org/abs/2307.03172",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2307.03172",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/2307.03172",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
    "source": "fonte:https://docs.claude.com/en/docs/build-with-claude/context-windows",
    "target": "2026-11-12-ia-esquece-o-comeco"
   },
@@ -17048,6 +18950,14 @@
   {
    "source": "2026-11-09-playstation-no-pc",
    "target": "fonte:https://github.com/LoreanXavier/pt-pc"
+  },
+  {
+   "source": "cta:PLAY",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "cta:PLAY",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
   },
   {
    "source": "2026-11-09-programas-caros-gratis",
@@ -17926,6 +19836,18 @@
    "target": "2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android"
   },
   {
+   "source": "fonte:https://github.com/Genymobile/scrcpy",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "fonte:https://github.com/Genymobile/scrcpy",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/Genymobile/scrcpy",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "2026-11-13-corrida-sem-motorista",
    "target": "cta:CARRO"
   },
@@ -18228,6 +20150,26 @@
   {
    "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
    "target": "2026-11-23-seu-pc-vira-console-de-sala-5-projetos-gratis-pra-jogar"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
    "source": "2026-11-13-linux-em-todo-lugar",
@@ -18906,6 +20848,26 @@
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
   },
   {
+   "source": "tema:celular",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "tema:console",
    "target": "2026-11-17-jogos-no-celular-e-no-mac"
   },
@@ -19130,6 +21092,26 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "tema:PC",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "fonte:https://www.rockstargames.com/br/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026",
    "target": "2026-11-17-gta6-5-fatos-meia-noite"
   },
@@ -19282,6 +21264,26 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "tema:Nvidia",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "tema:Nvidia",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "tema:Nvidia",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:Nvidia",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "tema:Nvidia",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "tema:história",
    "target": "2026-11-17-clipe-do-word"
   },
@@ -19344,6 +21346,62 @@
   {
    "source": "tema:história",
    "target": "2026-11-23-5-vexames-famosos-da-ia"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
    "source": "tema:GPU",
@@ -19922,6 +21980,26 @@
    "target": "2026-11-23-seu-pc-vira-console-de-sala-5-projetos-gratis-pra-jogar"
   },
   {
+   "source": "tema:TV",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "tema:projetos",
    "target": "2026-11-17-ias-que-trabalham-por-voce"
   },
@@ -20062,6 +22140,46 @@
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
   },
   {
+   "source": "tema:assistente",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
    "source": "tema:kit",
    "target": "2026-11-18-5-coisas-ia-faz-mensagens"
   },
@@ -20104,6 +22222,46 @@
   {
    "source": "tema:kit",
    "target": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-semana"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
    "source": "tema:golpe",
@@ -20574,6 +22732,206 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
    "source": "tema:github",
    "target": "2026-11-18-ia-no-pc-sem-placa-nvidia"
   },
@@ -20780,6 +23138,18 @@
   {
    "source": "fonte:https://github.com/mltframework/shotcut",
    "target": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github"
+  },
+  {
+   "source": "fonte:https://github.com/mltframework/shotcut",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "fonte:https://github.com/mltframework/shotcut",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "fonte:https://github.com/mltframework/shotcut",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
    "source": "fonte:https://github.com/HandBrake/HandBrake",
@@ -21174,6 +23544,18 @@
    "target": "fonte:https://github.com/FrigadeHQ/yogurt"
   },
   {
+   "source": "cta:ROBO",
+   "target": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal"
+  },
+  {
+   "source": "cta:ROBO",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "cta:ROBO",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
    "source": "tema:automação",
    "target": "2026-11-22-5-projetos-gratis-pra-ia-trabalhar-por-voce"
   },
@@ -21446,6 +23828,18 @@
    "target": "2026-11-23-sua-placa-nvidia-roda-ia-de-graca-5-projetos"
   },
   {
+   "source": "fonte:https://github.com/open-webui/open-webui",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "fonte:https://github.com/open-webui/open-webui",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/open-webui/open-webui",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
    "source": "2026-11-18-como-a-ia-acha-o-melhor-momento-do-video",
    "target": "cta:CORTE"
   },
@@ -21566,12 +23960,36 @@
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
   },
   {
+   "source": "fonte:https://github.com/janhq/jan",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "fonte:https://github.com/janhq/jan",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/janhq/jan",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
    "source": "fonte:https://github.com/nomic-ai/gpt4all",
    "target": "2026-11-20-5-coisas-ia-faz-janta"
   },
   {
    "source": "fonte:https://github.com/nomic-ai/gpt4all",
    "target": "2026-11-20-5-coisas-ia-faz-semana-organizada"
+  },
+  {
+   "source": "fonte:https://github.com/nomic-ai/gpt4all",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "fonte:https://github.com/nomic-ai/gpt4all",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/nomic-ai/gpt4all",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
   },
   {
    "source": "fonte:https://github.com/ggml-org/llama.cpp",
@@ -21592,6 +24010,18 @@
   {
    "source": "fonte:https://github.com/ggml-org/llama.cpp",
    "target": "2026-11-23-sua-placa-nvidia-roda-ia-de-graca-5-projetos"
+  },
+  {
+   "source": "fonte:https://github.com/ggml-org/llama.cpp",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "fonte:https://github.com/ggml-org/llama.cpp",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/ggml-org/llama.cpp",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
   },
   {
    "source": "fonte:https://github.com/ollama/ollama",
@@ -21642,6 +24072,18 @@
    "target": "2026-11-23-sua-placa-nvidia-roda-ia-de-graca-5-projetos"
   },
   {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
    "source": "2026-11-18-ia-que-ganhou-dos-campeoes-de-dota",
    "target": "cta:DOTA"
   },
@@ -21666,16 +24108,64 @@
    "target": "2026-11-18-openai-five-vence-os-campeoes-de-dota"
   },
   {
+   "source": "cta:DOTA",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "cta:DOTA",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "cta:DOTA",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
    "source": "tema:Dota 2",
    "target": "2026-11-18-openai-five-vence-os-campeoes-de-dota"
+  },
+  {
+   "source": "tema:Dota 2",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "tema:Dota 2",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "tema:Dota 2",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
   },
   {
    "source": "tema:OpenAI Five",
    "target": "2026-11-18-openai-five-vence-os-campeoes-de-dota"
   },
   {
+   "source": "tema:OpenAI Five",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "tema:OpenAI Five",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "tema:OpenAI Five",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
    "source": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
    "target": "2026-11-18-openai-five-vence-os-campeoes-de-dota"
+  },
+  {
+   "source": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
   },
   {
    "source": "2026-11-18-openai-five-vence-os-campeoes-de-dota",
@@ -21684,6 +24174,18 @@
   {
    "source": "2026-11-18-openai-five-vence-os-campeoes-de-dota",
    "target": "fonte:https://openai.com/index/openai-five/"
+  },
+  {
+   "source": "fonte:https://openai.com/index/openai-five/",
+   "target": "2026-12-03-a-ia-que-aprendeu-a-jogar-em-equipe-sozinha"
+  },
+  {
+   "source": "fonte:https://openai.com/index/openai-five/",
+   "target": "2026-12-03-cinco-robos-contra-os-campeoes-mundiais-o-placar-surpreendeu"
+  },
+  {
+   "source": "fonte:https://openai.com/index/openai-five/",
+   "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
   },
   {
    "source": "2026-11-18-por-que-a-ia-fica-lenta",
@@ -21878,6 +24380,26 @@
    "target": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-quatro-gratis-e-um-contas-da-casa"
   },
   {
+   "source": "tema:contas",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "tema:contas",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:contas",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:contas",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "tema:contas",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
    "source": "2026-11-19-clipe-do-word-o-assistente-que-todo-mundo-odiou",
    "target": "fonte:https://support.microsoft.com/office"
   },
@@ -21940,6 +24462,18 @@
   {
    "source": "2026-11-19-quanta-memoria-de-video-pra-rodar-ia",
    "target": "tema:programas"
+  },
+  {
+   "source": "tema:Ollama",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "tema:Ollama",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "tema:Ollama",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
   },
   {
    "source": "tema:programas",
@@ -22168,6 +24702,26 @@
   {
    "source": "fonte:https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
    "target": "2026-11-23-seu-pc-vira-console-de-sala-5-projetos-gratis-pra-jogar"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
    "source": "2026-11-20-5-projetos-gratis-pro-seu-celular-e-sua-tv",
@@ -22418,6 +24972,74 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "tema:grátis",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
    "source": "fonte:https://github.com/syncthing/syncthing",
    "target": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix"
   },
@@ -22524,6 +25146,94 @@
   {
    "source": "tema:ChatGPT",
    "target": "2026-11-23-5-vexames-famosos-da-ia"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
    "source": "2026-11-21-5-coisas-pra-saber-antes-de-comprar-placa-pra-ia",
@@ -22712,6 +25422,18 @@
   {
    "source": "tema:vídeo",
    "target": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github"
+  },
+  {
+   "source": "tema:vídeo",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "tema:vídeo",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "tema:vídeo",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
    "source": "fonte:https://github.com/videolan/vlc",
@@ -22990,6 +25712,14 @@
    "target": "fonte:https://spectrum.ieee.org/how-ibms-deep-blue-beat-world-champion-chess-player-garry-kasparov"
   },
   {
+   "source": "tema:Deep Blue",
+   "target": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea"
+  },
+  {
+   "source": "tema:Deep Blue",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
    "source": "2026-11-22-5-apps-que-nasceram-pequenos",
    "target": "cta:APPS"
   },
@@ -23024,6 +25754,18 @@
   {
    "source": "tema:YouTube",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
+  },
+  {
+   "source": "tema:YouTube",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:YouTube",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "tema:YouTube",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
   },
   {
    "source": "2026-11-22-5-celulares-que-mudaram-o-mundo",
@@ -23274,6 +26016,26 @@
    "target": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-quatro-gratis-e-um-cardapio"
   },
   {
+   "source": "tema:cardápio",
+   "target": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje"
+  },
+  {
+   "source": "tema:cardápio",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "tema:cardápio",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "tema:cardápio",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "tema:cardápio",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
    "source": "tema:bombando",
    "target": "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade"
   },
@@ -23406,6 +26168,18 @@
    "target": "2026-11-23-5-truques-pra-ia-parar-de-inventar"
   },
   {
+   "source": "tema:prompt",
+   "target": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia"
+  },
+  {
+   "source": "tema:prompt",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "tema:prompt",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
    "source": "2026-11-23-5-truques-pra-ia-nao-esquecer-o-que-voce-disse",
    "target": "tema:memória"
   },
@@ -23454,6 +26228,18 @@
    "target": "fonte:https://github.com/AppFlowy-IO/AppFlowy"
   },
   {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
    "source": "fonte:https://github.com/laurent22/joplin",
    "target": "2026-11-26-5-apps-gratis-pra-quando-o-wi-fi-cai"
   },
@@ -23472,6 +26258,30 @@
   {
    "source": "fonte:https://github.com/laurent22/joplin",
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "fonte:https://github.com/AppFlowy-IO/AppFlowy",
+   "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
+  },
+  {
+   "source": "fonte:https://github.com/AppFlowy-IO/AppFlowy",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/AppFlowy-IO/AppFlowy",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
   },
   {
    "source": "2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android",
@@ -23614,6 +26424,26 @@
    "target": "2026-11-26-o-que-a-nvidia-nao-queria-5-programas-gratis-no-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "fonte:https://github.com/brunodev85/winlator",
    "target": "2026-11-23-seu-celular-roda-jogo-de-pc-5-projetos-de-fas-rodando"
   },
@@ -23686,6 +26516,18 @@
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
   },
   {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
    "source": "fonte:https://github.com/FreeTubeApp/FreeTube",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
   },
@@ -23700,6 +26542,18 @@
   {
    "source": "fonte:https://github.com/gorhill/uBlock",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
   },
   {
    "source": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis",
@@ -23742,8 +26596,68 @@
    "target": "fonte:https://github.com/upscayl/upscayl"
   },
   {
+   "source": "cta:ADOBE",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "cta:ADOBE",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "cta:ADOBE",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "tema:Adobe",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "tema:Adobe",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "tema:Adobe",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "tema:foto",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "tema:foto",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "tema:foto",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
    "source": "fonte:https://github.com/darktable-org/darktable",
    "target": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github"
+  },
+  {
+   "source": "fonte:https://github.com/darktable-org/darktable",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "fonte:https://github.com/darktable-org/darktable",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "fonte:https://github.com/darktable-org/darktable",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "fonte:https://github.com/penpot/penpot",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "fonte:https://github.com/penpot/penpot",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "fonte:https://github.com/penpot/penpot",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
    "source": "fonte:https://github.com/upscayl/upscayl",
@@ -23792,6 +26706,18 @@
   {
    "source": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github",
    "target": "tema:edição"
+  },
+  {
+   "source": "tema:edição",
+   "target": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas"
+  },
+  {
+   "source": "tema:edição",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "tema:edição",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
    "source": "2026-11-26-5-ajudas-da-ia-que-voce-ainda-nao-usa",
@@ -24010,6 +26936,18 @@
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
   },
   {
+   "source": "cta:OFFLINE",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "cta:OFFLINE",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "cta:OFFLINE",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
    "source": "tema:offline",
    "target": "2026-11-26-5-programas-gratis-que-funcionam-sem-internet"
   },
@@ -24024,6 +26962,18 @@
   {
    "source": "tema:offline",
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
+  },
+  {
+   "source": "tema:offline",
+   "target": "2026-12-03-o-que-o-chatgpt-nao-queria-5-ias-gratis-que-rodam-sem-internet"
+  },
+  {
+   "source": "tema:offline",
+   "target": "2026-12-03-sua-conversa-com-a-ia-nao-precisa-sair-do-seu-pc-5-gratis"
+  },
+  {
+   "source": "tema:offline",
+   "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
   },
   {
    "source": "fonte:https://github.com/kiwix/kiwix-android",
@@ -24378,6 +27328,26 @@
    "target": "2026-11-26-o-que-a-nvidia-nao-queria-5-programas-gratis-no-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/Blinue/Magpie",
+   "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
+  },
+  {
+   "source": "fonte:https://github.com/Blinue/Magpie",
+   "target": "2026-12-03-jogue-o-seu-pc-no-sofa-da-sala-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/Blinue/Magpie",
+   "target": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/Blinue/Magpie",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/Blinue/Magpie",
+   "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
    "source": "2026-11-26-5-programas-gratis-que-colocam-sua-placa-pra-trabalhar",
    "target": "fonte:https://github.com/SYSTRAN/faster-whisper"
   },
@@ -24596,6 +27566,554 @@
   {
    "source": "fonte:https://github.com/kovidgoyal/calibre",
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
+  },
+  {
+   "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "target": "cta:GATO"
+  },
+  {
+   "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "target": "tema:Google Brain"
+  },
+  {
+   "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "target": "tema:gato"
+  },
+  {
+   "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "target": "tema:visão computacional"
+  },
+  {
+   "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "target": "fonte:https://www.nytimes.com/2012/06/26/technology/in-a-big-network-of-computers-evidence-of-machine-learning.html"
+  },
+  {
+   "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
+   "target": "fonte:https://arxiv.org/abs/1112.6209"
+  },
+  {
+   "source": "cta:GATO",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "cta:GATO",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "tema:Google Brain",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "tema:Google Brain",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "tema:gato",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "tema:gato",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "tema:visão computacional",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "tema:visão computacional",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "fonte:https://www.nytimes.com/2012/06/26/technology/in-a-big-network-of-computers-evidence-of-machine-learning.html",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "fonte:https://www.nytimes.com/2012/06/26/technology/in-a-big-network-of-computers-evidence-of-machine-learning.html",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/1112.6209",
+   "target": "2026-12-03-a-ia-do-google-descobriu-o-que-e-um-gato-sem-ninguem-ensinar"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/1112.6209",
+   "target": "2026-12-03-o-neuronio-que-so-reagia-a-gatos-e-mudou-a-ia"
+  },
+  {
+   "source": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia",
+   "target": "cta:PEDIDO"
+  },
+  {
+   "source": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia",
+   "target": "tema:resposta"
+  },
+  {
+   "source": "2026-12-03-5-ajustes-no-pedido-que-melhoram-qualquer-resposta-da-ia",
+   "target": "tema:truque"
+  },
+  {
+   "source": "cta:PEDIDO",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "cta:PEDIDO",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "tema:resposta",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "tema:resposta",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-mesma-pergunta-resposta-diferente-o-que-esta-errado-no-seu-pedido"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-por-que-a-ia-responde-diferente-da-mesma-pergunta-e-como-fixar"
+  },
+  {
+   "source": "tema:truque",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "2026-12-03-5-assistentes-de-ia-prontos-pra-colar-e-usar-hoje",
+   "target": "tema:rotina"
+  },
+  {
+   "source": "tema:rotina",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-economiza-sua-semana"
+  },
+  {
+   "source": "tema:rotina",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-hoje-e-a-n-1-e-bizarra"
+  },
+  {
+   "source": "tema:rotina",
+   "target": "2026-12-03-o-que-o-chatgpt-plus-nao-queria-5-coisas-que-a-ia-gratis-faz-por-voce"
+  },
+  {
+   "source": "tema:rotina",
+   "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "2026-12-03-5-assistentes-prontos-e-o-ultimo-cuida-das-suas-contas",
+   "target": "tema:dinheiro"
+  },
+  {
+   "source": "tema:dinheiro",
+   "target": "2026-12-03-5-coisas-que-a-ia-ja-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:dinheiro",
+   "target": "2026-12-03-de-graca-5-coisas-que-a-ia-faz-por-voce-e-a-n-1-acha-seu-dinheiro"
+  },
+  {
+   "source": "tema:dinheiro",
+   "target": "2026-12-03-o-que-o-banco-nao-queria-a-ia-gratis-mostra-pra-onde-vai-seu-dinheiro"
+  },
+  {
+   "source": "tema:dinheiro",
+   "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma",
+   "target": "cta:LIMITE"
+  },
+  {
+   "source": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma",
+   "target": "tema:limites"
+  },
+  {
+   "source": "2026-12-03-5-coisas-que-a-ia-ainda-nao-faz-e-o-truque-de-cada-uma",
+   "target": "tema:expectativa"
+  },
+  {
+   "source": "cta:LIMITE",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "cta:LIMITE",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "tema:limites",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "tema:limites",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "tema:expectativa",
+   "target": "2026-12-03-por-que-a-ia-erra-isso-e-como-pedir-do-jeito-certo"
+  },
+  {
+   "source": "tema:expectativa",
+   "target": "2026-12-03-voce-pede-errado-pra-ia-5-limites-que-mudam-seu-jeito-de-pedir"
+  },
+  {
+   "source": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar",
+   "target": "cta:CHECA"
+  },
+  {
+   "source": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar",
+   "target": "tema:alucinação"
+  },
+  {
+   "source": "2026-12-03-a-ia-inventa-e-voce-nao-percebe-5-jeitos-de-pegar",
+   "target": "tema:fonte"
+  },
+  {
+   "source": "cta:CHECA",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "cta:CHECA",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "tema:alucinação",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "tema:alucinação",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "tema:fonte",
+   "target": "2026-12-03-o-chatgpt-errou-sorriu-e-voce-acreditou-5-jeitos-de-checar"
+  },
+  {
+   "source": "tema:fonte",
+   "target": "2026-12-03-pegue-a-ia-mentindo-em-5-passos-simples"
+  },
+  {
+   "source": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis",
+   "target": "cta:EXTENSAO"
+  },
+  {
+   "source": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis",
+   "target": "fonte:https://github.com/darkreader/darkreader"
+  },
+  {
+   "source": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis",
+   "target": "fonte:https://github.com/bitwarden/clients"
+  },
+  {
+   "source": "2026-12-03-acabe-com-anuncio-e-propaganda-chata-5-extensoes-gratis",
+   "target": "fonte:https://github.com/Anarios/return-youtube-dislike"
+  },
+  {
+   "source": "cta:EXTENSAO",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "cta:EXTENSAO",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/darkreader/darkreader",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "fonte:https://github.com/darkreader/darkreader",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/Anarios/return-youtube-dislike",
+   "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
+  },
+  {
+   "source": "fonte:https://github.com/Anarios/return-youtube-dislike",
+   "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "tema:xadrez"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "tema:Kasparov"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "tema:campeão"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "tema:AlphaZero"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "tema:DeepMind"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "fonte:https://arxiv.org/abs/1712.01815"
+  },
+  {
+   "source": "2026-12-03-depois-do-deep-blue-uma-ia-aprendeu-xadrez-sozinha-e-humilhou-o-campea",
+   "target": "fonte:https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/"
+  },
+  {
+   "source": "tema:xadrez",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "tema:xadrez",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "tema:xadrez",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "tema:xadrez",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "tema:Kasparov",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "tema:campeão",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "tema:AlphaZero",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "tema:AlphaZero",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "tema:AlphaZero",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "tema:AlphaZero",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "tema:DeepMind",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "tema:DeepMind",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "tema:DeepMind",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "tema:DeepMind",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/1712.01815",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/1712.01815",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/1712.01815",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "fonte:https://arxiv.org/abs/1712.01815",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "fonte:https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/",
+   "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
+  },
+  {
+   "source": "fonte:https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/",
+   "target": "2026-12-03-o-novo-rei-do-xadrez-se-ensinou-sozinho-em-menos-de-um-dia"
+  },
+  {
+   "source": "fonte:https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/",
+   "target": "2026-12-03-uma-ia-jogou-milhoes-de-partidas-contra-ela-mesma-e-virou-campea"
+  },
+  {
+   "source": "fonte:https://deepmind.google/discover/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/",
+   "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas",
+   "target": "fonte:https://github.com/audacity/audacity"
+  },
+  {
+   "source": "2026-12-03-edite-video-foto-e-audio-sem-pagar-nada-5-programas",
+   "target": "fonte:https://github.com/KDE/krita"
+  },
+  {
+   "source": "fonte:https://github.com/audacity/audacity",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "fonte:https://github.com/audacity/audacity",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/krita",
+   "target": "2026-12-03-o-que-a-adobe-nao-queria-5-programas-gratis-no-lugar-dos-pagos"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/krita",
+   "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "target": "cta:NOTAS"
+  },
+  {
+   "source": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "target": "tema:Notion"
+  },
+  {
+   "source": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "target": "tema:notas"
+  },
+  {
+   "source": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "target": "fonte:https://github.com/toeverything/AFFiNE"
+  },
+  {
+   "source": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
+   "target": "fonte:https://github.com/outline/outline"
+  },
+  {
+   "source": "cta:NOTAS",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "cta:NOTAS",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "tema:Notion",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "tema:Notion",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "tema:notas",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "tema:notas",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "fonte:https://github.com/toeverything/AFFiNE",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/toeverything/AFFiNE",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "fonte:https://github.com/outline/outline",
+   "target": "2026-12-03-suas-notas-guardadas-so-no-seu-pc-5-apps-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/outline/outline",
+   "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "2026-12-03-o-que-o-playstation-nao-queria-5-programas-gratis-no-seu-pc",
+   "target": "fonte:https://github.com/RPCS3/rpcs3"
+  },
+  {
+   "source": "fonte:https://github.com/RPCS3/rpcs3",
+   "target": "2026-12-03-seu-pc-joga-ate-jogo-de-playstation-5-programas-gratis"
+  },
+  {
+   "source": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal",
+   "target": "tema:GPT-3"
+  },
+  {
+   "source": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal",
+   "target": "tema:Guardian"
+  },
+  {
+   "source": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal",
+   "target": "tema:jornalismo"
+  },
+  {
+   "source": "2026-12-03-o-robo-que-prometeu-vir-em-paz-num-artigo-de-jornal",
+   "target": "fonte:https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3"
+  },
+  {
+   "source": "tema:GPT-3",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "tema:GPT-3",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "tema:Guardian",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "tema:Guardian",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "tema:jornalismo",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "tema:jornalismo",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "fonte:https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3",
+   "target": "2026-12-03-uma-ia-escreveu-um-artigo-inteiro-num-dos-maiores-jornais-do-mundo"
+  },
+  {
+   "source": "fonte:https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3",
+   "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
   }
  ]
 }

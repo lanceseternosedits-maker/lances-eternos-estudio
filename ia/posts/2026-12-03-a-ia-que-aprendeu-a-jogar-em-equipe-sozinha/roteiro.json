@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "DOTA",
+ "tese": "A IA que aprendeu a jogar em equipe sozinha",
+ "conceito": "historia: contagem 5→1; a IA que venceu os campeões mundiais de Dota 2; arena de e-sports com plateia, mascote de headset e jaqueta, no palco",
+ "brinde": "Link da matéria oficial + 1 curiosidade",
+ "fontes": [
+  "https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+  "https://openai.com/index/openai-five/"
+ ],
+ "prova_viral": "OpenAI (13/04/2019): OpenAI Five venceu a OG, campeã mundial de Dota 2, por 2 a 0 em São Francisco; treino por auto-jogo (OpenAI).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA QUE JOGA EM EQUIPE",
+   "fala": "Ninguém ensinou trabalho em equipe pra essa IA. Ela aprendeu sozinha.",
+   "legenda": "Ninguém ensinou trabalho em equipe pra essa IA. Ela aprendeu sozinha.",
+   "visual": "A IA QUE JOGA EM EQUIPE",
+   "itens": "openai-five",
+   "etiqueta": [
+    "A IA QUE JOGA EM EQUIPE",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Treino absurdo",
+   "fala": "Quinto: Treino absurdo. Treinou jogando contra si mesma, milhares de anos de partida.",
+   "legenda": "Quinto: Treino absurdo. Treinou jogando contra si mesma, milhares de anos de partida.",
+   "visual": "Treinou jogando contra si mesma, milhares de anos de partida.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Cinco robôs",
+   "fala": "Quarto: Cinco robôs. Cinco IAs jogando em equipe, sem falar.",
+   "legenda": "Quarto: Cinco robôs. Cinco IAs jogando em equipe, sem falar.",
+   "visual": "Cinco IAs jogando em equipe, sem falar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Contra os campeões",
+   "fala": "Terceiro: Contra os campeões. Em abril de 2019 enfrentou a OG, campeã mundial. Essa é legalzinha… comenta DOTA que eu mando os cinco.",
+   "legenda": "Terceiro: Contra os campeões. Em abril de 2019 enfrentou a OG, campeã mundial. Essa é legalzinha… comenta DOTA que eu mando os cinco.",
+   "visual": "Em abril de 2019 enfrentou a OG, campeã mundial.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Placar de 2 a 0",
+   "fala": "Segundo: Placar de 2 a 0. A IA venceu as duas partidas.",
+   "legenda": "Segundo: Placar de 2 a 0. A IA venceu as duas partidas.",
+   "visual": "A IA venceu as duas partidas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Jogo aberto",
+   "fala": "E o primeiro: Jogo aberto. Depois abriu pra qualquer pessoa tentar vencer.",
+   "legenda": "E o primeiro: Jogo aberto. Depois abriu pra qualquer pessoa tentar vencer.",
+   "visual": "Depois abriu pra qualquer pessoa tentar vencer.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta DOTA e me segue. Você jogaria contra uma IA no trabalho?",
+   "legenda": "Comenta DOTA e me segue. Você jogaria contra uma IA no trabalho?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "a) número + barra de blocos",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "a) flash branco",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de headset e jaqueta, no palco",
+  "cenario": "arena de e-sports com plateia"
+ },
+ "palavras": 93,
+ "duracao_estimada_s": 33.2
+}

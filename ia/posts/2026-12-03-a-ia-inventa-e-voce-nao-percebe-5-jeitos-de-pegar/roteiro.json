@@ -1,0 +1,127 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "CHECA",
+ "tese": "A IA inventa e você não percebe: 5 jeitos de pegar",
+ "conceito": "como funciona: contagem 5→1; como pegar a IA inventando; mesa de detetive com lupa e pastas, mascote de capa e lupa, investigando",
+ "brinde": "Prompt anti-invenção pronto",
+ "fontes": [
+  "https://arxiv.org/abs/2205.11916",
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Modelos de linguagem podem gerar texto errado com tom confiante (documentado em estudos e nas próprias páginas de ajuda de OpenAI, Anthropic e Google); as 5 checagens são práticas de verificação, sem número inventado.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA INVENTA E VOCÊ NÃO PERCEBE",
+   "fala": "A IA inventa fatos com a maior cara de pau. Veja como pegar ela.",
+   "legenda": "A IA inventa fatos com a maior cara de pau. Veja como pegar ela.",
+   "visual": "A IA INVENTA E VOCÊ NÃO PERCEBE",
+   "itens": "ia-inventando",
+   "etiqueta": [
+    "A IA INVENTA E VOCÊ NÃO PERCEBE",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Peça a fonte",
+   "fala": "Quinto: Peça a fonte. Pede o link e abre o link de verdade.",
+   "legenda": "Quinto: Peça a fonte. Pede o link e abre o link de verdade.",
+   "visual": "Pede o link e abre o link de verdade.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Pergunte de novo",
+   "fala": "Quarto: Pergunte de novo. Se a resposta muda, desconfie.",
+   "legenda": "Quarto: Pergunte de novo. Se a resposta muda, desconfie.",
+   "visual": "Se a resposta muda, desconfie.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Diga não sei",
+   "fala": "Terceiro: Diga não sei. Peça pra ela dizer não sei quando faltar dado. Essa é legalzinha… comenta CHECA que eu mando os cinco.",
+   "legenda": "Terceiro: Diga não sei. Peça pra ela dizer não sei quando faltar dado. Essa é legalzinha… comenta CHECA que eu mando os cinco.",
+   "visual": "Peça pra ela dizer não sei quando faltar dado.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Confira o número",
+   "fala": "Segundo: Confira o número. Data e valor, sempre no site oficial.",
+   "legenda": "Segundo: Confira o número. Data e valor, sempre no site oficial.",
+   "visual": "Data e valor, sempre no site oficial.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Peça o contra",
+   "fala": "E o primeiro: Peça o contra. Pergunte onde a resposta pode estar errada.",
+   "legenda": "E o primeiro: Peça o contra. Pergunte onde a resposta pode estar errada.",
+   "visual": "Pergunte onde a resposta pode estar errada.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta CHECA e me segue. Em que você já pegou a IA errando?",
+   "legenda": "Comenta CHECA e me segue. Em que você já pegou a IA errando?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "a) número + barra de blocos",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "a) flash branco",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de capa e lupa, investigando",
+  "cenario": "mesa de detetive com lupa e pastas"
+ },
+ "palavras": 96,
+ "duracao_estimada_s": 34.3
+}

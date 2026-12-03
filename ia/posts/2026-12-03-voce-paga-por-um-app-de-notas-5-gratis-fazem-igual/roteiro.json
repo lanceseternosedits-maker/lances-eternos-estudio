@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "NOTAS",
+ "tese": "Você paga por um app de notas? 5 grátis fazem igual",
+ "conceito": "novidade: contagem 5→1; alternativas grátis ao Notion; mesa de trabalho de manhã com caderno e janela ensolarada, mascote de óculos e crachá, digitando",
+ "brinde": "Links dos 5 + qual serve pra cada uso",
+ "fontes": [
+  "https://github.com/toeverything/AFFiNE",
+  "https://github.com/AppFlowy-IO/AppFlowy",
+  "https://github.com/laurent22/joplin",
+  "https://github.com/logseq/logseq",
+  "https://github.com/outline/outline"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Outline 41.461, Logseq 45.785, Joplin 57.460, AppFlowy 79.902, AFFiNE 81.878; total 306.486.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ PAGA POR NOTAS? 5 GRÁTIS",
+   "fala": "Você paga por um app de notas? Cinco grátis fazem igual.",
+   "legenda": "Você paga por um app de notas? Cinco grátis fazem igual.",
+   "visual": "VOCÊ PAGA POR NOTAS? 5 GRÁTIS",
+   "itens": "notion-gratis",
+   "etiqueta": [
+    "VOCÊ PAGA POR NOTAS? 5 GRÁTIS",
+    "+306 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Outline",
+   "fala": "Quinto: Outline. Base de conhecimento bonita pra equipe.",
+   "legenda": "Quinto: Outline. Base de conhecimento bonita pra equipe.",
+   "visual": "Base de conhecimento bonita pra equipe.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "outline/outline",
+   "estrelas": 41461
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Logseq",
+   "fala": "Quarto: Logseq. Notas em tópicos, guardadas no seu PC.",
+   "legenda": "Quarto: Logseq. Notas em tópicos, guardadas no seu PC.",
+   "visual": "Notas em tópicos, guardadas no seu PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "logseq/logseq",
+   "estrelas": 45785
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Joplin",
+   "fala": "Terceiro: Joplin. Notas com sincronização e criptografia. Essa é legalzinha… comenta NOTAS que eu mando os cinco.",
+   "legenda": "Terceiro: Joplin. Notas com sincronização e criptografia. Essa é legalzinha… comenta NOTAS que eu mando os cinco.",
+   "visual": "Notas com sincronização e criptografia.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "laurent22/joplin",
+   "estrelas": 57460
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "AppFlowy",
+   "fala": "Segundo: AppFlowy. Páginas e tarefas estilo Notion.",
+   "legenda": "Segundo: AppFlowy. Páginas e tarefas estilo Notion.",
+   "visual": "Páginas e tarefas estilo Notion.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "AppFlowy-IO/AppFlowy",
+   "estrelas": 79902
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "AFFiNE",
+   "fala": "E o primeiro: AFFiNE. Notas, lousa e tarefas num lugar só.",
+   "legenda": "E o primeiro: AFFiNE. Notas, lousa e tarefas num lugar só.",
+   "visual": "Notas, lousa e tarefas num lugar só.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "toeverything/AFFiNE",
+   "estrelas": 81878
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta NOTAS e me segue. O que você anota no celular todo dia?",
+   "legenda": "Comenta NOTAS e me segue. O que você anota no celular todo dia?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "b) carimbo batendo",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "e) Caveat",
+  "mascote": "de óculos e crachá, digitando",
+  "cenario": "mesa de trabalho de manhã com caderno e janela ensolarada"
+ },
+ "palavras": 76,
+ "duracao_estimada_s": 27.1
+}

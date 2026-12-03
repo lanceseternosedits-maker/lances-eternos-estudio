@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "OFFLINE",
+ "tese": "Uma IA só sua que roda sem internet: 5 programas grátis",
+ "conceito": "novidade: contagem 5→1; IA de conversa que roda no PC sem internet; escritório à noite com cofre aberto e notebook brilhando, mascote de capuz e fone, digitando",
+ "brinde": "Links dos 5 + passo a passo pra instalar o primeiro",
+ "fontes": [
+  "https://github.com/ollama/ollama",
+  "https://github.com/open-webui/open-webui",
+  "https://github.com/ggml-org/llama.cpp",
+  "https://github.com/nomic-ai/gpt4all",
+  "https://github.com/janhq/jan"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Jan 46.357, GPT4All 77.332, llama.cpp 137.079, Open WebUI 160.113, Ollama 188.945; total 609.826.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "UMA IA SÓ SUA, SEM INTERNET",
+   "fala": "Dá pra ter uma IA só sua, sem internet e de graça. A nº 1 instala em um comando.",
+   "legenda": "Dá pra ter uma IA só sua, sem internet e de graça. A nº 1 instala em um comando.",
+   "visual": "UMA IA SÓ SUA, SEM INTERNET",
+   "itens": "ia-sem-internet-chatgpt",
+   "etiqueta": [
+    "UMA IA SÓ SUA, SEM INTERNET",
+    "+609 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Jan",
+   "fala": "Quinto: Jan. Chat de IA que roda 100% sem internet.",
+   "legenda": "Quinto: Jan. Chat de IA que roda 100% sem internet.",
+   "visual": "Chat de IA que roda 100% sem internet.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "janhq/jan",
+   "estrelas": 46357
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "GPT4All",
+   "fala": "Quarto: GPT4All. IA no seu PC, sem mandar nada pra fora.",
+   "legenda": "Quarto: GPT4All. IA no seu PC, sem mandar nada pra fora.",
+   "visual": "IA no seu PC, sem mandar nada pra fora.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "nomic-ai/gpt4all",
+   "estrelas": 77332
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "llama.cpp",
+   "fala": "Terceiro: llama.cpp. O motor que faz a IA caber no seu PC. Essa é legalzinha… comenta OFFLINE que eu mando os cinco.",
+   "legenda": "Terceiro: llama.cpp. O motor que faz a IA caber no seu PC. Essa é legalzinha… comenta OFFLINE que eu mando os cinco.",
+   "visual": "O motor que faz a IA caber no seu PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ggml-org/llama.cpp",
+   "estrelas": 137079
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Open WebUI",
+   "fala": "Segundo: Open WebUI. Uma tela igual ao ChatGPT, só sua.",
+   "legenda": "Segundo: Open WebUI. Uma tela igual ao ChatGPT, só sua.",
+   "visual": "Uma tela igual ao ChatGPT, só sua.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "open-webui/open-webui",
+   "estrelas": 160113
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Ollama",
+   "fala": "E o primeiro: Ollama. Instala uma IA no PC com um comando.",
+   "legenda": "E o primeiro: Ollama. Instala uma IA no PC com um comando.",
+   "visual": "Instala uma IA no PC com um comando.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ollama/ollama",
+   "estrelas": 188945
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta OFFLINE e me segue. O que você nunca colocaria num chat online?",
+   "legenda": "Comenta OFFLINE e me segue. O que você nunca colocaria num chat online?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "e) glitch RGB",
+  "camera": "e) câmera na mão",
+  "fechamento": "e) página de caderno",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de capuz e fone, digitando",
+  "cenario": "escritório à noite com cofre aberto e notebook brilhando"
+ },
+ "palavras": 97,
+ "duracao_estimada_s": 34.6
+}

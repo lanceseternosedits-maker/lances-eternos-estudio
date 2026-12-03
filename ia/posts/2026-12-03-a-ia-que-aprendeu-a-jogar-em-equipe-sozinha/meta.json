@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-05",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "história",
+  "Dota 2",
+  "OpenAI Five",
+  "jogos"
+ ],
+ "fontes": [
+  "https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
+  "https://openai.com/index/openai-five/"
+ ],
+ "prova_viral": "OpenAI (13/04/2019): OpenAI Five venceu a OG, campeã mundial de Dota 2, por 2 a 0 em São Francisco; treino por auto-jogo (OpenAI).",
+ "cta": "DOTA",
+ "polemica": false,
+ "candidato": "openai-five-c3",
+ "primeiro_comentario": "💬 Comenta DOTA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "20:30",
+ "horarios": {
+  "instagram": "2026-12-05 20:30",
+  "tiktok": "2026-12-05 20:30"
+ },
+ "vaga": 6,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 34%, abaixo do corte"
+}

@@ -1,0 +1,65 @@
+{
+ "data": "2026-12-06",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Notion",
+  "notas",
+  "produtividade",
+  "grátis",
+  "organização"
+ ],
+ "fontes": [
+  "https://github.com/toeverything/AFFiNE",
+  "https://github.com/AppFlowy-IO/AppFlowy",
+  "https://github.com/laurent22/joplin",
+  "https://github.com/logseq/logseq",
+  "https://github.com/outline/outline"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Outline 41.461, Logseq 45.785, Joplin 57.460, AppFlowy 79.902, AFFiNE 81.878; total 306.486.",
+ "cta": "NOTAS",
+ "polemica": true,
+ "candidato": "notion-gratis-c1",
+ "primeiro_comentario": "💬 Comenta NOTAS que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+ "status": "descartado",
+ "horario": "09:00",
+ "horarios": {
+  "instagram": "2026-12-06 09:00",
+  "tiktok": "2026-12-06 09:00"
+ },
+ "vaga": 7,
+ "revisao": {
+  "veredito": "ajustado",
+  "resumo": "gancho com dinheiro, licenças ok",
+  "pareceres": [
+   {
+    "revisor": "vitor",
+    "veredito": "ajustar",
+    "nota": "Marca grande, mas nicho de produtividade."
+   },
+   {
+    "revisor": "fatos",
+    "veredito": "ajustar",
+    "nota": "Outline é BSL, não open source; 'faz o mesmo' exagera."
+   },
+   {
+    "revisor": "gancho",
+    "veredito": "ajustar",
+    "nota": "Gancho com o dinheiro do espectador."
+   },
+   {
+    "revisor": "clareza",
+    "veredito": "ajustar",
+    "nota": "Jargão: sincronização, criptografia."
+   }
+  ],
+  "ajustes": [
+   "falas, gancho e legenda ajustados conforme fatos, clareza e gancho"
+  ],
+  "em": "2026-12-03 05:09"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 52%, abaixo do corte"
+}
