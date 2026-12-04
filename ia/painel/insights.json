@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-04 07:43",
+ "em": "2026-12-04 19:46",
  "leitura": "metricool_2026-12-04.json",
- "resumo": "Leitura de 04/12 manhã: a janela de 14 dias (20/11–04/12) ficou vazia — 0 Reels e 0 TikToks, 15 dias sem post (último 19/11 19:32). Não há número novo para analisar; os aprendizados abaixo vêm das leituras anteriores e só serão testados quando os 15 vídeos 'aguardando aprovação' forem ao ar.",
+ "resumo": "Leitura de 04/12 noite: igual à da manhã — janela 20/11–04/12 vazia, 0 Reels e 0 TikToks, 15 dias sem post (último 19/11 19:32). Sem número novo; os aprendizados abaixo vêm das leituras até 19/11 e só serão testados quando os 15 vídeos prontos forem ao ar.",
  "itens": [
   {
    "tipo": "alerta",
    "titulo": "Janela vazia: 15 dias sem post",
-   "evidencia": "Metricool 20/11–04/12: 0 Reels, 0 TikToks. Último post 19/11 19:32. Em posts/: 15 'vídeo aguardando aprovação', 4 roteiros aguardando, 0 agendados — igual a ontem à noite.",
+   "evidencia": "Metricool 20/11–04/12 (lido 19:46): 0 Reels, 0 TikToks. Último post 19/11 19:32. Em posts/: 15 'vídeo aguardando aprovação', 4 roteiros aguardando — nada mudou desde a leitura das 07:41.",
    "acao": "Chefe: aprovar e agendar 2–3 dos prontos (06:00 e 12:00). Sem post, as próximas leituras continuam em branco e o algoritmo esfria a conta."
   },
   {
