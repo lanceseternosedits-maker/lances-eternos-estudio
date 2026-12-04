@@ -1,43 +1,43 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-03 19:45",
- "leitura": "metricool_2026-12-03.json",
- "resumo": "Leitura de 03/12 noite: nada mudou desde a manhã — ainda 14 dias sem post (último 19/11 19:32), só 2 Reels na janela (GTA/PS5 280, MARKETING 33) e 15 vídeos 'aguardando aprovação', 0 agendados. Amanhã (04/12) a janela de 14 dias fica vazia; sem post novo não há o que medir.",
+ "em": "2026-12-04 07:43",
+ "leitura": "metricool_2026-12-04.json",
+ "resumo": "Leitura de 04/12 manhã: a janela de 14 dias (20/11–04/12) ficou vazia — 0 Reels e 0 TikToks, 15 dias sem post (último 19/11 19:32). Não há número novo para analisar; os aprendizados abaixo vêm das leituras anteriores e só serão testados quando os 15 vídeos 'aguardando aprovação' forem ao ar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "14 dias sem post; janela fica vazia amanhã (04/12)",
-   "evidencia": "Último Reel 19/11 19:32. Janela 19/11–03/12: 2 Reels (GTA/PS5 280, MARKETING 33), mediana 156, idênticos à leitura das 07:43. Em posts/: 15 'vídeo aguardando aprovação', 4 roteiros aguardando, 0 agendados.",
-   "acao": "Chefe: aprovar e agendar 2–3 dos prontos para 04/12 (06:00 e 12:00). Sem post, a leitura de amanhã volta com 0 Reels."
+   "titulo": "Janela vazia: 15 dias sem post",
+   "evidencia": "Metricool 20/11–04/12: 0 Reels, 0 TikToks. Último post 19/11 19:32. Em posts/: 15 'vídeo aguardando aprovação', 4 roteiros aguardando, 0 agendados — igual a ontem à noite.",
+   "acao": "Chefe: aprovar e agendar 2–3 dos prontos (06:00 e 12:00). Sem post, as próximas leituras continuam em branco e o algoritmo esfria a conta."
   },
   {
    "tipo": "fazer_mais",
    "titulo": "Marca grande + 'o que a X não queria' primeiro na fila",
-   "evidencia": "Histórico: APPLE 1.914 views, PLAY 1.713, MOBILE 1.722; sem marca grande nada passou de ~340 desde 14/11 (GAME 290, GTA/PS5 280, MARKETING 33).",
+   "evidencia": "Histórico (leituras até 03/12): APPLE 1.914 views, MOBILE 1.722, PLAY 1.713; sem marca grande nada passou de ~340 desde 14/11 (GAME 290, GTA/PS5 280, MARKETING 33).",
    "acao": "Ordem sugerida dos prontos: Google 'não queria' (28/11, 33,4 s) e Nvidia/Spotify 'não queria'; depois 'fãs refizeram 5 jogos'."
   },
   {
    "tipo": "corrigir",
    "titulo": "Noite segue fraca",
-   "evidencia": "Manhã 06h: GTA/PS5 280 (63,4% nos 3 s). Noite 19h30: MARKETING 33 (38,7% nos 3 s, 0 salvos); GAME (06h, 290) e JOGOS (noite, 50) já saíram da janela.",
+   "evidencia": "(leitura de 03/12, já fora da janela) Manhã 06h: GTA/PS5 280 (63,4% nos 3 s). Noite 19h30: MARKETING 33 (38,7% nos 3 s, 0 salvos); GAME (06h, 290) e JOGOS (noite, 50) já saíram da janela.",
    "acao": "Vídeo mais forte às 12:00 ou 06:00; à noite só o mais fraco do dia."
   },
   {
    "tipo": "testar",
    "titulo": "Gancho quente sem lista útil não vira salvar",
-   "evidencia": "GTA/PS5: 63,4% passam dos 3 s, 280 views e 0 salvos/0 envios; MARKETING 38,7% e 0 salvos. Retenção média 17% do vídeo (tempo médio 4,3–7,8 s).",
+   "evidencia": "(leitura de 03/12, já fora da janela) GTA/PS5: 63,4% passam dos 3 s, 280 views e 0 salvos/0 envios; MARKETING 38,7% e 0 salvos. Retenção média 17% do vídeo (tempo médio 4,3–7,8 s).",
    "acao": "Marca/jogo no 1º quadro, lista de 5 legível + 'salva' na fala; CTA na nº 3."
   },
   {
    "tipo": "alerta",
    "titulo": "Vídeos de 36–37 s abaixo de 300",
-   "evidencia": "GTA/PS5 37 s (280), MARKETING 36 s (33), tempo médio 7,8 s e 4,3 s. Os prontos de 26–28/11 têm 32–34 s.",
+   "evidencia": "(leitura de 03/12, já fora da janela) GTA/PS5 37 s (280), MARKETING 36 s (33), tempo médio 7,8 s e 4,3 s. Os prontos de 26–28/11 têm 32–34 s.",
    "acao": "Na aprovação, priorizar os de até 33 s; acima de 35 s, cortar texto."
   },
   {
    "tipo": "alerta",
-   "titulo": "TikTok parado e sem tração",
-   "evidencia": "2 vídeos na janela: GTA/PS5 9 views, MARKETING 7 (mediana 8); 0 comentários e 0 envios, sem mudança desde ontem.",
+   "titulo": "TikTok também sem post",
+   "evidencia": "0 vídeos na janela; últimos (19/11) tiveram 9 e 7 views, 0 envios.",
    "acao": "Manter o TikTok como espelho do Instagram, sem esforço extra, até voltar a postar."
   }
  ]
