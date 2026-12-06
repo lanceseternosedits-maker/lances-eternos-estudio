@@ -61,10 +61,10 @@
   {
    "cena": "n3",
    "tag": "3º",
-   "item": "Menos de um dia",
+   "item": "Poucas horas",
    "fala": "Terceiro: Poucas horas. Já superava o Stockfish. Essa é legalzinha… comenta XADREZ que eu mando a fonte.",
    "legenda": "Terceiro: Poucas horas. Já superava o Stockfish. Essa é legalzinha… comenta XADREZ que eu mando a fonte.",
-   "visual": "Treinou menos de um dia antes do duelo.",
+   "visual": "Treinou poucas horas antes do duelo.",
    "sfx": [
     {
      "t": 0.0,
