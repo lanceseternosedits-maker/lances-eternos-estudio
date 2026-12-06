@@ -1,64 +1,64 @@
 {
- "data": "2026-12-06",
- "categoria": "novidade",
- "pilar": "reel",
- "formato": "reel contagem (molde campeão, visual clean)",
- "temas": [
-  "Adobe",
-  "edição",
-  "design",
-  "vídeo",
-  "foto",
-  "grátis"
- ],
- "fontes": [
-  "https://github.com/penpot/penpot",
-  "https://github.com/mltframework/shotcut",
-  "https://github.com/audacity/audacity",
-  "https://github.com/darktable-org/darktable",
-  "https://github.com/KDE/krita"
- ],
- "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Krita 10.863, darktable 13.554, Shotcut 15.857, Audacity 19.237, Penpot 63.099; total 122.610.",
- "cta": "ADOBE",
- "polemica": true,
- "candidato": "adobe-gratis-c1",
- "primeiro_comentario": "💬 Comenta ADOBE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
- "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
- "status": "roteiro aguardando aprovação",
- "horario": "19:00",
- "horarios": {
-  "instagram": "2026-12-06 19:00",
-  "tiktok": "2026-12-06 19:00"
- },
- "vaga": 9,
- "revisao": {
-  "veredito": "ajustado",
-  "resumo": "fatos suavizados, gancho ok",
-  "pareceres": [
-   {
-    "revisor": "vitor",
-    "veredito": "passa",
-    "nota": "Exatamente o que o Vitor aprova."
-   },
-   {
-    "revisor": "fatos",
-    "veredito": "ajustar",
-    "nota": "Nenhum replica tudo da Adobe; Penpot concorre com Figma."
-   },
-   {
-    "revisor": "gancho",
-    "veredito": "passa",
-    "nota": "Dentro das regras."
-   },
-   {
-    "revisor": "clareza",
-    "veredito": "ajustar",
-    "nota": "Gancho longo; RAW sem explicação."
-   }
+  "data": "2026-12-06",
+  "categoria": "novidade",
+  "pilar": "reel",
+  "formato": "reel contagem (molde campeão, visual clean)",
+  "temas": [
+    "Adobe",
+    "edição",
+    "design",
+    "vídeo",
+    "foto",
+    "grátis"
   ],
-  "ajustes": [
-   "falas, gancho e legenda ajustados conforme fatos, clareza e gancho"
+  "fontes": [
+    "https://github.com/penpot/penpot",
+    "https://github.com/mltframework/shotcut",
+    "https://github.com/audacity/audacity",
+    "https://github.com/darktable-org/darktable",
+    "https://github.com/KDE/krita"
   ],
-  "em": "2026-12-03 05:09"
- }
+  "prova_viral": "Estrelas no GitHub (API de busca, 03/12/2026): Krita 10.863, darktable 13.554, Shotcut 15.857, Audacity 19.237, Penpot 63.099; total 122.610.",
+  "cta": "ADOBE",
+  "polemica": true,
+  "candidato": "adobe-gratis-c1",
+  "primeiro_comentario": "💬 Comenta ADOBE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+  "pedido": "Rodada de quinta 03/12 (14 vagas: sex 19:30 a seg 07/12); foco Nvidia/GTA 6 + replicar o que funciona",
+  "status": "roteiro aprovado",
+  "horario": "19:00",
+  "horarios": {
+    "instagram": "2026-12-06 19:00",
+    "tiktok": "2026-12-06 19:00"
+  },
+  "vaga": 9,
+  "revisao": {
+    "veredito": "ajustado",
+    "resumo": "fatos suavizados, gancho ok",
+    "pareceres": [
+      {
+        "revisor": "vitor",
+        "veredito": "passa",
+        "nota": "Exatamente o que o Vitor aprova."
+      },
+      {
+        "revisor": "fatos",
+        "veredito": "ajustar",
+        "nota": "Nenhum replica tudo da Adobe; Penpot concorre com Figma."
+      },
+      {
+        "revisor": "gancho",
+        "veredito": "passa",
+        "nota": "Dentro das regras."
+      },
+      {
+        "revisor": "clareza",
+        "veredito": "ajustar",
+        "nota": "Gancho longo; RAW sem explicação."
+      }
+    ],
+    "ajustes": [
+      "falas, gancho e legenda ajustados conforme fatos, clareza e gancho"
+    ],
+    "em": "2026-12-03 05:09"
+  }
 }
