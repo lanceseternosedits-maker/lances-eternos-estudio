@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "FILME",
+ "tese": "A Netflix não queria isso: seu streaming e sua nuvem em casa, de graça.",
+ "conceito": "novidade: contagem 5→1; o que a netflix nao queria 5 programas gratis pro seu streaming em casa; quarto de jogador com LEDs suaves, mascote de chapéu de chef, mexendo na tela",
+ "brinde": "Links dos 5 + como montar seu streaming em casa",
+ "fontes": [
+  "https://github.com/Kareadita/Kavita",
+  "https://github.com/mpv-player/mpv",
+  "https://github.com/jellyfin/jellyfin",
+  "https://github.com/immich-app/immich",
+  "https://github.com/immich-app/immich"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Kavita 12.256, mpv 38.479, Syncthing 91.413, Immich 121.021, Jellyfin 60.211; total 323.380.",
+ "obs": "Uso legal: só com vídeos, fotos e livros que são seus (nada de pirataria); Jellyfin, Immich e Syncthing pedem instalar um servidor (mais técnico). Precisa instalar num PC ou servidor; Immich não substitui backup.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE A NETFLIX NÃO QUERIA: STREAMING EM CASA",
+   "fala": "A Netflix não queria isso: seu streaming e sua nuvem em casa, de graça.",
+   "legenda": "A Netflix não queria isso: seu streaming e sua nuvem em casa, de graça.",
+   "visual": "O QUE A NETFLIX NÃO QUERIA: STREAMING EM CASA",
+   "itens": "streaming-c5",
+   "etiqueta": [
+    "O QUE A NETFLIX NÃO QUERIA: STREAMING EM CASA",
+    "+323 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É UM GOOGLE FOTOS DE CASA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Kavita",
+   "fala": "Quinto: Kavita. Sua biblioteca de livros e quadrinhos, num app.",
+   "legenda": "Quinto: Kavita. Sua biblioteca de livros e quadrinhos, num app.",
+   "visual": "Estante de quadrinhos digital.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Kareadita/Kavita",
+   "estrelas": 12256
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "mpv",
+   "fala": "Quarto: mpv. Um tocador que abre quase qualquer vídeo.",
+   "legenda": "Quarto: mpv. Um tocador que abre quase qualquer vídeo.",
+   "visual": "Player abrindo vídeos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mpv-player/mpv",
+   "estrelas": 38479
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Jellyfin",
+   "fala": "Terceiro: Jellyfin. Seu próprio streaming em casa, só com vídeos seus. Essa é legalzinha… comenta FILME, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Jellyfin. Seu próprio streaming em casa, só com vídeos seus. Essa é legalzinha… comenta FILME, deixa o like e manda pra um amigo.",
+   "visual": "Catálogo de filmes tipo streaming.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jellyfin/jellyfin",
+   "estrelas": 60211
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Immich",
+   "fala": "Segundo: Syncthing. Passa arquivos de um aparelho pro outro, sem empresa no meio.",
+   "legenda": "Segundo: Syncthing. Passa arquivos de um aparelho pro outro, sem empresa no meio.",
+   "visual": "Galeria de fotos em servidor próprio.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "immich-app/immich",
+   "estrelas": 121021
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Immich",
+   "fala": "E o primeiro: Immich. Suas fotos do celular num computador seu, tipo um Google Fotos de casa.",
+   "legenda": "E o primeiro: Immich. Suas fotos do celular num computador seu, tipo um Google Fotos de casa.",
+   "visual": "Galeria de fotos em computador próprio.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "immich-app/immich",
+   "estrelas": 121021
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta FILME e me segue. Que filme de família você quer rever primeiro?",
+   "legenda": "Comenta FILME e me segue. Que filme de família você quer rever primeiro?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "d) letreiro split-flap",
+  "contador": "f) termômetro",
+  "legenda": "c) karaokê com marca-texto",
+  "transicao": "a) flash branco",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de chapéu de chef, mexendo na tela",
+  "cenario": "quarto de jogador com LEDs suaves"
+ },
+ "palavras": 100,
+ "duracao_estimada_s": 35.7
+}

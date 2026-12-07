@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "CLIPE",
+ "tese": "Jogou bem e quer cortar o melhor lance? Cinco programas grátis fazem.",
+ "conceito": "novidade: contagem 5→1; jogou bem corte o melhor do gameplay 5 programas gratis; sala de estar com TV de tubo e pipoca, mascote de boné e fone, digitando",
+ "brinde": "Links dos 5 + o jeito mais rápido de cortar um gameplay",
+ "fontes": [
+  "https://github.com/KDE/kdenlive",
+  "https://github.com/mltframework/shotcut",
+  "https://github.com/HandBrake/HandBrake",
+  "https://github.com/mifi/lossless-cut",
+  "https://github.com/heygen-com/hyperframes"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Kdenlive 6.269, Shotcut 15.885, HandBrake 25.266, LosslessCut 46.809, Hyperframes 96.819; total 191.048.",
+ "obs": "Todos grátis; use só gameplay seu; Hyperframes é editor com IA em código aberto (instalação mais técnica).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "CORTE O MELHOR DO SEU GAMEPLAY",
+   "fala": "Jogou bem e quer cortar o melhor lance? Cinco programas grátis fazem.",
+   "legenda": "Jogou bem e quer cortar o melhor lance? Cinco programas grátis fazem.",
+   "visual": "CORTE O MELHOR DO SEU GAMEPLAY",
+   "itens": "clipe-c1",
+   "etiqueta": [
+    "CORTE O MELHOR DO SEU GAMEPLAY",
+    "+191 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Kdenlive",
+   "fala": "Quinto: Kdenlive. Editor de vídeo completo e grátis.",
+   "legenda": "Quinto: Kdenlive. Editor de vídeo completo e grátis.",
+   "visual": "Linha do tempo de edição.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "KDE/kdenlive",
+   "estrelas": 6269
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Shotcut",
+   "fala": "Quarto: Shotcut. Editor de vídeo simples, sem marca d'água.",
+   "legenda": "Quarto: Shotcut. Editor de vídeo simples, sem marca d'água.",
+   "visual": "Corte de vídeo na timeline.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mltframework/shotcut",
+   "estrelas": 15885
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "HandBrake",
+   "fala": "Terceiro: HandBrake. Encolhe vídeo pesado pra caber no celular. Essa é legalzinha… comenta CLIPE, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: HandBrake. Encolhe vídeo pesado pra caber no celular. Essa é legalzinha… comenta CLIPE, deixa o like e manda pra um amigo.",
+   "visual": "Vídeo pesado ficando leve.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "HandBrake/HandBrake",
+   "estrelas": 25266
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "LosslessCut",
+   "fala": "Segundo: LosslessCut. Corta o vídeo em segundos, sem perder qualidade.",
+   "legenda": "Segundo: LosslessCut. Corta o vídeo em segundos, sem perder qualidade.",
+   "visual": "Tesoura cortando o vídeo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mifi/lossless-cut",
+   "estrelas": 46809
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Hyperframes",
+   "fala": "E o primeiro: Hyperframes. Editor de vídeo com IA, de código aberto.",
+   "legenda": "E o primeiro: Hyperframes. Editor de vídeo com IA, de código aberto.",
+   "visual": "Vídeo sendo montado por IA.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "heygen-com/hyperframes",
+   "estrelas": 96819
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta CLIPE e me segue. Qual foi o melhor lance que você já jogou?",
+   "legenda": "Comenta CLIPE e me segue. Qual foi o melhor lance que você já jogou?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "c) letreiro neon piscando",
+  "nome": "f) escrito à mão",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "e) tarja de TV",
+  "transicao": "c) íris circular",
+  "camera": "c) travelling lateral",
+  "fechamento": "e) página de caderno",
+  "tipografia": "c) Fraunces",
+  "mascote": "de boné e fone, digitando",
+  "cenario": "sala de estar com TV de tubo e pipoca"
+ },
+ "palavras": 87,
+ "duracao_estimada_s": 31.1
+}

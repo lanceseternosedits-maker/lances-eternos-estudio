@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. PowerToys: github.com/microsoft/PowerToys
+2. Ventoy: github.com/ventoy/Ventoy
+3. Files: github.com/files-community/Files
+4. Rufus: github.com/pbatard/rufus
+5. Notepad++: github.com/notepad-plus-plus/notepad-plus-plus
+Comece pelo PowerToys: baixe pela loja da Microsoft ou pelo GitHub.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

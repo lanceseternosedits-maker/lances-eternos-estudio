@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "ESPACO",
+ "tese": "Seu HD vive cheio e você não sabe por quê? Cinco programas grátis mostram.",
+ "conceito": "como funciona: contagem 5→1; por que seu hd vive cheio 5 programas gratis mostram o que ocupa; escritório à noite com notebook brilhando, mascote de fone grande, dançando",
+ "brinde": "Links dos 5 + passo a passo pra liberar espaço",
+ "fontes": [
+  "https://github.com/windirstat/windirstat",
+  "https://github.com/bleachbit/bleachbit",
+  "https://github.com/GoogleChromeLabs/squoosh",
+  "https://github.com/rclone/rclone",
+  "https://github.com/qarmin/czkawka"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): WinDirStat 4.721, BleachBit 7.706, Squoosh 26.272, rclone 61.593, Czkawka 35.860; total 136.152.",
+ "obs": "Todos grátis; revise antes de apagar qualquer arquivo; WinDirStat e BleachBit rodam no Windows; Squoosh roda no navegador.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "POR QUE SEU HD VIVE CHEIO? ACHE O CULPADO",
+   "fala": "Seu HD vive cheio e você não sabe por quê? Cinco programas grátis mostram.",
+   "legenda": "Seu HD vive cheio e você não sabe por quê? Cinco programas grátis mostram.",
+   "visual": "POR QUE SEU HD VIVE CHEIO? ACHE O CULPADO",
+   "itens": "hd-c1",
+   "etiqueta": [
+    "POR QUE SEU HD VIVE CHEIO? ACHE O CULPADO",
+    "+136 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "WinDirStat",
+   "fala": "Quinto: WinDirStat. Mostra em blocos o que lota o seu HD.",
+   "legenda": "Quinto: WinDirStat. Mostra em blocos o que lota o seu HD.",
+   "visual": "Mapa colorido do disco.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "windirstat/windirstat",
+   "estrelas": 4721
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "BleachBit",
+   "fala": "Quarto: BleachBit. Limpa o lixo escondido do PC.",
+   "legenda": "Quarto: BleachBit. Limpa o lixo escondido do PC.",
+   "visual": "Vassoura limpando arquivos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bleachbit/bleachbit",
+   "estrelas": 7706
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Squoosh",
+   "fala": "Terceiro: Squoosh. Encolhe a foto sem perder qualidade. Essa é legalzinha… comenta ESPACO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Squoosh. Encolhe a foto sem perder qualidade. Essa é legalzinha… comenta ESPACO, deixa o like e manda pra um amigo.",
+   "visual": "Foto antes e depois, menor.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "GoogleChromeLabs/squoosh",
+   "estrelas": 26272
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "rclone",
+   "fala": "Segundo: rclone. Copia seus arquivos pro Drive ou Dropbox.",
+   "legenda": "Segundo: rclone. Copia seus arquivos pro Drive ou Dropbox.",
+   "visual": "Arquivos subindo pra nuvem.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "rclone/rclone",
+   "estrelas": 61593
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Czkawka",
+   "fala": "E o primeiro: Czkawka. Acha foto e arquivo repetido ocupando espaço.",
+   "legenda": "E o primeiro: Czkawka. Acha foto e arquivo repetido ocupando espaço.",
+   "visual": "Arquivos repetidos lado a lado.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "qarmin/czkawka",
+   "estrelas": 35860
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta ESPACO e me segue. O que mais lota o seu PC: fotos, vídeos ou jogos?",
+   "legenda": "Comenta ESPACO e me segue. O que mais lota o seu PC: fotos, vídeos ou jogos?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "d) letreiro split-flap",
+  "contador": "f) termômetro",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "a) flash branco",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de fone grande, dançando",
+  "cenario": "escritório à noite com notebook brilhando"
+ },
+ "palavras": 90,
+ "duracao_estimada_s": 32.1
+}

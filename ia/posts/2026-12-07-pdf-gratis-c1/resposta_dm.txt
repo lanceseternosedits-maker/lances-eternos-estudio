@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. MarkItDown: github.com/microsoft/markitdown
+2. Stirling PDF: github.com/Stirling-Tools/Stirling-PDF
+3. PaddleOCR: github.com/PaddlePaddle/PaddleOCR
+4. Tesseract: github.com/tesseract-ocr/tesseract
+5. Paperless: github.com/paperless-ngx/paperless-ngx
+Comece pelo Stirling PDF (editar PDF) e pelo Paperless (organizar documentos escaneados).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

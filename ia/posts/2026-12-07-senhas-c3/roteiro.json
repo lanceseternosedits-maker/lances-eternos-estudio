@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "SENHA",
+ "tese": "Você paga pra guardar suas senhas? Cinco apps grátis fazem.",
+ "conceito": "novidade: contagem 5→1; voce paga pra guardar suas senhas 5 apps gratis fazem; quarto de jogador com LEDs suaves, mascote de chapéu de chef, mexendo na tela",
+ "brinde": "Links dos 5 + como montar seu cofre em 5 minutos",
+ "fontes": [
+  "https://github.com/Kunzisoft/KeePassDX",
+  "https://github.com/beemdevelopment/Aegis",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/keepassxreboot/keepassxc",
+  "https://github.com/dani-garcia/vaultwarden"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): KeePassDX 7.845, Aegis 13.721, Bitwarden 14.396, KeePassXC 30.441, Vaultwarden 72.212; total 138.615.",
+ "obs": "Todos grátis e de código aberto; Bitwarden tem planos pagos opcionais; Vaultwarden exige instalar um servidor (mais técnico); KeePassDX e Aegis são só Android. Faça backup do cofre; perder a senha mestra pode travar o acesso. Vaultwarden é projeto não oficial compatível com o Bitwarden.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ AINDA PAGA PRA GUARDAR SENHA?",
+   "fala": "Você paga pra guardar suas senhas? Cinco apps grátis fazem.",
+   "legenda": "Você paga pra guardar suas senhas? Cinco apps grátis fazem.",
+   "visual": "VOCÊ AINDA PAGA PRA GUARDAR SENHA?",
+   "itens": "senhas-c3",
+   "etiqueta": [
+    "VOCÊ AINDA PAGA PRA GUARDAR SENHA?",
+    "+138 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 EXIGE UM COMPUTADOR SEU"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "KeePassDX",
+   "fala": "Quinto: KeePassDX. Cofre de senhas pro seu Android.",
+   "legenda": "Quinto: KeePassDX. Cofre de senhas pro seu Android.",
+   "visual": "Cofre com senhas no celular.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Kunzisoft/KeePassDX",
+   "estrelas": 7845
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Aegis",
+   "fala": "Quarto: Aegis. Guarda os códigos de verificação no Android.",
+   "legenda": "Quarto: Aegis. Guarda os códigos de verificação no Android.",
+   "visual": "Códigos de verificação girando.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "beemdevelopment/Aegis",
+   "estrelas": 13721
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Bitwarden",
+   "fala": "Terceiro: Bitwarden. Cofre com as mesmas senhas no celular e no PC. Essa é legalzinha… comenta SENHA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Bitwarden. Cofre com as mesmas senhas no celular e no PC. Essa é legalzinha… comenta SENHA, deixa o like e manda pra um amigo.",
+   "visual": "Cofre sincronizando entre aparelhos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bitwarden/clients",
+   "estrelas": 14396
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "KeePassXC",
+   "fala": "Segundo: KeePassXC. Cofre de senhas que fica só no seu PC.",
+   "legenda": "Segundo: KeePassXC. Cofre de senhas que fica só no seu PC.",
+   "visual": "Cofre trancado no PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "keepassxreboot/keepassxc",
+   "estrelas": 30441
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Vaultwarden",
+   "fala": "E o primeiro: Vaultwarden. Seu cofre num computador seu, só pra quem sabe instalar.",
+   "legenda": "E o primeiro: Vaultwarden. Seu cofre num computador seu, só pra quem sabe instalar.",
+   "visual": "Cofre em servidor próprio.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "dani-garcia/vaultwarden",
+   "estrelas": 72212
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta SENHA e me segue. Quantas senhas você usa e já esqueceu?",
+   "legenda": "Comenta SENHA e me segue. Quantas senhas você usa e já esqueceu?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "f) escrito à mão",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "c) íris circular",
+  "camera": "e) câmera na mão",
+  "fechamento": "e) página de caderno",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de chapéu de chef, mexendo na tela",
+  "cenario": "quarto de jogador com LEDs suaves"
+ },
+ "palavras": 89,
+ "duracao_estimada_s": 31.8
+}

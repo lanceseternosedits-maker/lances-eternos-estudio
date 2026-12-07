@@ -1,0 +1,69 @@
+{
+ "data": "2026-12-09",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "áudio",
+  "WhatsApp",
+  "transcrição",
+  "grátis",
+  "IA",
+  "Whisper"
+ ],
+ "fontes": [
+  "https://github.com/SYSTRAN/faster-whisper",
+  "https://github.com/Zackriya-Solutions/meetily",
+  "https://github.com/cjpais/Handy",
+  "https://github.com/ggml-org/whisper.cpp",
+  "https://github.com/openai/whisper"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): faster-whisper 27.305, Meetily 33.325, Handy 41.646, whisper.cpp 55.970, Whisper 114.375; total 272.621.",
+ "cta": "AUDIO",
+ "polemica": true,
+ "candidato": "audio-em-texto-c2",
+ "primeiro_comentario": "💬 Comenta AUDIO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-09 06:00",
+  "tiktok": "2026-12-09 06:00"
+ },
+ "vaga": 5,
+ "chance": 48,
+ "revisao": {
+  "veredito": "ajustado",
+  "resumo": "melhor da leva, gancho verdadeiro",
+  "pareceres": [
+   {
+    "revisor": "vitor",
+    "veredito": "ajustar",
+    "nota": "Melhor da leva; gancho \"ChatGPT não queria\" não era verdadeiro."
+   },
+   {
+    "revisor": "fatos",
+    "veredito": "ajustar",
+    "nota": "Intenção atribuída; \"sem internet\" omitia o download."
+   },
+   {
+    "revisor": "gancho",
+    "veredito": "passa",
+    "nota": "Marca grande, CTA no meio, pergunta de vida."
+   },
+   {
+    "revisor": "clareza",
+    "veredito": "ajustar",
+    "nota": "Nomes difíceis; Whisper citado antes de aparecer."
+   }
+  ],
+  "ajustes": [
+   "gancho: 'Você nem precisa do ChatGPT'",
+   "Handy: sem internet depois de baixar",
+   "nº 5 sem citar o Whisper antes",
+   "2ª volta não rodada (economia)"
+  ],
+  "em": "2026-12-07 05:05"
+ },
+ "nota_filtro": "chance 48% após ajustes do painel, abaixo do corte"
+}

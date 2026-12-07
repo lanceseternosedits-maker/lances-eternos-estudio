@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-10",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "internet",
+  "Wi-Fi",
+  "propaganda",
+  "grátis",
+  "velocidade",
+  "casa"
+ ],
+ "fontes": [
+  "https://github.com/alexjustesen/speedtest-tracker",
+  "https://github.com/librespeed/speedtest",
+  "https://github.com/AdguardTeam/AdGuardHome",
+  "https://github.com/pi-hole/pi-hole",
+  "https://github.com/louislam/uptime-kuma"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Speedtest Tracker 6.126, LibreSpeed 15.347, AdGuard Home 39.119, Pi-hole 62.540, Uptime Kuma 95.288; total 218.420.",
+ "cta": "REDE",
+ "polemica": false,
+ "candidato": "internet-lenta-c2",
+ "primeiro_comentario": "💬 Comenta REDE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-10 12:00",
+  "tiktok": "2026-12-10 12:00"
+ },
+ "vaga": 10,
+ "chance": 48,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 48%, abaixo do corte"
+}

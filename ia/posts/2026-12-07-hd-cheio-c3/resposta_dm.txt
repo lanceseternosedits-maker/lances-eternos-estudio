@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Czkawka: github.com/qarmin/czkawka
+2. rclone: github.com/rclone/rclone
+3. Squoosh: github.com/GoogleChromeLabs/squoosh
+4. BleachBit: github.com/bleachbit/bleachbit
+5. WinDirStat: github.com/windirstat/windirstat
+Comece pelo WinDirStat: ele mostra em blocos o que ocupa mais espaço. Só apague o que você reconhece.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Hyperframes: github.com/heygen-com/hyperframes
+2. LosslessCut: github.com/mifi/lossless-cut
+3. HandBrake: github.com/HandBrake/HandBrake
+4. Shotcut: github.com/mltframework/shotcut
+5. Kdenlive: github.com/KDE/kdenlive
+Comece pelo LosslessCut (corta rápido) e depois edite no Shotcut. Use só gameplay que é seu.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

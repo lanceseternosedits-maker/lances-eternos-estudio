@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "AUDIO",
+ "tese": "Você paga pra transcrever áudio? Cinco programas grátis fazem.",
+ "conceito": "novidade: contagem 5→1; o audio do whatsapp que voce nao aguenta 5 programas gratis viram texto; garagem com PC aberto, mascote de capa, pilotando",
+ "brinde": "Links dos 5 + como transformar um áudio em texto em 3 passos",
+ "fontes": [
+  "https://github.com/SYSTRAN/faster-whisper",
+  "https://github.com/Zackriya-Solutions/meetily",
+  "https://github.com/cjpais/Handy",
+  "https://github.com/ggml-org/whisper.cpp",
+  "https://github.com/openai/whisper"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): faster-whisper 27.305, Meetily 33.325, Handy 41.646, whisper.cpp 55.970, Whisper 114.375; total 272.621.",
+ "obs": "Funciona com áudio que você salvou do seu próprio WhatsApp; roda no PC sem enviar nada pra fora (a instalação é mais técnica no whisper.cpp e no faster-whisper).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ PAGA PRA TRANSCREVER ÁUDIO?",
+   "fala": "Você paga pra transcrever áudio? Cinco programas grátis fazem.",
+   "legenda": "Você paga pra transcrever áudio? Cinco programas grátis fazem.",
+   "visual": "VOCÊ PAGA PRA TRANSCREVER ÁUDIO?",
+   "itens": "whisper-c3",
+   "etiqueta": [
+    "VOCÊ PAGA PRA TRANSCREVER ÁUDIO?",
+    "+272 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É GRÁTIS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "faster-whisper",
+   "fala": "Quinto: faster-whisper. Transcreve áudio mais rápido que o Whisper original.",
+   "legenda": "Quinto: faster-whisper. Transcreve áudio mais rápido que o Whisper original.",
+   "visual": "Onda de áudio virando texto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "SYSTRAN/faster-whisper",
+   "estrelas": 27305
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Meetily",
+   "fala": "Quarto: Meetily. Grava a reunião e resume sozinho, no seu PC.",
+   "legenda": "Quarto: Meetily. Grava a reunião e resume sozinho, no seu PC.",
+   "visual": "Reunião virando resumo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Zackriya-Solutions/meetily",
+   "estrelas": 33325
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Handy",
+   "fala": "Terceiro: Handy. Você fala e ele digita, sem internet. Essa é legalzinha… comenta AUDIO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Handy. Você fala e ele digita, sem internet. Essa é legalzinha… comenta AUDIO, deixa o like e manda pra um amigo.",
+   "visual": "Voz virando texto na tela.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "cjpais/Handy",
+   "estrelas": 41646
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "whisper.cpp",
+   "fala": "Segundo: whisper.cpp. Transcreve áudio direto no seu PC.",
+   "legenda": "Segundo: whisper.cpp. Transcreve áudio direto no seu PC.",
+   "visual": "Áudio virando legenda.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ggml-org/whisper.cpp",
+   "estrelas": 55970
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Whisper",
+   "fala": "E o primeiro: Whisper. A IA grátis da OpenAI que ouve e escreve.",
+   "legenda": "E o primeiro: Whisper. A IA grátis da OpenAI que ouve e escreve.",
+   "visual": "Áudio longo virando texto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "openai/whisper",
+   "estrelas": 114375
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta AUDIO e me segue. Qual áudio de WhatsApp você nunca ouve até o fim?",
+   "legenda": "Comenta AUDIO e me segue. Qual áudio de WhatsApp você nunca ouve até o fim?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "e) tarja de TV",
+  "transicao": "e) glitch RGB",
+  "camera": "c) travelling lateral",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de capa, pilotando",
+  "cenario": "garagem com PC aberto"
+ },
+ "palavras": 88,
+ "duracao_estimada_s": 31.4
+}

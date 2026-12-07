@@ -1,0 +1,33 @@
+{
+ "data": "2026-12-08",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "IA",
+  "assistente",
+  "golpe",
+  "ChatGPT",
+  "tarefas",
+  "kit"
+ ],
+ "fontes": [
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Estudo: Noy e Zhang, Science, 2023: com ChatGPT, profissionais levaram 40% menos tempo em tarefas de escrita, com 18% mais qualidade (https://www.science.org/doi/10.1126/science.adh2586).",
+ "cta": "KIT",
+ "polemica": false,
+ "candidato": "kit-golpe-c1",
+ "primeiro_comentario": "💬 Comenta KIT que eu te mando o kit",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-08 19:30",
+  "tiktok": "2026-12-08 19:30"
+ },
+ "vaga": 3,
+ "chance": 34,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 34%, abaixo do corte"
+}

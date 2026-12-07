@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Uptime Kuma: github.com/louislam/uptime-kuma
+2. Pi-hole: github.com/pi-hole/pi-hole
+3. AdGuard Home: github.com/AdguardTeam/AdGuardHome
+4. LibreSpeed: github.com/librespeed/speedtest
+5. Speedtest Tracker: github.com/alexjustesen/speedtest-tracker
+Comece pelo LibreSpeed (teste na hora). O Pi-hole e o AdGuard Home exigem instalar num computador sempre ligado.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

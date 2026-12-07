@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "PC",
+ "tese": "Você paga por programa de Windows? A Microsoft dá o melhor de graça.",
+ "conceito": "novidade: contagem 5→1; windows 5 programas gratis que melhoram o pc; oficina de eletrônicos com bancada, mascote de capuz, se escondendo atrás do notebook",
+ "brinde": "Links dos 5 + qual instalar primeiro",
+ "fontes": [
+  "https://github.com/notepad-plus-plus/notepad-plus-plus",
+  "https://github.com/pbatard/rufus",
+  "https://github.com/files-community/Files",
+  "https://github.com/ventoy/Ventoy",
+  "https://github.com/microsoft/PowerToys"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Notepad++ 30.079, Rufus 38.621, Files 47.006, Ventoy 81.575, PowerToys 141.864; total 339.145.",
+ "obs": "Todos grátis e de código aberto; Notepad++ e Files rodam só no Windows; Ventoy/Rufus: use ISO oficial do Windows (grátis no site da Microsoft). Files tem versão paga opcional na Microsoft Store (o código no GitHub é grátis).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ PAGA POR PROGRAMA DE WINDOWS?",
+   "fala": "Você paga por programa de Windows? A Microsoft dá o melhor de graça.",
+   "legenda": "Você paga por programa de Windows? A Microsoft dá o melhor de graça.",
+   "visual": "VOCÊ PAGA POR PROGRAMA DE WINDOWS?",
+   "itens": "windows-c3",
+   "etiqueta": [
+    "VOCÊ PAGA POR PROGRAMA DE WINDOWS?",
+    "+339 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 SURPREENDE"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Notepad++",
+   "fala": "Quinto: Notepad plus plus. Bloco de notas turbinado, com abas.",
+   "legenda": "Quinto: Notepad plus plus. Bloco de notas turbinado, com abas.",
+   "visual": "Bloco de notas com abas abertas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "notepad-plus-plus/notepad-plus-plus",
+   "estrelas": 30079
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Rufus",
+   "fala": "Quarto: Rufus. Transforma um pendrive em instalador do Windows.",
+   "legenda": "Quarto: Rufus. Transforma um pendrive em instalador do Windows.",
+   "visual": "Pendrive virando instalador.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "pbatard/rufus",
+   "estrelas": 38621
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Files",
+   "fala": "Terceiro: Files. Um explorador de arquivos moderno, com abas. Essa é legalzinha… comenta PC, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Files. Um explorador de arquivos moderno, com abas. Essa é legalzinha… comenta PC, deixa o like e manda pra um amigo.",
+   "visual": "Explorador de arquivos com abas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "files-community/Files",
+   "estrelas": 47006
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Ventoy",
+   "fala": "Segundo: Ventoy. Um pendrive que inicia vários instaladores.",
+   "legenda": "Segundo: Ventoy. Um pendrive que inicia vários instaladores.",
+   "visual": "Pendrive com vários sistemas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ventoy/Ventoy",
+   "estrelas": 81575
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "PowerToys",
+   "fala": "E o primeiro: PowerToys. A Microsoft fez de graça: ferramentas extras pro Windows.",
+   "legenda": "E o primeiro: PowerToys. A Microsoft fez de graça: ferramentas extras pro Windows.",
+   "visual": "Menu de ferramentas extras do Windows.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/PowerToys",
+   "estrelas": 141864
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta PC e me segue. Você usa o PC mais pra trabalho ou pra jogo?",
+   "legenda": "Comenta PC e me segue. Você usa o PC mais pra trabalho ou pra jogo?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "e) glitch RGB",
+  "camera": "e) câmera na mão",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de capuz, se escondendo atrás do notebook",
+  "cenario": "oficina de eletrônicos com bancada"
+ },
+ "palavras": 90,
+ "duracao_estimada_s": 32.1
+}

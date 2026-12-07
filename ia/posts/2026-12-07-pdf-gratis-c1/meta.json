@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-09",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "PDF",
+  "documentos",
+  "OCR",
+  "grátis",
+  "Microsoft",
+  "PC"
+ ],
+ "fontes": [
+  "https://github.com/paperless-ngx/paperless-ngx",
+  "https://github.com/tesseract-ocr/tesseract",
+  "https://github.com/PaddlePaddle/PaddleOCR",
+  "https://github.com/Stirling-Tools/Stirling-PDF",
+  "https://github.com/microsoft/markitdown"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Paperless 49.032, Tesseract 77.809, PaddleOCR 93.894, Stirling PDF 98.282, MarkItDown 200.165; total 519.182.",
+ "cta": "PDF",
+ "polemica": false,
+ "candidato": "pdf-gratis-c1",
+ "primeiro_comentario": "💬 Comenta PDF que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-09 19:30",
+  "tiktok": "2026-12-09 19:30"
+ },
+ "vaga": 7,
+ "chance": 55,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 55%, abaixo do corte"
+}

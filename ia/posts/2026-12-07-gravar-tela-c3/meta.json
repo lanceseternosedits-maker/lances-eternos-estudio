@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-08",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "gravar tela",
+  "Loom",
+  "grátis",
+  "OBS",
+  "PC",
+  "vídeo"
+ ],
+ "fontes": [
+  "https://github.com/alyssaxuu/screenity",
+  "https://github.com/CapSoftware/Cap",
+  "https://github.com/webadderallorg/Recordly",
+  "https://github.com/ShareX/ShareX",
+  "https://github.com/obsproject/obs-studio"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Screenity 19.037, Cap 26.038, Recordly 38.078, ShareX 41.800, OBS Studio 80.650; total 205.603.",
+ "cta": "TELA",
+ "polemica": false,
+ "candidato": "gravar-tela-c3",
+ "primeiro_comentario": "💬 Comenta TELA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-08 19:30",
+  "tiktok": "2026-12-08 19:30"
+ },
+ "vaga": 3,
+ "chance": 55,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 55%, abaixo do corte"
+}

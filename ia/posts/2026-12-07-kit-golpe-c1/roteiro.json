@@ -1,0 +1,126 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "A IA pode fazer cinco coisas por você hoje. E a primeira pega golpe.",
+ "conceito": "novidade: contagem 5→1; 5 coisas que a ia faz por voce e a primeira pega golpe; oficina de eletrônicos com bancada, mascote de capuz, se escondendo atrás do notebook",
+ "brinde": "Kit com 10 assistentes prontos (Super Assistente de IA)",
+ "fontes": [
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Estudo: Noy e Zhang, Science, 2023: com ChatGPT, profissionais levaram 40% menos tempo em tarefas de escrita, com 18% mais qualidade (https://www.science.org/doi/10.1126/science.adh2586).",
+ "obs": "Venda do kit (R$ 17). Estudo citado: Noy e Zhang, Science, 2023 (escrita com ChatGPT: 40% menos tempo, 18% mais qualidade).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "5 COISAS QUE A IA FAZ POR VOCÊ",
+   "fala": "A IA pode fazer cinco coisas por você hoje. E a primeira pega golpe.",
+   "legenda": "A IA pode fazer cinco coisas por você hoje. E a primeira pega golpe.",
+   "visual": "5 COISAS QUE A IA FAZ POR VOCÊ",
+   "itens": "kitA-c1",
+   "etiqueta": [
+    "5 COISAS QUE A IA FAZ POR VOCÊ",
+    "40% MENOS TEMPO COM IA (SCIENCE 2023)",
+    "E A Nº 1 PEGA GOLPE"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Cardápio da semana",
+   "fala": "Quinto: Cardápio da semana. Monta o cardápio e a lista de compras.",
+   "legenda": "Quinto: Cardápio da semana. Monta o cardápio e a lista de compras.",
+   "visual": "Cardápio da semana pronto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Revisor de mensagens",
+   "fala": "Quarto: Revisor de mensagens. Arruma seu texto antes de você enviar.",
+   "legenda": "Quarto: Revisor de mensagens. Arruma seu texto antes de você enviar.",
+   "visual": "Mensagem sendo corrigida.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Personal de treino",
+   "fala": "Terceiro: Personal de treino. Monta o seu treino da semana. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Personal de treino. Monta o seu treino da semana. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "visual": "Treino semanal.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Contas da casa",
+   "fala": "Segundo: Contas da casa. Organiza as contas do mês pra você.",
+   "legenda": "Segundo: Contas da casa. Organiza as contas do mês pra você.",
+   "visual": "Contas organizadas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Detector de golpe",
+   "fala": "E o primeiro: Detector de golpe. Cola a mensagem suspeita e ele avisa.",
+   "legenda": "E o primeiro: Detector de golpe. Cola a mensagem suspeita e ele avisa.",
+   "visual": "Mensagem suspeita sendo analisada.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Qual mensagem de golpe você já recebeu?",
+   "legenda": "Comenta KIT e me segue. Qual mensagem de golpe você já recebeu?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "f) escrito à mão",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "c) íris circular",
+  "camera": "d) órbita",
+  "fechamento": "e) página de caderno",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de capuz, se escondendo atrás do notebook",
+  "cenario": "oficina de eletrônicos com bancada"
+ },
+ "palavras": 96,
+ "duracao_estimada_s": 34.3
+}

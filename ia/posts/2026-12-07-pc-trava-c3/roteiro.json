@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "TRAVA",
+ "tese": "Seu PC fica lento sem aviso? Cinco programas grátis acham o culpado.",
+ "conceito": "como funciona: contagem 5→1; por que seu pc trava 5 programas gratis mostram o culpado; biblioteca de manhã com pilhas de livros, mascote de colete, carregando caixas",
+ "brinde": "Links dos 5 + o que olhar primeiro quando o PC trava",
+ "fontes": [
+  "https://github.com/hiyohiyo/CrystalDiskInfo",
+  "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+  "https://github.com/winsiderss/systeminformer",
+  "https://github.com/nicolargo/glances",
+  "https://github.com/netdata/netdata"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): CrystalDiskInfo 3.541, Libre Hardware Monitor 9.561, System Informer 16.676, Glances 34.064, Netdata 81.810; total 145.652.",
+ "obs": "Todos grátis; CrystalDiskInfo, Libre Hardware Monitor e System Informer são do Windows; Glances e Netdata rodam em vários sistemas (instalação mais técnica).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "PC LENTO SEM AVISO: ACHE O CULPADO",
+   "fala": "Seu PC fica lento sem aviso? Cinco programas grátis acham o culpado.",
+   "legenda": "Seu PC fica lento sem aviso? Cinco programas grátis acham o culpado.",
+   "visual": "PC LENTO SEM AVISO: ACHE O CULPADO",
+   "itens": "pctrava-c3",
+   "etiqueta": [
+    "PC LENTO SEM AVISO: ACHE O CULPADO",
+    "+145 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É GRÁTIS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "CrystalDiskInfo",
+   "fala": "Quinto: CrystalDiskInfo. Mostra se o seu HD ou SSD está falhando.",
+   "legenda": "Quinto: CrystalDiskInfo. Mostra se o seu HD ou SSD está falhando.",
+   "visual": "Painel com a saúde do disco.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "hiyohiyo/CrystalDiskInfo",
+   "estrelas": 3541
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Libre Hardware Monitor",
+   "fala": "Quarto: Libre Hardware Monitor. Mostra a temperatura de cada peça do PC.",
+   "legenda": "Quarto: Libre Hardware Monitor. Mostra a temperatura de cada peça do PC.",
+   "visual": "Termômetro nas peças do PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "LibreHardwareMonitor/LibreHardwareMonitor",
+   "estrelas": 9561
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "System Informer",
+   "fala": "Terceiro: System Informer. Mostra qual programa está pesando agora. Essa é legalzinha… comenta TRAVA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: System Informer. Mostra qual programa está pesando agora. Essa é legalzinha… comenta TRAVA, deixa o like e manda pra um amigo.",
+   "visual": "Lista de programas ordenada pelo peso.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "winsiderss/systeminformer",
+   "estrelas": 16676
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Glances",
+   "fala": "Segundo: Glances. Um painel com o PC inteiro numa tela só.",
+   "legenda": "Segundo: Glances. Um painel com o PC inteiro numa tela só.",
+   "visual": "Painel com todos os medidores.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "nicolargo/glances",
+   "estrelas": 34064
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Netdata",
+   "fala": "E o primeiro: Netdata. Gráficos ao vivo do PC e da internet.",
+   "legenda": "E o primeiro: Netdata. Gráficos ao vivo do PC e da internet.",
+   "visual": "Gráficos ao vivo em tempo real.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "netdata/netdata",
+   "estrelas": 81810
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta TRAVA e me segue. O seu PC trava mais em qual hora do dia?",
+   "legenda": "Comenta TRAVA e me segue. O seu PC trava mais em qual hora do dia?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "c) karaokê com marca-texto",
+  "transicao": "e) glitch RGB",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de colete, carregando caixas",
+  "cenario": "biblioteca de manhã com pilhas de livros"
+ },
+ "palavras": 95,
+ "duracao_estimada_s": 33.9
+}

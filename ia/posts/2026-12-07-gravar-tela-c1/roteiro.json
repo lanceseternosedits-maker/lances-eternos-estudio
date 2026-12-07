@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "TELA",
+ "tese": "Você paga pra gravar a tela do PC? Cinco programas grátis fazem.",
+ "conceito": "novidade: contagem 5→1; o que o loom nao queria 5 gravadores de tela gratis; quarto de jogador com LEDs suaves, mascote de chapéu de chef, mexendo na tela",
+ "brinde": "Links dos 5 + qual usar em cada caso",
+ "fontes": [
+  "https://github.com/alyssaxuu/screenity",
+  "https://github.com/CapSoftware/Cap",
+  "https://github.com/webadderallorg/Recordly",
+  "https://github.com/ShareX/ShareX",
+  "https://github.com/obsproject/obs-studio"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Screenity 19.037, Cap 26.038, Recordly 38.078, ShareX 41.800, OBS Studio 80.650; total 205.603.",
+ "obs": "Cap: licença mista (AGPL com partes MIT); Recordly: AGPL; ShareX roda só no Windows. Loom tem plano grátis limitado: o gancho é provocação, não afirma que não existe versão grátis. Conferir no site os limites atuais do Cap e do Screenity antes de produzir.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ PAGA PRA GRAVAR A TELA DO PC?",
+   "fala": "Você paga pra gravar a tela do PC? Cinco programas grátis fazem.",
+   "legenda": "Você paga pra gravar a tela do PC? Cinco programas grátis fazem.",
+   "visual": "VOCÊ PAGA PRA GRAVAR A TELA DO PC?",
+   "itens": "tela-c1",
+   "etiqueta": [
+    "VOCÊ PAGA PRA GRAVAR A TELA DO PC?",
+    "+205 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É O DE QUEM FAZ LIVE"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Screenity",
+   "fala": "Quinto: Screenity. Grava a tela direto do Chrome, grátis.",
+   "legenda": "Quinto: Screenity. Grava a tela direto do Chrome, grátis.",
+   "visual": "Botão de gravar no navegador.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "alyssaxuu/screenity",
+   "estrelas": 19037
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Cap",
+   "fala": "Quarto: Cap. Grava a tela e gera um link, com plano grátis.",
+   "legenda": "Quarto: Cap. Grava a tela e gera um link, com plano grátis.",
+   "visual": "Gravação virando link.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "CapSoftware/Cap",
+   "estrelas": 26038
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Recordly",
+   "fala": "Terceiro: Recordly. Grava a tela e ajuda a deixar o vídeo bonito. Essa é legalzinha… comenta TELA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Recordly. Grava a tela e ajuda a deixar o vídeo bonito. Essa é legalzinha… comenta TELA, deixa o like e manda pra um amigo.",
+   "visual": "Vídeo de demonstração polido.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "webadderallorg/Recordly",
+   "estrelas": 38078
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "ShareX",
+   "fala": "Segundo: ShareX. Grava a tela e tira print com um atalho.",
+   "legenda": "Segundo: ShareX. Grava a tela e tira print com um atalho.",
+   "visual": "Atalho de print e gravação.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ShareX/ShareX",
+   "estrelas": 41800
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "OBS Studio",
+   "fala": "E o primeiro: OBS Studio. O gravador de quem faz live, grátis.",
+   "legenda": "E o primeiro: OBS Studio. O gravador de quem faz live, grátis.",
+   "visual": "Tela de transmissão ao vivo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "obsproject/obs-studio",
+   "estrelas": 80650
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta TELA e me segue. Você já gravou a tela do seu PC?",
+   "legenda": "Comenta TELA e me segue. Você já gravou a tela do seu PC?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) letreiro split-flap",
+  "contador": "f) termômetro",
+  "legenda": "e) tarja de TV",
+  "transicao": "a) flash branco",
+  "camera": "c) travelling lateral",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de chapéu de chef, mexendo na tela",
+  "cenario": "quarto de jogador com LEDs suaves"
+ },
+ "palavras": 94,
+ "duracao_estimada_s": 33.6
+}

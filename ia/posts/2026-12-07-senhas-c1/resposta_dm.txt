@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Vaultwarden: github.com/dani-garcia/vaultwarden
+2. KeePassXC: github.com/keepassxreboot/keepassxc
+3. Bitwarden: github.com/bitwarden/clients
+4. Aegis: github.com/beemdevelopment/Aegis
+5. KeePassDX: github.com/Kunzisoft/KeePassDX
+Comece pelo Bitwarden (mais fácil) ou pelo KeePassXC (tudo fica só no seu PC). Ative a verificação em duas etapas no Aegis.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

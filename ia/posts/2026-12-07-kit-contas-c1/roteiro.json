@@ -1,0 +1,126 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "A IA pode fazer cinco coisas por você hoje. E a primeira organiza suas contas.",
+ "conceito": "novidade: contagem 5→1; 5 coisas que a ia faz por voce e a primeira organiza suas contas; garagem com PC aberto, mascote de capa, pilotando",
+ "brinde": "Kit com 10 assistentes prontos (Super Assistente de IA)",
+ "fontes": [
+  "https://www.science.org/doi/10.1126/science.adh2586"
+ ],
+ "prova_viral": "Estudo: Noy e Zhang, Science, 2023: com ChatGPT, profissionais levaram 40% menos tempo em tarefas de escrita, com 18% mais qualidade (https://www.science.org/doi/10.1126/science.adh2586).",
+ "obs": "Venda do kit (R$ 17). Estudo citado: Noy e Zhang, Science, 2023.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "5 COISAS QUE A IA FAZ POR VOCÊ",
+   "fala": "A IA pode fazer cinco coisas por você hoje. E a primeira organiza suas contas.",
+   "legenda": "A IA pode fazer cinco coisas por você hoje. E a primeira organiza suas contas.",
+   "visual": "5 COISAS QUE A IA FAZ POR VOCÊ",
+   "itens": "kitB-c1",
+   "etiqueta": [
+    "5 COISAS QUE A IA FAZ POR VOCÊ",
+    "40% MENOS TEMPO COM IA (SCIENCE 2023)",
+    "E A Nº 1 ORGANIZA SUAS CONTAS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Planejador de viagem",
+   "fala": "Quinto: Planejador de viagem. Monta o roteiro da sua viagem.",
+   "legenda": "Quinto: Planejador de viagem. Monta o roteiro da sua viagem.",
+   "visual": "Roteiro de viagem pronto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Professor de inglês",
+   "fala": "Quarto: Professor de inglês. Treina seu inglês conversando com você.",
+   "legenda": "Quarto: Professor de inglês. Treina seu inglês conversando com você.",
+   "visual": "Conversa de inglês.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Organizador da semana",
+   "fala": "Terceiro: Organizador da semana. Organiza sua agenda da semana. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Organizador da semana. Organiza sua agenda da semana. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "visual": "Agenda semanal.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Atendente do seu negócio",
+   "fala": "Segundo: Atendente do seu negócio. Responde seus clientes por você.",
+   "legenda": "Segundo: Atendente do seu negócio. Responde seus clientes por você.",
+   "visual": "Respostas prontas pra clientes.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Contas da casa",
+   "fala": "E o primeiro: Contas da casa. Organiza as contas do mês e mostra onde sobra dinheiro.",
+   "legenda": "E o primeiro: Contas da casa. Organiza as contas do mês e mostra onde sobra dinheiro.",
+   "visual": "Contas organizadas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Qual conta do mês mais te dá dor de cabeça?",
+   "legenda": "Comenta KIT e me segue. Qual conta do mês mais te dá dor de cabeça?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "c) karaokê com marca-texto",
+  "transicao": "e) glitch RGB",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de capa, pilotando",
+  "cenario": "garagem com PC aberto"
+ },
+ "palavras": 98,
+ "duracao_estimada_s": 35.0
+}

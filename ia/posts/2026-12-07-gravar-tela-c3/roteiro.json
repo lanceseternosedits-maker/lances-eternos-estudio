@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "TELA",
+ "tese": "Gravar a tela do PC é de graça: cinco programas provam.",
+ "conceito": "novidade: contagem 5→1; o que o loom nao queria 5 gravadores de tela gratis; cozinha com notebook na bancada, mascote de óculos e crachá, lendo",
+ "brinde": "Links dos 5 + qual usar em cada caso",
+ "fontes": [
+  "https://github.com/alyssaxuu/screenity",
+  "https://github.com/CapSoftware/Cap",
+  "https://github.com/webadderallorg/Recordly",
+  "https://github.com/ShareX/ShareX",
+  "https://github.com/obsproject/obs-studio"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Screenity 19.037, Cap 26.038, Recordly 38.078, ShareX 41.800, OBS Studio 80.650; total 205.603.",
+ "obs": "Cap: licença mista (AGPL com partes MIT); Recordly: AGPL; ShareX roda só no Windows. Loom tem plano grátis limitado: o gancho é provocação, não afirma que não existe versão grátis.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "GRAVAR A TELA É DE GRAÇA",
+   "fala": "Gravar a tela do PC é de graça: cinco programas provam.",
+   "legenda": "Gravar a tela do PC é de graça: cinco programas provam.",
+   "visual": "GRAVAR A TELA É DE GRAÇA",
+   "itens": "tela-c3",
+   "etiqueta": [
+    "GRAVAR A TELA É DE GRAÇA",
+    "+205 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É GRÁTIS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Screenity",
+   "fala": "Quinto: Screenity. Grava a tela direto do Chrome, sem limite.",
+   "legenda": "Quinto: Screenity. Grava a tela direto do Chrome, sem limite.",
+   "visual": "Botão de gravar no navegador.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "alyssaxuu/screenity",
+   "estrelas": 19037
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Cap",
+   "fala": "Quarto: Cap. Grava a tela e gera um link pra compartilhar.",
+   "legenda": "Quarto: Cap. Grava a tela e gera um link pra compartilhar.",
+   "visual": "Gravação virando link.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "CapSoftware/Cap",
+   "estrelas": 26038
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Recordly",
+   "fala": "Terceiro: Recordly. Grava a tela e deixa o vídeo caprichado, sem editar. Essa é legalzinha… comenta TELA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Recordly. Grava a tela e deixa o vídeo caprichado, sem editar. Essa é legalzinha… comenta TELA, deixa o like e manda pra um amigo.",
+   "visual": "Vídeo de demonstração polido.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "webadderallorg/Recordly",
+   "estrelas": 38078
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "ShareX",
+   "fala": "Segundo: ShareX. Grava a tela e tira print com um atalho.",
+   "legenda": "Segundo: ShareX. Grava a tela e tira print com um atalho.",
+   "visual": "Atalho de print e gravação.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ShareX/ShareX",
+   "estrelas": 41800
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "OBS Studio",
+   "fala": "E o primeiro: OBS Studio. O gravador que os streamers usam, grátis.",
+   "legenda": "E o primeiro: OBS Studio. O gravador que os streamers usam, grátis.",
+   "visual": "Tela de transmissão ao vivo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "obsproject/obs-studio",
+   "estrelas": 80650
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta TELA e me segue. Que tutorial você gravaria primeiro?",
+   "legenda": "Comenta TELA e me segue. Que tutorial você gravaria primeiro?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "e) glitch RGB",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de óculos e crachá, lendo",
+  "cenario": "cozinha com notebook na bancada"
+ },
+ "palavras": 90,
+ "duracao_estimada_s": 32.1
+}

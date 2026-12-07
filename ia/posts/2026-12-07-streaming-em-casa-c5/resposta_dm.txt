@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Immich: github.com/immich-app/immich
+2. Syncthing: github.com/syncthing/syncthing
+3. Jellyfin: github.com/jellyfin/jellyfin
+4. mpv: github.com/mpv-player/mpv
+5. Kavita: github.com/Kareadita/Kavita
+Use só com vídeos, fotos e livros que são seus. Jellyfin e Immich precisam ser instalados num PC ou servidor.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

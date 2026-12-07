@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "PDF",
+ "tese": "Precisa copiar o texto de um PDF escaneado? Cinco programas grátis resolvem.",
+ "conceito": "novidade: contagem 5→1; voce paga pra mexer em pdf 5 programas gratis fazem; cozinha com notebook na bancada, mascote de óculos e crachá, lendo",
+ "brinde": "Links dos 5 + qual usar pra cada tipo de documento",
+ "fontes": [
+  "https://github.com/paperless-ngx/paperless-ngx",
+  "https://github.com/tesseract-ocr/tesseract",
+  "https://github.com/PaddlePaddle/PaddleOCR",
+  "https://github.com/Stirling-Tools/Stirling-PDF",
+  "https://github.com/microsoft/markitdown"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Paperless 49.032, Tesseract 77.809, PaddleOCR 93.894, Stirling PDF 98.282, MarkItDown 200.165; total 519.182.",
+ "obs": "Todos grátis; Stirling-PDF tem licença própria (núcleo aberto, recursos corporativos pagos); Tesseract, PaddleOCR e MarkItDown pedem instalação mais técnica.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "PDF ESCANEADO? COPIE O TEXTO DE GRAÇA",
+   "fala": "Precisa copiar o texto de um PDF escaneado? Cinco programas grátis resolvem.",
+   "legenda": "Precisa copiar o texto de um PDF escaneado? Cinco programas grátis resolvem.",
+   "visual": "PDF ESCANEADO? COPIE O TEXTO DE GRAÇA",
+   "itens": "pdf-c2",
+   "etiqueta": [
+    "PDF ESCANEADO? COPIE O TEXTO DE GRAÇA",
+    "+519 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 LÊ ATÉ FOTO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Paperless",
+   "fala": "Quinto: Paperless. Arquiva seus papéis escaneados e acha por palavra.",
+   "legenda": "Quinto: Paperless. Arquiva seus papéis escaneados e acha por palavra.",
+   "visual": "Gaveta de papéis virando busca.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "paperless-ngx/paperless-ngx",
+   "estrelas": 49032
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Tesseract",
+   "fala": "Quarto: Tesseract. Lê o texto de foto e de PDF escaneado.",
+   "legenda": "Quarto: Tesseract. Lê o texto de foto e de PDF escaneado.",
+   "visual": "Foto de documento virando texto.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "tesseract-ocr/tesseract",
+   "estrelas": 77809
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "PaddleOCR",
+   "fala": "Terceiro: PaddleOCR. Lê texto de foto em mais de cem idiomas. Essa é legalzinha… comenta PDF, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: PaddleOCR. Lê texto de foto em mais de cem idiomas. Essa é legalzinha… comenta PDF, deixa o like e manda pra um amigo.",
+   "visual": "Foto com texto sendo lida.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "PaddlePaddle/PaddleOCR",
+   "estrelas": 93894
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Stirling PDF",
+   "fala": "Segundo: Stirling PDF. Edita, junta e divide PDF, de graça.",
+   "legenda": "Segundo: Stirling PDF. Edita, junta e divide PDF, de graça.",
+   "visual": "PDF sendo cortado e unido.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "estrelas": 98282
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "MarkItDown",
+   "fala": "E o primeiro: MarkItDown. A Microsoft fez: converte PDF e Word em texto pra IA.",
+   "legenda": "E o primeiro: MarkItDown. A Microsoft fez: converte PDF e Word em texto pra IA.",
+   "visual": "PDF virando texto limpo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/markitdown",
+   "estrelas": 200165
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta PDF e me segue. Que documento você mais perde tempo procurando?",
+   "legenda": "Comenta PDF e me segue. Que documento você mais perde tempo procurando?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "f) escrito à mão",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "e) tarja de TV",
+  "transicao": "c) íris circular",
+  "camera": "c) travelling lateral",
+  "fechamento": "e) página de caderno",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de óculos e crachá, lendo",
+  "cenario": "cozinha com notebook na bancada"
+ },
+ "palavras": 94,
+ "duracao_estimada_s": 33.6
+}

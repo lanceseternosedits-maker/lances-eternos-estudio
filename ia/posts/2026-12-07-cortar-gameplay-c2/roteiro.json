@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "CLIPE",
+ "tese": "Você paga pra editar vídeo do seu jogo? Cinco programas grátis editam pra você.",
+ "conceito": "novidade: contagem 5→1; jogou bem corte o melhor do gameplay 5 programas gratis; cozinha com notebook na bancada, mascote de óculos e crachá, lendo",
+ "brinde": "Links dos 5 + o jeito mais rápido de cortar um gameplay",
+ "fontes": [
+  "https://github.com/KDE/kdenlive",
+  "https://github.com/mltframework/shotcut",
+  "https://github.com/HandBrake/HandBrake",
+  "https://github.com/mifi/lossless-cut",
+  "https://github.com/FFmpeg/FFmpeg"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Kdenlive 6.269, Shotcut 15.885, HandBrake 25.266, LosslessCut 46.809, FFmpeg 69.052; total 163.281.",
+ "obs": "Todos grátis; use só gameplay seu; Kdenlive: contagem de estrelas do espelho KDE/kdenlive no GitHub (fonte oficial no GitLab da KDE); FFmpeg usa linha de comando.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ PAGA PRA EDITAR VÍDEO DO JOGO?",
+   "fala": "Você paga pra editar vídeo do seu jogo? Cinco programas grátis editam pra você.",
+   "legenda": "Você paga pra editar vídeo do seu jogo? Cinco programas grátis editam pra você.",
+   "visual": "VOCÊ PAGA PRA EDITAR VÍDEO DO JOGO?",
+   "itens": "clipe-c2",
+   "etiqueta": [
+    "VOCÊ PAGA PRA EDITAR VÍDEO DO JOGO?",
+    "+163 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É O MOTOR DOS EDITORES"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Kdenlive",
+   "fala": "Quinto: Kdenlive. Editor de vídeo completo e grátis.",
+   "legenda": "Quinto: Kdenlive. Editor de vídeo completo e grátis.",
+   "visual": "Linha do tempo de edição.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "KDE/kdenlive",
+   "estrelas": 6269
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Shotcut",
+   "fala": "Quarto: Shotcut. Editor de vídeo simples, sem marca d'água.",
+   "legenda": "Quarto: Shotcut. Editor de vídeo simples, sem marca d'água.",
+   "visual": "Corte de vídeo na timeline.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mltframework/shotcut",
+   "estrelas": 15885
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "HandBrake",
+   "fala": "Terceiro: HandBrake. Converte e encolhe vídeo pesado. Essa é legalzinha… comenta CLIPE, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: HandBrake. Converte e encolhe vídeo pesado. Essa é legalzinha… comenta CLIPE, deixa o like e manda pra um amigo.",
+   "visual": "Vídeo pesado ficando leve.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "HandBrake/HandBrake",
+   "estrelas": 25266
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "LosslessCut",
+   "fala": "Segundo: LosslessCut. Corta sem perder qualidade, em segundos.",
+   "legenda": "Segundo: LosslessCut. Corta sem perder qualidade, em segundos.",
+   "visual": "Tesoura cortando o vídeo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mifi/lossless-cut",
+   "estrelas": 46809
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "FFmpeg",
+   "fala": "E o primeiro: FFmpeg. O motor por trás de quase todo editor de vídeo.",
+   "legenda": "E o primeiro: FFmpeg. O motor por trás de quase todo editor de vídeo.",
+   "visual": "Motor de vídeo por trás dos editores.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "FFmpeg/FFmpeg",
+   "estrelas": 69052
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta CLIPE e me segue. Você joga mais no PC, no celular ou no console?",
+   "legenda": "Comenta CLIPE e me segue. Você joga mais no PC, no celular ou no console?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "b) uma palavra gigante com pop",
+  "transicao": "e) glitch RGB",
+  "camera": "e) câmera na mão",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de óculos e crachá, lendo",
+  "cenario": "cozinha com notebook na bancada"
+ },
+ "palavras": 88,
+ "duracao_estimada_s": 31.4
+}

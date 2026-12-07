@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Whisper: github.com/openai/whisper
+2. whisper.cpp: github.com/ggml-org/whisper.cpp
+3. Handy: github.com/cjpais/Handy
+4. Meetily: github.com/Zackriya-Solutions/meetily
+5. faster-whisper: github.com/SYSTRAN/faster-whisper
+Comece pelo Handy (você fala e ele digita) ou pelo Meetily (resume reuniões).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

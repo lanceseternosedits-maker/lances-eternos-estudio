@@ -1,0 +1,70 @@
+{
+ "data": "2026-12-10",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "senhas",
+  "segurança",
+  "grátis",
+  "celular",
+  "PC",
+  "cofre"
+ ],
+ "fontes": [
+  "https://github.com/Kunzisoft/KeePassDX",
+  "https://github.com/beemdevelopment/Aegis",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/keepassxreboot/keepassxc",
+  "https://github.com/dani-garcia/vaultwarden"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): KeePassDX 7.845, Aegis 13.721, Bitwarden 14.396, KeePassXC 30.441, Vaultwarden 72.212; total 138.615.",
+ "cta": "SENHA",
+ "polemica": false,
+ "candidato": "senhas-c3",
+ "primeiro_comentario": "💬 Comenta SENHA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-10 06:00",
+  "tiktok": "2026-12-10 06:00"
+ },
+ "vaga": 9,
+ "chance": 49,
+ "revisao": {
+  "veredito": "ajustado",
+  "resumo": "gancho com dinheiro, aviso do nº 1",
+  "pareceres": [
+   {
+    "revisor": "vitor",
+    "veredito": "ajustar",
+    "nota": "Genérico e sem IA; Vaultwarden exige servidor."
+   },
+   {
+    "revisor": "fatos",
+    "veredito": "ajustar",
+    "nota": "Vaultwarden não oficial; sem prometer segurança."
+   },
+   {
+    "revisor": "gancho",
+    "veredito": "ajustar",
+    "nota": "Gancho morno, etiqueta descritiva."
+   },
+   {
+    "revisor": "clareza",
+    "veredito": "ajustar",
+    "nota": "Jargões sincroniza e servidor."
+   }
+  ],
+  "ajustes": [
+   "gancho 'Você paga pra guardar senhas?'",
+   "nº 1 avisa 'só pra quem sabe instalar'",
+   "sem jargão sincroniza",
+   "legenda sem 'com segurança'",
+   "2ª volta não rodada (economia); Vitor sugeriu cortar Vaultwarden/Aegis/KeePassDX: mantidos"
+  ],
+  "em": "2026-12-07 05:05"
+ },
+ "nota_filtro": "chance 49% após ajustes do painel, abaixo do corte"
+}

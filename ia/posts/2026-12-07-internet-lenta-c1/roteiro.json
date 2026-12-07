@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "REDE",
+ "tese": "Por que sua internet fica lenta? Cinco programas grátis mostram a verdade.",
+ "conceito": "como funciona: contagem 5→1; por que sua internet fica lenta e cheia de propaganda 5 programas gratis; sala de estar com TV de tubo e pipoca, mascote de boné e fone, digitando",
+ "brinde": "Links dos 5 + como testar sua internet em 2 minutos",
+ "fontes": [
+  "https://github.com/alexjustesen/speedtest-tracker",
+  "https://github.com/librespeed/speedtest",
+  "https://github.com/AdguardTeam/AdGuardHome",
+  "https://github.com/pi-hole/pi-hole",
+  "https://github.com/louislam/uptime-kuma"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Speedtest Tracker 6.126, LibreSpeed 15.347, AdGuard Home 39.119, Pi-hole 62.540, Uptime Kuma 95.288; total 218.420.",
+ "obs": "Todos grátis; Pi-hole, AdGuard Home, Uptime Kuma e Speedtest Tracker pedem instalação mais técnica (servidor em casa); bloquear anúncios na própria rede é legal.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "POR QUE SUA INTERNET FICA LENTA?",
+   "fala": "Por que sua internet fica lenta? Cinco programas grátis mostram a verdade.",
+   "legenda": "Por que sua internet fica lenta? Cinco programas grátis mostram a verdade.",
+   "visual": "POR QUE SUA INTERNET FICA LENTA?",
+   "itens": "internet-c1",
+   "etiqueta": [
+    "POR QUE SUA INTERNET FICA LENTA?",
+    "+218 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Speedtest Tracker",
+   "fala": "Quinto: Speedtest Tracker. Testa sua internet sozinho e guarda o histórico.",
+   "legenda": "Quinto: Speedtest Tracker. Testa sua internet sozinho e guarda o histórico.",
+   "visual": "Gráfico da velocidade ao longo do dia.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "alexjustesen/speedtest-tracker",
+   "estrelas": 6126
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "LibreSpeed",
+   "fala": "Quarto: LibreSpeed. Teste de velocidade sem propaganda.",
+   "legenda": "Quarto: LibreSpeed. Teste de velocidade sem propaganda.",
+   "visual": "Velocímetro de internet.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "librespeed/speedtest",
+   "estrelas": 15347
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "AdGuard Home",
+   "fala": "Terceiro: AdGuard Home. Bloqueia propaganda na casa inteira. Essa é legalzinha… comenta REDE, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: AdGuard Home. Bloqueia propaganda na casa inteira. Essa é legalzinha… comenta REDE, deixa o like e manda pra um amigo.",
+   "visual": "Escudo bloqueando anúncios.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "AdguardTeam/AdGuardHome",
+   "estrelas": 39119
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Pi-hole",
+   "fala": "Segundo: Pi-hole. Bloqueia propaganda em todos os aparelhos da casa.",
+   "legenda": "Segundo: Pi-hole. Bloqueia propaganda em todos os aparelhos da casa.",
+   "visual": "Buraco negro engolindo anúncios.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "pi-hole/pi-hole",
+   "estrelas": 62540
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Uptime Kuma",
+   "fala": "E o primeiro: Uptime Kuma. Avisa quando a internet ou um site cai.",
+   "legenda": "E o primeiro: Uptime Kuma. Avisa quando a internet ou um site cai.",
+   "visual": "Painel verde e vermelho de aviso.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "louislam/uptime-kuma",
+   "estrelas": 95288
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta REDE e me segue. Em que hora da noite a sua internet fica pior?",
+   "legenda": "Comenta REDE e me segue. Em que hora da noite a sua internet fica pior?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "e) glitch RGB",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de boné e fone, digitando",
+  "cenario": "sala de estar com TV de tubo e pipoca"
+ },
+ "palavras": 89,
+ "duracao_estimada_s": 31.8
+}

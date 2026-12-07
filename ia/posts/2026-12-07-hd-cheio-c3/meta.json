@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-09",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "HD cheio",
+  "espaço",
+  "PC",
+  "grátis",
+  "limpeza",
+  "Windows"
+ ],
+ "fontes": [
+  "https://github.com/windirstat/windirstat",
+  "https://github.com/bleachbit/bleachbit",
+  "https://github.com/GoogleChromeLabs/squoosh",
+  "https://github.com/rclone/rclone",
+  "https://github.com/qarmin/czkawka"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): WinDirStat 4.721, BleachBit 7.706, Squoosh 26.272, rclone 61.593, Czkawka 35.860; total 136.152.",
+ "cta": "ESPACO",
+ "polemica": false,
+ "candidato": "hd-cheio-c3",
+ "primeiro_comentario": "💬 Comenta ESPACO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-09 12:00",
+  "tiktok": "2026-12-09 12:00"
+ },
+ "vaga": 6,
+ "chance": 55,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 55%, abaixo do corte"
+}

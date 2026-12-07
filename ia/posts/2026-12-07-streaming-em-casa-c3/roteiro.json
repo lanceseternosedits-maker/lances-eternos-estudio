@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "FILME",
+ "tese": "Monte seu streaming em casa de graça, com os seus vídeos.",
+ "conceito": "novidade: contagem 5→1; o que a netflix nao queria 5 programas gratis pro seu streaming em casa; escritório à noite com notebook brilhando, mascote de fone grande, dançando",
+ "brinde": "Links dos 5 + como montar seu streaming em casa",
+ "fontes": [
+  "https://github.com/Kareadita/Kavita",
+  "https://github.com/mpv-player/mpv",
+  "https://github.com/syncthing/syncthing",
+  "https://github.com/immich-app/immich",
+  "https://github.com/jellyfin/jellyfin"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Kavita 12.256, mpv 38.479, Syncthing 91.413, Immich 121.021, Jellyfin 60.211; total 323.380.",
+ "obs": "Uso legal: só com vídeos, fotos e livros que são seus (nada de pirataria); Jellyfin, Immich e Syncthing pedem instalar um servidor (mais técnico).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEU STREAMING EM CASA, DE GRAÇA",
+   "fala": "Monte seu streaming em casa de graça, com os seus vídeos.",
+   "legenda": "Monte seu streaming em casa de graça, com os seus vídeos.",
+   "visual": "SEU STREAMING EM CASA, DE GRAÇA",
+   "itens": "streaming-c3",
+   "etiqueta": [
+    "SEU STREAMING EM CASA, DE GRAÇA",
+    "+323 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 É GRÁTIS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Kavita",
+   "fala": "Quinto: Kavita. Sua biblioteca de livros e quadrinhos, num app.",
+   "legenda": "Quinto: Kavita. Sua biblioteca de livros e quadrinhos, num app.",
+   "visual": "Estante de quadrinhos digital.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Kareadita/Kavita",
+   "estrelas": 12256
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "mpv",
+   "fala": "Quarto: mpv. Um player que abre quase qualquer vídeo.",
+   "legenda": "Quarto: mpv. Um player que abre quase qualquer vídeo.",
+   "visual": "Player abrindo vídeos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mpv-player/mpv",
+   "estrelas": 38479
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Syncthing",
+   "fala": "Terceiro: Syncthing. Sincroniza arquivos entre aparelhos, sem nuvem. Essa é legalzinha… comenta FILME, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Syncthing. Sincroniza arquivos entre aparelhos, sem nuvem. Essa é legalzinha… comenta FILME, deixa o like e manda pra um amigo.",
+   "visual": "Arquivos indo de aparelho em aparelho.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "syncthing/syncthing",
+   "estrelas": 91413
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Immich",
+   "fala": "Segundo: Immich. Suas fotos do celular guardadas no seu próprio servidor.",
+   "legenda": "Segundo: Immich. Suas fotos do celular guardadas no seu próprio servidor.",
+   "visual": "Galeria de fotos em servidor próprio.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "immich-app/immich",
+   "estrelas": 121021
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Jellyfin",
+   "fala": "E o primeiro: Jellyfin. Seu próprio streaming em casa, com os seus vídeos.",
+   "legenda": "E o primeiro: Jellyfin. Seu próprio streaming em casa, com os seus vídeos.",
+   "visual": "Catálogo de filmes tipo streaming.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jellyfin/jellyfin",
+   "estrelas": 60211
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta FILME e me segue. Que filme de família você quer rever primeiro?",
+   "legenda": "Comenta FILME e me segue. Que filme de família você quer rever primeiro?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "f) escrito à mão",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "c) íris circular",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "e) página de caderno",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de fone grande, dançando",
+  "cenario": "escritório à noite com notebook brilhando"
+ },
+ "palavras": 88,
+ "duracao_estimada_s": 31.4
+}

@@ -8660,6 +8660,493 @@
    "label": "zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez",
    "data": "2026-12-04",
    "score": null
+  },
+  {
+   "id": "2026-12-07-audio-em-texto-c1",
+   "tipo": "post",
+   "label": "audio-em-texto-c1",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "cta:AUDIO",
+   "tipo": "cta",
+   "label": "AUDIO"
+  },
+  {
+   "id": "tema:áudio",
+   "tipo": "tema",
+   "label": "áudio"
+  },
+  {
+   "id": "tema:transcrição",
+   "tipo": "tema",
+   "label": "transcrição"
+  },
+  {
+   "id": "tema:Whisper",
+   "tipo": "tema",
+   "label": "Whisper"
+  },
+  {
+   "id": "fonte:https://github.com/Zackriya-Solutions/meetily",
+   "tipo": "fonte",
+   "label": "https://github.com/Zackriya-Solutions/meetily"
+  },
+  {
+   "id": "2026-12-07-audio-em-texto-c2",
+   "tipo": "post",
+   "label": "audio-em-texto-c2",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-audio-em-texto-c3",
+   "tipo": "post",
+   "label": "audio-em-texto-c3",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-cortar-gameplay-c1",
+   "tipo": "post",
+   "label": "cortar-gameplay-c1",
+   "data": "2026-12-11",
+   "score": null
+  },
+  {
+   "id": "tema:gameplay",
+   "tipo": "tema",
+   "label": "gameplay"
+  },
+  {
+   "id": "fonte:https://github.com/KDE/kdenlive",
+   "tipo": "fonte",
+   "label": "https://github.com/KDE/kdenlive"
+  },
+  {
+   "id": "fonte:https://github.com/heygen-com/hyperframes",
+   "tipo": "fonte",
+   "label": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "id": "2026-12-07-cortar-gameplay-c2",
+   "tipo": "post",
+   "label": "cortar-gameplay-c2",
+   "data": "2026-12-11",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-cortar-gameplay-c3",
+   "tipo": "post",
+   "label": "cortar-gameplay-c3",
+   "data": "2026-12-11",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-gravar-tela-c1",
+   "tipo": "post",
+   "label": "gravar-tela-c1",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "tema:gravar tela",
+   "tipo": "tema",
+   "label": "gravar tela"
+  },
+  {
+   "id": "tema:Loom",
+   "tipo": "tema",
+   "label": "Loom"
+  },
+  {
+   "id": "tema:OBS",
+   "tipo": "tema",
+   "label": "OBS"
+  },
+  {
+   "id": "fonte:https://github.com/alyssaxuu/screenity",
+   "tipo": "fonte",
+   "label": "https://github.com/alyssaxuu/screenity"
+  },
+  {
+   "id": "fonte:https://github.com/CapSoftware/Cap",
+   "tipo": "fonte",
+   "label": "https://github.com/CapSoftware/Cap"
+  },
+  {
+   "id": "fonte:https://github.com/webadderallorg/Recordly",
+   "tipo": "fonte",
+   "label": "https://github.com/webadderallorg/Recordly"
+  },
+  {
+   "id": "2026-12-07-gravar-tela-c2",
+   "tipo": "post",
+   "label": "gravar-tela-c2",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-gravar-tela-c3",
+   "tipo": "post",
+   "label": "gravar-tela-c3",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-hd-cheio-c1",
+   "tipo": "post",
+   "label": "hd-cheio-c1",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "cta:ESPACO",
+   "tipo": "cta",
+   "label": "ESPACO"
+  },
+  {
+   "id": "tema:HD cheio",
+   "tipo": "tema",
+   "label": "HD cheio"
+  },
+  {
+   "id": "tema:espaço",
+   "tipo": "tema",
+   "label": "espaço"
+  },
+  {
+   "id": "tema:limpeza",
+   "tipo": "tema",
+   "label": "limpeza"
+  },
+  {
+   "id": "fonte:https://github.com/GoogleChromeLabs/squoosh",
+   "tipo": "fonte",
+   "label": "https://github.com/GoogleChromeLabs/squoosh"
+  },
+  {
+   "id": "fonte:https://github.com/rclone/rclone",
+   "tipo": "fonte",
+   "label": "https://github.com/rclone/rclone"
+  },
+  {
+   "id": "fonte:https://github.com/qarmin/czkawka",
+   "tipo": "fonte",
+   "label": "https://github.com/qarmin/czkawka"
+  },
+  {
+   "id": "2026-12-07-hd-cheio-c2",
+   "tipo": "post",
+   "label": "hd-cheio-c2",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "fonte:https://github.com/Byron/dua-cli",
+   "tipo": "fonte",
+   "label": "https://github.com/Byron/dua-cli"
+  },
+  {
+   "id": "2026-12-07-hd-cheio-c3",
+   "tipo": "post",
+   "label": "hd-cheio-c3",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-internet-lenta-c1",
+   "tipo": "post",
+   "label": "internet-lenta-c1",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "cta:REDE",
+   "tipo": "cta",
+   "label": "REDE"
+  },
+  {
+   "id": "tema:Wi-Fi",
+   "tipo": "tema",
+   "label": "Wi-Fi"
+  },
+  {
+   "id": "tema:velocidade",
+   "tipo": "tema",
+   "label": "velocidade"
+  },
+  {
+   "id": "tema:casa",
+   "tipo": "tema",
+   "label": "casa"
+  },
+  {
+   "id": "fonte:https://github.com/alexjustesen/speedtest-tracker",
+   "tipo": "fonte",
+   "label": "https://github.com/alexjustesen/speedtest-tracker"
+  },
+  {
+   "id": "fonte:https://github.com/librespeed/speedtest",
+   "tipo": "fonte",
+   "label": "https://github.com/librespeed/speedtest"
+  },
+  {
+   "id": "fonte:https://github.com/louislam/uptime-kuma",
+   "tipo": "fonte",
+   "label": "https://github.com/louislam/uptime-kuma"
+  },
+  {
+   "id": "2026-12-07-internet-lenta-c2",
+   "tipo": "post",
+   "label": "internet-lenta-c2",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-internet-lenta-c3",
+   "tipo": "post",
+   "label": "internet-lenta-c3",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-kit-contas-c1",
+   "tipo": "post",
+   "label": "kit-contas-c1",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "tema:tarefas",
+   "tipo": "tema",
+   "label": "tarefas"
+  },
+  {
+   "id": "2026-12-07-kit-golpe-c1",
+   "tipo": "post",
+   "label": "kit-golpe-c1",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-pc-trava-c1",
+   "tipo": "post",
+   "label": "pc-trava-c1",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "tema:travando",
+   "tipo": "tema",
+   "label": "travando"
+  },
+  {
+   "id": "tema:lento",
+   "tipo": "tema",
+   "label": "lento"
+  },
+  {
+   "id": "fonte:https://github.com/hiyohiyo/CrystalDiskInfo",
+   "tipo": "fonte",
+   "label": "https://github.com/hiyohiyo/CrystalDiskInfo"
+  },
+  {
+   "id": "fonte:https://github.com/nicolargo/glances",
+   "tipo": "fonte",
+   "label": "https://github.com/nicolargo/glances"
+  },
+  {
+   "id": "fonte:https://github.com/netdata/netdata",
+   "tipo": "fonte",
+   "label": "https://github.com/netdata/netdata"
+  },
+  {
+   "id": "2026-12-07-pc-trava-c2",
+   "tipo": "post",
+   "label": "pc-trava-c2",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-pc-trava-c3",
+   "tipo": "post",
+   "label": "pc-trava-c3",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-pdf-gratis-c1",
+   "tipo": "post",
+   "label": "pdf-gratis-c1",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "tema:documentos",
+   "tipo": "tema",
+   "label": "documentos"
+  },
+  {
+   "id": "tema:OCR",
+   "tipo": "tema",
+   "label": "OCR"
+  },
+  {
+   "id": "fonte:https://github.com/tesseract-ocr/tesseract",
+   "tipo": "fonte",
+   "label": "https://github.com/tesseract-ocr/tesseract"
+  },
+  {
+   "id": "fonte:https://github.com/PaddlePaddle/PaddleOCR",
+   "tipo": "fonte",
+   "label": "https://github.com/PaddlePaddle/PaddleOCR"
+  },
+  {
+   "id": "2026-12-07-pdf-gratis-c2",
+   "tipo": "post",
+   "label": "pdf-gratis-c2",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-pdf-gratis-c3",
+   "tipo": "post",
+   "label": "pdf-gratis-c3",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-pdf-gratis-c4",
+   "tipo": "post",
+   "label": "pdf-gratis-c4",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-pdf-gratis-c5",
+   "tipo": "post",
+   "label": "pdf-gratis-c5",
+   "data": "2026-12-09",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-senhas-c1",
+   "tipo": "post",
+   "label": "senhas-c1",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "tema:cofre",
+   "tipo": "tema",
+   "label": "cofre"
+  },
+  {
+   "id": "fonte:https://github.com/Kunzisoft/KeePassDX",
+   "tipo": "fonte",
+   "label": "https://github.com/Kunzisoft/KeePassDX"
+  },
+  {
+   "id": "fonte:https://github.com/dani-garcia/vaultwarden",
+   "tipo": "fonte",
+   "label": "https://github.com/dani-garcia/vaultwarden"
+  },
+  {
+   "id": "2026-12-07-senhas-c2",
+   "tipo": "post",
+   "label": "senhas-c2",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-senhas-c3",
+   "tipo": "post",
+   "label": "senhas-c3",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-streaming-em-casa-c1",
+   "tipo": "post",
+   "label": "streaming-em-casa-c1",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "cta:FILME",
+   "tipo": "cta",
+   "label": "FILME"
+  },
+  {
+   "id": "tema:Netflix",
+   "tipo": "tema",
+   "label": "Netflix"
+  },
+  {
+   "id": "tema:filmes",
+   "tipo": "tema",
+   "label": "filmes"
+  },
+  {
+   "id": "fonte:https://github.com/Kareadita/Kavita",
+   "tipo": "fonte",
+   "label": "https://github.com/Kareadita/Kavita"
+  },
+  {
+   "id": "2026-12-07-streaming-em-casa-c2",
+   "tipo": "post",
+   "label": "streaming-em-casa-c2",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-streaming-em-casa-c3",
+   "tipo": "post",
+   "label": "streaming-em-casa-c3",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-streaming-em-casa-c4",
+   "tipo": "post",
+   "label": "streaming-em-casa-c4",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-streaming-em-casa-c5",
+   "tipo": "post",
+   "label": "streaming-em-casa-c5",
+   "data": "2026-12-10",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-windows-melhor-c1",
+   "tipo": "post",
+   "label": "windows-melhor-c1",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "tema:pendrive",
+   "tipo": "tema",
+   "label": "pendrive"
+  },
+  {
+   "id": "2026-12-07-windows-melhor-c2",
+   "tipo": "post",
+   "label": "windows-melhor-c2",
+   "data": "2026-12-08",
+   "score": null
+  },
+  {
+   "id": "2026-12-07-windows-melhor-c3",
+   "tipo": "post",
+   "label": "windows-melhor-c3",
+   "data": "2026-12-08",
+   "score": null
   }
  ],
  "links": [
@@ -8828,6 +9315,18 @@
    "target": "2026-11-02-ferramentas-gratis"
   },
   {
+   "source": "tema:segurança",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "tema:segurança",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "tema:segurança",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
    "source": "tema:senhas",
    "target": "2026-11-26-5-jeitos-gratis-de-usar-menos-o-google"
   },
@@ -8850,6 +9349,18 @@
   {
    "source": "tema:senhas",
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-07-senhas-c3"
   },
   {
    "source": "empresa:1Password",
@@ -10232,6 +10743,150 @@
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
+   "source": "rede:instagram",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "rede:tiktok",
    "target": "2026-11-01-anthropic-ipo-p3"
   },
@@ -11522,6 +12177,150 @@
   {
    "source": "rede:tiktok",
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "rede:youtube",
@@ -12992,6 +13791,150 @@
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
+   "source": "horario:20h",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "2026-11-01-github-agentes",
    "target": "tema:programação"
   },
@@ -13876,6 +14819,18 @@
    "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
   },
   {
+   "source": "tema:jogos",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
    "source": "2026-11-02-gemini-carbon",
    "target": "cta:CARBON"
   },
@@ -14102,6 +15057,18 @@
   {
    "source": "cta:CLIPE",
    "target": "2026-11-23-cortar-clipe-de-jogo-sozinho-5-projetos-gratis-gta-6"
+  },
+  {
+   "source": "cta:CLIPE",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "cta:CLIPE",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "cta:CLIPE",
+   "target": "2026-12-07-cortar-gameplay-c3"
   },
   {
    "source": "tema:edição de vídeo",
@@ -15618,6 +16585,150 @@
   {
    "source": "paleta:paleta None",
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "empresa:Anthropic (Claude)",
@@ -17148,6 +18259,150 @@
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
+   "source": "pilar:reel",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "formato:palco",
    "target": "2026-11-07-ia-erra-morango"
   },
@@ -17542,6 +18797,18 @@
   {
    "source": "cta:PC",
    "target": "2026-11-22-5-programas-gratis-pro-seu-pc-que-usam-ia"
+  },
+  {
+   "source": "cta:PC",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "cta:PC",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "cta:PC",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "tema:programas grátis",
@@ -18176,6 +19443,14 @@
    "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
+   "source": "cta:KIT",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
    "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
    "target": "2026-11-16-5-coisas-que-a-ia-faz-por-voce"
   },
@@ -18290,6 +19565,14 @@
   {
    "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
    "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
+   "target": "2026-12-07-kit-golpe-c1"
   },
   {
    "source": "fonte:https://www.hbs.edu/faculty/Pages/item.aspx?num=64700",
@@ -20012,6 +21295,26 @@
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
   },
   {
+   "source": "fonte:https://github.com/immich-app/immich",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "fonte:https://github.com/immich-app/immich",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/immich-app/immich",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/immich-app/immich",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/immich-app/immich",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
    "source": "2026-11-13-ia-aprendeu-a-ver",
    "target": "cta:VISAO"
   },
@@ -20426,6 +21729,18 @@
   {
    "source": "2026-11-14-palavra-codigo-da-familia",
    "target": "fonte:https://dcba.lacounty.gov/front-page/scammers-use-ai-to-enhance-family-emergency-scams"
+  },
+  {
+   "source": "cta:SENHA",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "cta:SENHA",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "cta:SENHA",
+   "target": "2026-12-07-senhas-c3"
   },
   {
    "source": "2026-11-14-vire-um-personagem",
@@ -20868,6 +22183,18 @@
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
+   "source": "tema:celular",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
    "source": "tema:console",
    "target": "2026-11-17-jogos-no-celular-e-no-mac"
   },
@@ -21110,6 +22437,98 @@
   {
    "source": "tema:PC",
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "fonte:https://www.rockstargames.com/br/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026",
@@ -21568,6 +22987,18 @@
    "target": "fonte:https://docs.anthropic.com/en/api/messages"
   },
   {
+   "source": "tema:temperatura",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
    "source": "tema:IA",
    "target": "2026-11-17-a-ia-tem-um-chefe-invisivel"
   },
@@ -21734,6 +23165,38 @@
   {
    "source": "tema:IA",
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-07-kit-golpe-c1"
   },
   {
    "source": "2026-11-16-por-que-a-placa-de-video-roda-ia",
@@ -21948,6 +23411,18 @@
    "target": "2026-11-20-5-projetos-gratis-pro-seu-celular-e-sua-tv"
   },
   {
+   "source": "cta:TELA",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "cta:TELA",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "cta:TELA",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
    "source": "tema:TV",
    "target": "2026-11-20-5-projetos-gratis-pro-seu-celular-e-sua-tv"
   },
@@ -22054,6 +23529,18 @@
   {
    "source": "tema:propaganda",
    "target": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-07-internet-lenta-c3"
   },
   {
    "source": "2026-11-17-5-coisas-ia-golpe",
@@ -22180,6 +23667,14 @@
    "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
+   "source": "tema:assistente",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
    "source": "tema:kit",
    "target": "2026-11-18-5-coisas-ia-faz-mensagens"
   },
@@ -22264,12 +23759,24 @@
    "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
+   "source": "tema:kit",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
    "source": "tema:golpe",
    "target": "2026-11-18-gta6-5-coisas-antes-da-meia-noite"
   },
   {
    "source": "tema:golpe",
    "target": "2026-11-22-5-jeitos-de-saber-se-uma-imagem-e-falsa-de-ia"
+  },
+  {
+   "source": "tema:golpe",
+   "target": "2026-12-07-kit-golpe-c1"
   },
   {
    "source": "2026-11-17-5-programas-gratis-pra-editar-o-video-do-seu-jogo",
@@ -22932,6 +24439,150 @@
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "tema:github",
    "target": "2026-11-18-ia-no-pc-sem-placa-nvidia"
   },
@@ -23124,6 +24775,18 @@
    "target": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github"
   },
   {
+   "source": "tema:editar vídeo",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "tema:editar vídeo",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "tema:editar vídeo",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
    "source": "fonte:https://github.com/mltframework/shotcut",
    "target": "2026-11-17-gta6-5-programas-gratis-pra-clipar"
   },
@@ -23150,6 +24813,18 @@
   {
    "source": "fonte:https://github.com/mltframework/shotcut",
    "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "fonte:https://github.com/mltframework/shotcut",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "fonte:https://github.com/mltframework/shotcut",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "fonte:https://github.com/mltframework/shotcut",
+   "target": "2026-12-07-cortar-gameplay-c3"
   },
   {
    "source": "fonte:https://github.com/HandBrake/HandBrake",
@@ -23188,6 +24863,18 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "fonte:https://github.com/HandBrake/HandBrake",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "fonte:https://github.com/HandBrake/HandBrake",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "fonte:https://github.com/HandBrake/HandBrake",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
    "source": "fonte:https://github.com/mifi/lossless-cut",
    "target": "2026-11-17-gta6-5-programas-gratis-pra-clipar"
   },
@@ -23210,6 +24897,18 @@
   {
    "source": "fonte:https://github.com/mifi/lossless-cut",
    "target": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github"
+  },
+  {
+   "source": "fonte:https://github.com/mifi/lossless-cut",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "fonte:https://github.com/mifi/lossless-cut",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "fonte:https://github.com/mifi/lossless-cut",
+   "target": "2026-12-07-cortar-gameplay-c3"
   },
   {
    "source": "fonte:https://github.com/obsproject/obs-studio",
@@ -23254,6 +24953,18 @@
   {
    "source": "fonte:https://github.com/obsproject/obs-studio",
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
+  },
+  {
+   "source": "fonte:https://github.com/obsproject/obs-studio",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "fonte:https://github.com/obsproject/obs-studio",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "fonte:https://github.com/obsproject/obs-studio",
+   "target": "2026-12-07-gravar-tela-c3"
   },
   {
    "source": "fonte:https://github.com/WyattBlue/auto-editor",
@@ -23382,6 +25093,38 @@
   {
    "source": "tema:Microsoft",
    "target": "2026-11-23-a-microsoft-enche-seu-windows-de-lixo-5-projetos-gratis"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "fonte:https://en.wikipedia.org/wiki/Office_Assistant",
@@ -23762,6 +25505,18 @@
   {
    "source": "fonte:https://github.com/ggml-org/whisper.cpp",
    "target": "2026-11-23-um-estudio-de-voz-gratis-no-seu-pc-5-projetos-do-github"
+  },
+  {
+   "source": "fonte:https://github.com/ggml-org/whisper.cpp",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ggml-org/whisper.cpp",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ggml-org/whisper.cpp",
+   "target": "2026-12-07-audio-em-texto-c3"
   },
   {
    "source": "fonte:https://github.com/n8n-io/n8n",
@@ -24308,6 +26063,42 @@
    "target": "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta"
   },
   {
+   "source": "tema:Windows",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "tema:Windows",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "fonte:https://github.com/farag2/Sophia-Script-for-Windows",
    "target": "2026-11-23-a-microsoft-enche-seu-windows-de-lixo-5-projetos-gratis"
   },
@@ -24398,6 +26189,10 @@
   {
    "source": "tema:contas",
    "target": "2026-12-03-voce-nunca-sabe-pra-onde-vai-o-dinheiro-a-ia-mostra-em-minutos"
+  },
+  {
+   "source": "tema:contas",
+   "target": "2026-12-07-kit-contas-c1"
   },
   {
    "source": "2026-11-19-clipe-do-word-o-assistente-que-todo-mundo-odiou",
@@ -24556,6 +26351,18 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "tema:programas",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "tema:programas",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "tema:programas",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "2026-11-19-siri-2011-a-assistente-que-entrou-no-bolso",
    "target": "tema:Siri"
   },
@@ -24672,8 +26479,24 @@
    "target": "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade"
   },
   {
+   "source": "fonte:https://github.com/ShareX/ShareX",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ShareX/ShareX",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ShareX/ShareX",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
    "source": "fonte:https://github.com/FFmpeg/FFmpeg",
    "target": "2026-11-21-5-programas-gratis-pra-ver-e-ouvir-tudo"
+  },
+  {
+   "source": "fonte:https://github.com/FFmpeg/FFmpeg",
+   "target": "2026-12-07-cortar-gameplay-c2"
   },
   {
    "source": "2026-11-20-5-programas-gratis-pro-seu-pc-gamer",
@@ -25040,6 +26863,154 @@
    "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
   },
   {
+   "source": "tema:grátis",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-cortar-gameplay-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
    "source": "fonte:https://github.com/syncthing/syncthing",
    "target": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix"
   },
@@ -25074,6 +27045,22 @@
   {
    "source": "fonte:https://github.com/syncthing/syncthing",
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
+  },
+  {
+   "source": "fonte:https://github.com/syncthing/syncthing",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "fonte:https://github.com/syncthing/syncthing",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/syncthing/syncthing",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/syncthing/syncthing",
+   "target": "2026-12-07-streaming-em-casa-c4"
   },
   {
    "source": "2026-11-20-5-viradas-da-nvidia-da-lanchonete-ao-escandalo",
@@ -25236,6 +27223,14 @@
    "target": "2026-12-03-voce-perde-horas-nisso-toda-semana-e-a-ia-faz-em-minutos"
   },
   {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-07-kit-contas-c1"
+  },
+  {
+   "source": "tema:ChatGPT",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
    "source": "2026-11-21-5-coisas-pra-saber-antes-de-comprar-placa-pra-ia",
    "target": "tema:IA no PC"
   },
@@ -25262,6 +27257,26 @@
   {
    "source": "fonte:https://github.com/microsoft/markitdown",
    "target": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-quatro-gratis-e-um-detector-de-golpe"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/markitdown",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/markitdown",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/markitdown",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/markitdown",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/markitdown",
+   "target": "2026-12-07-pdf-gratis-c5"
   },
   {
    "source": "2026-11-21-5-coisas-que-a-ia-faz-por-voce-quatro-gratis-e-um-professor",
@@ -25340,6 +27355,18 @@
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
   },
   {
+   "source": "fonte:https://github.com/openai/whisper",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "fonte:https://github.com/openai/whisper",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/openai/whisper",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
    "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
    "target": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix"
   },
@@ -25366,6 +27393,26 @@
   {
    "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
    "target": "2026-11-26-5-tarefas-do-seu-negocio-que-a-ia-assume"
+  },
+  {
+   "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
+   "target": "2026-12-07-pdf-gratis-c5"
   },
   {
    "source": "2026-11-21-5-programas-gratis-pra-ver-e-ouvir-tudo",
@@ -25436,6 +27483,18 @@
    "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
+   "source": "tema:vídeo",
+   "target": "2026-12-07-gravar-tela-c1"
+  },
+  {
+   "source": "tema:vídeo",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "tema:vídeo",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
    "source": "fonte:https://github.com/videolan/vlc",
    "target": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular"
   },
@@ -25462,6 +27521,26 @@
   {
    "source": "fonte:https://github.com/mpv-player/mpv",
    "target": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
    "source": "fonte:https://github.com/xbmc/xbmc",
@@ -25508,6 +27587,26 @@
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
    "source": "2026-11-21-5-programas-gratis-que-mostram-por-que-o-pc-trava",
    "target": "cta:TRAVA"
   },
@@ -25540,6 +27639,18 @@
    "target": "fonte:https://github.com/microsoft/PowerToys"
   },
   {
+   "source": "cta:TRAVA",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "cta:TRAVA",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "cta:TRAVA",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
    "source": "tema:windows",
    "target": "2026-11-22-5-programas-gratis-pra-nao-pagar-pdf"
   },
@@ -25550,6 +27661,30 @@
   {
    "source": "tema:PC lento",
    "target": "2026-11-22-5-ferramentas-gratis-pra-limpar-o-windows"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-07-hd-cheio-c1"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-07-hd-cheio-c3"
   },
   {
    "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
@@ -25572,6 +27707,30 @@
    "target": "2026-11-26-o-que-a-nvidia-nao-queria-5-programas-gratis-no-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-07-pc-trava-c1"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
    "source": "fonte:https://github.com/microsoft/PowerToys",
    "target": "2026-11-22-5-ferramentas-gratis-pra-limpar-o-windows"
   },
@@ -25582,6 +27741,18 @@
   {
    "source": "fonte:https://github.com/microsoft/PowerToys",
    "target": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/PowerToys",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/PowerToys",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/PowerToys",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "2026-11-21-5-programas-gratis-que-viraram-gigantes",
@@ -25676,6 +27847,26 @@
    "target": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
   },
   {
+   "source": "fonte:https://github.com/Stirling-Tools/Stirling-PDF",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "fonte:https://github.com/Stirling-Tools/Stirling-PDF",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Stirling-Tools/Stirling-PDF",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Stirling-Tools/Stirling-PDF",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Stirling-Tools/Stirling-PDF",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
    "source": "2026-11-21-5-sinais-de-que-o-vazamento-do-gta-6-e-falso",
    "target": "cta:FALSO"
   },
@@ -25742,6 +27933,18 @@
   {
    "source": "2026-11-22-5-apps-que-nasceram-pequenos",
    "target": "fonte:https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
+  },
+  {
+   "source": "tema:WhatsApp",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "tema:WhatsApp",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "tema:WhatsApp",
+   "target": "2026-12-07-audio-em-texto-c3"
   },
   {
    "source": "tema:YouTube",
@@ -25832,6 +28035,18 @@
    "target": "fonte:https://github.com/pbatard/rufus"
   },
   {
+   "source": "fonte:https://github.com/ventoy/Ventoy",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ventoy/Ventoy",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ventoy/Ventoy",
+   "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
    "source": "fonte:https://github.com/pbatard/rufus",
    "target": "2026-11-22-o-windows-esconde-5-programas-gratis"
   },
@@ -25842,6 +28057,18 @@
   {
    "source": "fonte:https://github.com/pbatard/rufus",
    "target": "2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows"
+  },
+  {
+   "source": "fonte:https://github.com/pbatard/rufus",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/pbatard/rufus",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/pbatard/rufus",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "2026-11-22-5-jeitos-de-saber-se-uma-imagem-e-falsa-de-ia",
@@ -25904,6 +28131,18 @@
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
   },
   {
+   "source": "tema:internet",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
    "source": "2026-11-22-5-programas-gratis-pra-nao-pagar-pdf",
    "target": "cta:PDF"
   },
@@ -25920,8 +28159,60 @@
    "target": "fonte:https://github.com/notepad-plus-plus/notepad-plus-plus"
   },
   {
+   "source": "cta:PDF",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "cta:PDF",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "cta:PDF",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "cta:PDF",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "cta:PDF",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "tema:PDF",
+   "target": "2026-12-07-pdf-gratis-c1"
+  },
+  {
+   "source": "tema:PDF",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "tema:PDF",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "tema:PDF",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "tema:PDF",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
    "source": "fonte:https://github.com/notepad-plus-plus/notepad-plus-plus",
    "target": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  },
+  {
+   "source": "fonte:https://github.com/notepad-plus-plus/notepad-plus-plus",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/notepad-plus-plus/notepad-plus-plus",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/notepad-plus-plus/notepad-plus-plus",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "2026-11-22-5-projetos-gratis-pra-ia-trabalhar-por-voce",
@@ -25966,6 +28257,18 @@
   {
    "source": "fonte:https://github.com/files-community/Files",
    "target": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  },
+  {
+   "source": "fonte:https://github.com/files-community/Files",
+   "target": "2026-12-07-windows-melhor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/files-community/Files",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/files-community/Files",
+   "target": "2026-12-07-windows-melhor-c3"
   },
   {
    "source": "2026-11-22-os-5-projetos-de-ia-mais-queridos-do-github",
@@ -26054,6 +28357,18 @@
   {
    "source": "fonte:https://github.com/cjpais/Handy",
    "target": "2026-11-23-um-estudio-de-voz-gratis-no-seu-pc-5-projetos-do-github"
+  },
+  {
+   "source": "fonte:https://github.com/cjpais/Handy",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "fonte:https://github.com/cjpais/Handy",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/cjpais/Handy",
+   "target": "2026-12-07-audio-em-texto-c3"
   },
   {
    "source": "2026-11-23-5-consoles-que-mudaram-o-jogo",
@@ -26538,6 +28853,18 @@
   {
    "source": "fonte:https://github.com/pi-hole/pi-hole",
    "target": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-07-internet-lenta-c1"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-07-internet-lenta-c3"
   },
   {
    "source": "fonte:https://github.com/gorhill/uBlock",
@@ -27236,6 +29563,26 @@
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
   },
   {
+   "source": "tema:fotos",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
    "source": "tema:mapas",
    "target": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google"
   },
@@ -27252,6 +29599,18 @@
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
   },
   {
+   "source": "fonte:https://github.com/beemdevelopment/Aegis",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "fonte:https://github.com/beemdevelopment/Aegis",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "fonte:https://github.com/beemdevelopment/Aegis",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
    "source": "fonte:https://github.com/organicmaps/organicmaps",
    "target": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google"
   },
@@ -27266,6 +29625,18 @@
   {
    "source": "fonte:https://github.com/keepassxreboot/keepassxc",
    "target": "2026-11-26-o-google-nao-queria-5-projetos-gratis-no-lugar-dos-apps-dele"
+  },
+  {
+   "source": "fonte:https://github.com/keepassxreboot/keepassxc",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "fonte:https://github.com/keepassxreboot/keepassxc",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "fonte:https://github.com/keepassxreboot/keepassxc",
+   "target": "2026-12-07-senhas-c3"
   },
   {
    "source": "2026-11-26-5-programas-gratis-melhoram-seu-jogo-sem-placa-nova",
@@ -27370,6 +29741,18 @@
   {
    "source": "fonte:https://github.com/SYSTRAN/faster-whisper",
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
+  },
+  {
+   "source": "fonte:https://github.com/SYSTRAN/faster-whisper",
+   "target": "2026-12-07-audio-em-texto-c1"
+  },
+  {
+   "source": "fonte:https://github.com/SYSTRAN/faster-whisper",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/SYSTRAN/faster-whisper",
+   "target": "2026-12-07-audio-em-texto-c3"
   },
   {
    "source": "fonte:https://github.com/Comfy-Org/ComfyUI",
@@ -27486,6 +29869,26 @@
   {
    "source": "tema:streaming",
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
    "source": "tema:economia",
@@ -27852,6 +30255,18 @@
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
   },
   {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-07-senhas-c1"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
    "source": "fonte:https://github.com/Anarios/return-youtube-dislike",
    "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
   },
@@ -28114,6 +30529,634 @@
   {
    "source": "fonte:https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3",
    "target": "2026-12-03-voce-notaria-que-o-texto-do-jornal-era-de-um-robo"
+  },
+  {
+   "source": "2026-12-07-audio-em-texto-c1",
+   "target": "cta:AUDIO"
+  },
+  {
+   "source": "2026-12-07-audio-em-texto-c1",
+   "target": "tema:áudio"
+  },
+  {
+   "source": "2026-12-07-audio-em-texto-c1",
+   "target": "tema:transcrição"
+  },
+  {
+   "source": "2026-12-07-audio-em-texto-c1",
+   "target": "tema:Whisper"
+  },
+  {
+   "source": "2026-12-07-audio-em-texto-c1",
+   "target": "fonte:https://github.com/Zackriya-Solutions/meetily"
+  },
+  {
+   "source": "cta:AUDIO",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "cta:AUDIO",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "tema:áudio",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "tema:áudio",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "tema:transcrição",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "tema:transcrição",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "tema:Whisper",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "tema:Whisper",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Zackriya-Solutions/meetily",
+   "target": "2026-12-07-audio-em-texto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Zackriya-Solutions/meetily",
+   "target": "2026-12-07-audio-em-texto-c3"
+  },
+  {
+   "source": "2026-12-07-cortar-gameplay-c1",
+   "target": "tema:gameplay"
+  },
+  {
+   "source": "2026-12-07-cortar-gameplay-c1",
+   "target": "fonte:https://github.com/KDE/kdenlive"
+  },
+  {
+   "source": "2026-12-07-cortar-gameplay-c1",
+   "target": "fonte:https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "source": "tema:gameplay",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "tema:gameplay",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/kdenlive",
+   "target": "2026-12-07-cortar-gameplay-c2"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/kdenlive",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "fonte:https://github.com/heygen-com/hyperframes",
+   "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "2026-12-07-gravar-tela-c1",
+   "target": "tema:gravar tela"
+  },
+  {
+   "source": "2026-12-07-gravar-tela-c1",
+   "target": "tema:Loom"
+  },
+  {
+   "source": "2026-12-07-gravar-tela-c1",
+   "target": "tema:OBS"
+  },
+  {
+   "source": "2026-12-07-gravar-tela-c1",
+   "target": "fonte:https://github.com/alyssaxuu/screenity"
+  },
+  {
+   "source": "2026-12-07-gravar-tela-c1",
+   "target": "fonte:https://github.com/CapSoftware/Cap"
+  },
+  {
+   "source": "2026-12-07-gravar-tela-c1",
+   "target": "fonte:https://github.com/webadderallorg/Recordly"
+  },
+  {
+   "source": "tema:gravar tela",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "tema:gravar tela",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "tema:Loom",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "tema:Loom",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "tema:OBS",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "tema:OBS",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "fonte:https://github.com/alyssaxuu/screenity",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "fonte:https://github.com/alyssaxuu/screenity",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "fonte:https://github.com/CapSoftware/Cap",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "fonte:https://github.com/CapSoftware/Cap",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "fonte:https://github.com/webadderallorg/Recordly",
+   "target": "2026-12-07-gravar-tela-c2"
+  },
+  {
+   "source": "fonte:https://github.com/webadderallorg/Recordly",
+   "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "cta:ESPACO"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "tema:HD cheio"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "tema:espaço"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "tema:limpeza"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "fonte:https://github.com/GoogleChromeLabs/squoosh"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "fonte:https://github.com/rclone/rclone"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c1",
+   "target": "fonte:https://github.com/qarmin/czkawka"
+  },
+  {
+   "source": "cta:ESPACO",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "cta:ESPACO",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:HD cheio",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "tema:HD cheio",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:espaço",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "tema:espaço",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "fonte:https://github.com/GoogleChromeLabs/squoosh",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "fonte:https://github.com/GoogleChromeLabs/squoosh",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "fonte:https://github.com/rclone/rclone",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-07-hd-cheio-c2"
+  },
+  {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "2026-12-07-hd-cheio-c2",
+   "target": "fonte:https://github.com/Byron/dua-cli"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "cta:REDE"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "tema:Wi-Fi"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "tema:velocidade"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "tema:casa"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "fonte:https://github.com/alexjustesen/speedtest-tracker"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "fonte:https://github.com/librespeed/speedtest"
+  },
+  {
+   "source": "2026-12-07-internet-lenta-c1",
+   "target": "fonte:https://github.com/louislam/uptime-kuma"
+  },
+  {
+   "source": "cta:REDE",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "cta:REDE",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:velocidade",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "tema:velocidade",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-streaming-em-casa-c1"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/alexjustesen/speedtest-tracker",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "fonte:https://github.com/alexjustesen/speedtest-tracker",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "fonte:https://github.com/louislam/uptime-kuma",
+   "target": "2026-12-07-internet-lenta-c2"
+  },
+  {
+   "source": "fonte:https://github.com/louislam/uptime-kuma",
+   "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "2026-12-07-kit-contas-c1",
+   "target": "tema:tarefas"
+  },
+  {
+   "source": "tema:tarefas",
+   "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "2026-12-07-pc-trava-c1",
+   "target": "tema:travando"
+  },
+  {
+   "source": "2026-12-07-pc-trava-c1",
+   "target": "tema:lento"
+  },
+  {
+   "source": "2026-12-07-pc-trava-c1",
+   "target": "fonte:https://github.com/hiyohiyo/CrystalDiskInfo"
+  },
+  {
+   "source": "2026-12-07-pc-trava-c1",
+   "target": "fonte:https://github.com/nicolargo/glances"
+  },
+  {
+   "source": "2026-12-07-pc-trava-c1",
+   "target": "fonte:https://github.com/netdata/netdata"
+  },
+  {
+   "source": "tema:travando",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "tema:travando",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "tema:lento",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "tema:lento",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "fonte:https://github.com/hiyohiyo/CrystalDiskInfo",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "fonte:https://github.com/hiyohiyo/CrystalDiskInfo",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "fonte:https://github.com/nicolargo/glances",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "fonte:https://github.com/nicolargo/glances",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "fonte:https://github.com/netdata/netdata",
+   "target": "2026-12-07-pc-trava-c2"
+  },
+  {
+   "source": "fonte:https://github.com/netdata/netdata",
+   "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "2026-12-07-pdf-gratis-c1",
+   "target": "tema:documentos"
+  },
+  {
+   "source": "2026-12-07-pdf-gratis-c1",
+   "target": "tema:OCR"
+  },
+  {
+   "source": "2026-12-07-pdf-gratis-c1",
+   "target": "fonte:https://github.com/tesseract-ocr/tesseract"
+  },
+  {
+   "source": "2026-12-07-pdf-gratis-c1",
+   "target": "fonte:https://github.com/PaddlePaddle/PaddleOCR"
+  },
+  {
+   "source": "tema:documentos",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "tema:documentos",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "tema:documentos",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "tema:documentos",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "tema:OCR",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "tema:OCR",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "tema:OCR",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "tema:OCR",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "fonte:https://github.com/tesseract-ocr/tesseract",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "fonte:https://github.com/tesseract-ocr/tesseract",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "fonte:https://github.com/tesseract-ocr/tesseract",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "fonte:https://github.com/tesseract-ocr/tesseract",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "fonte:https://github.com/PaddlePaddle/PaddleOCR",
+   "target": "2026-12-07-pdf-gratis-c2"
+  },
+  {
+   "source": "fonte:https://github.com/PaddlePaddle/PaddleOCR",
+   "target": "2026-12-07-pdf-gratis-c3"
+  },
+  {
+   "source": "fonte:https://github.com/PaddlePaddle/PaddleOCR",
+   "target": "2026-12-07-pdf-gratis-c4"
+  },
+  {
+   "source": "fonte:https://github.com/PaddlePaddle/PaddleOCR",
+   "target": "2026-12-07-pdf-gratis-c5"
+  },
+  {
+   "source": "2026-12-07-senhas-c1",
+   "target": "tema:cofre"
+  },
+  {
+   "source": "2026-12-07-senhas-c1",
+   "target": "fonte:https://github.com/Kunzisoft/KeePassDX"
+  },
+  {
+   "source": "2026-12-07-senhas-c1",
+   "target": "fonte:https://github.com/dani-garcia/vaultwarden"
+  },
+  {
+   "source": "tema:cofre",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "tema:cofre",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Kunzisoft/KeePassDX",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Kunzisoft/KeePassDX",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "fonte:https://github.com/dani-garcia/vaultwarden",
+   "target": "2026-12-07-senhas-c2"
+  },
+  {
+   "source": "fonte:https://github.com/dani-garcia/vaultwarden",
+   "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "2026-12-07-streaming-em-casa-c1",
+   "target": "cta:FILME"
+  },
+  {
+   "source": "2026-12-07-streaming-em-casa-c1",
+   "target": "tema:Netflix"
+  },
+  {
+   "source": "2026-12-07-streaming-em-casa-c1",
+   "target": "tema:filmes"
+  },
+  {
+   "source": "2026-12-07-streaming-em-casa-c1",
+   "target": "fonte:https://github.com/Kareadita/Kavita"
+  },
+  {
+   "source": "cta:FILME",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "cta:FILME",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "cta:FILME",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "cta:FILME",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "tema:Netflix",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "tema:Netflix",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "tema:Netflix",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "tema:Netflix",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "tema:filmes",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "tema:filmes",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "tema:filmes",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "tema:filmes",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-07-streaming-em-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-07-streaming-em-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-07-streaming-em-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "2026-12-07-windows-melhor-c1",
+   "target": "tema:pendrive"
+  },
+  {
+   "source": "tema:pendrive",
+   "target": "2026-12-07-windows-melhor-c2"
+  },
+  {
+   "source": "tema:pendrive",
+   "target": "2026-12-07-windows-melhor-c3"
   }
  ]
 }

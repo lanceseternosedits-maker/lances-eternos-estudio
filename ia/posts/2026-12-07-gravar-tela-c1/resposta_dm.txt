@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. OBS Studio: github.com/obsproject/obs-studio
+2. ShareX: github.com/ShareX/ShareX
+3. Recordly: github.com/webadderallorg/Recordly
+4. Cap: github.com/CapSoftware/Cap
+5. Screenity: github.com/alyssaxuu/screenity
+Comece pelo OBS Studio (serve pra tudo) ou pelo Screenity (direto no Chrome).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

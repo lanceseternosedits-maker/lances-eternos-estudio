@@ -1,0 +1,70 @@
+{
+ "data": "2026-12-10",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "streaming",
+  "Netflix",
+  "grátis",
+  "filmes",
+  "fotos",
+  "casa"
+ ],
+ "fontes": [
+  "https://github.com/Kareadita/Kavita",
+  "https://github.com/mpv-player/mpv",
+  "https://github.com/jellyfin/jellyfin",
+  "https://github.com/immich-app/immich",
+  "https://github.com/immich-app/immich"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 07/12/2026): Kavita 12.256, mpv 38.479, Syncthing 91.413, Immich 121.021, Jellyfin 60.211; total 323.380.",
+ "cta": "FILME",
+ "polemica": true,
+ "candidato": "streaming-em-casa-c5",
+ "primeiro_comentario": "💬 Comenta FILME que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 07/12 (14 vagas: ter 08/12 a sex 11/12 12:00); foco Nvidia/GTA 6 sem fonte confirmada da semana: não usado; replicar contagem com objeto de casa/marca grande",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-10 19:30",
+  "tiktok": "2026-12-10 19:30"
+ },
+ "vaga": 11,
+ "chance": 51,
+ "revisao": {
+  "veredito": "ajustado",
+  "resumo": "Netflix como inimigo, ordem por estrelas",
+  "pareceres": [
+   {
+    "revisor": "vitor",
+    "veredito": "ajustar",
+    "nota": "Agrada, mas lista mistura temas e pede servidor."
+   },
+   {
+    "revisor": "fatos",
+    "veredito": "ajustar",
+    "nota": "Ordem das estrelas; só com o que é seu; sem pirataria."
+   },
+   {
+    "revisor": "gancho",
+    "veredito": "passa",
+    "nota": "Melhor da rodada: Netflix como inimigo."
+   },
+   {
+    "revisor": "clareza",
+    "veredito": "ajustar",
+    "nota": "Servidor, sincroniza, nuvem, player."
+   }
+  ],
+  "ajustes": [
+   "ordem crescente por estrelas",
+   "'só com vídeos seus' dentro da fala",
+   "sem jargão servidor/sincroniza",
+   "hashtags sem #netflix",
+   "2ª volta não rodada (economia); Kavita/Syncthing mantidos"
+  ],
+  "em": "2026-12-07 05:05"
+ },
+ "nota_filtro": "chance 51% após ajustes do painel, abaixo do corte"
+}

@@ -1,0 +1,9 @@
+Aqui estão os 5 programas grátis:
+1. Netdata: github.com/netdata/netdata
+2. Glances: github.com/nicolargo/glances
+3. System Informer: github.com/winsiderss/systeminformer
+4. Libre Hardware Monitor: github.com/LibreHardwareMonitor/LibreHardwareMonitor
+5. CrystalDiskInfo: github.com/hiyohiyo/CrystalDiskInfo
+Comece pelo CrystalDiskInfo (mostra a saúde do disco) e pelo System Informer (mostra o que está pesando).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.
