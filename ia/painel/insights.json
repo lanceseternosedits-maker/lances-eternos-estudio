@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-09 07:42",
+ "em": "2026-12-09 19:39",
  "leitura": "metricool_2026-12-09.json",
- "resumo": "Leitura de 09/12 manhã: janela 25/11–09/12 segue com 0 Reels e 0 TikToks, 20 dias sem post (último 19/11 19:32). Nada mudou desde ontem à noite; sem aprendizado novo até os vídeos prontos irem ao ar.",
+ "resumo": "Leitura de 09/12 noite: 0 Reels e 0 TikToks em 25/11–09/12, 20 dias sem post (último 19/11 19:32) e nada agendado até 31/12; a conexão com o Metricool está funcionando. Correção da leitura da manhã: são 15 vídeos prontos esperando o OK do chefe, não 9, e os de Nvidia, Spotify e 'fãs refizeram jogos' que eu sugeri estão descartados.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Janela vazia: 20 dias sem post",
-   "evidencia": "Metricool 25/11–09/12 (lido 07:40): 0 Reels, 0 TikToks. Último post 19/11 19:32. Em posts/: 9 com vídeo aguardando aprovação e 7 roteiros aprovados, parados.",
-   "acao": "Chefe: aprovar e agendar 2–3 dos prontos (06:00 e 12:00). Sem post, as próximas leituras continuam em branco e o algoritmo esfria a conta."
+   "titulo": "20 dias sem post: 15 vídeos prontos parados",
+   "evidencia": "Metricool 25/11–09/12: 0 Reels, 0 TikToks; agenda vazia até 31/12. Conta inteira: 119 visualizações somadas de 25/11 a 07/12 (3 a 20 por dia), seguidores 128 → 129. Na pasta posts/: 15 vídeos aguardando aprovação e 7 roteiros aprovados.",
+   "acao": "Chefe: aprovar os 3 primeiros (WINDOWS, GOOGLE, ANDROID). Depois do OK, agendar 1 por horário (06:00, 12:00, 19:30) e conferir que nenhum ficou como rascunho."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "Roteiros aprovados não viram vídeo: Gemini sem créditos",
+   "evidencia": "Estúdio, madrugada de 09/12: erro 402 (sem créditos) e 7 roteiros sem voz. Os 15 vídeos prontos não dependem disso.",
+   "acao": "Publicar primeiro o estoque: a 3 por dia, 15 vídeos dão 5 dias. A recarga do Gemini é decisão do chefe."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Marca grande + 'o que a X não queria' primeiro na fila",
-   "evidencia": "Histórico (leituras até 03/12): APPLE 1.914 views, MOBILE 1.722, PLAY 1.713; sem marca grande nada passou de ~340 desde 14/11 (GAME 290, GTA/PS5 280, MARKETING 33).",
-   "acao": "Ordem sugerida dos prontos: Google 'não queria' (28/11, 33,4 s) e Nvidia/Spotify 'não queria'; depois 'fãs refizeram 5 jogos'."
-  },
-  {
-   "tipo": "corrigir",
-   "titulo": "Noite segue fraca",
-   "evidencia": "(leitura de 03/12, já fora da janela) Manhã 06h: GTA/PS5 280 (63,4% nos 3 s). Noite 19h30: MARKETING 33 (38,7% nos 3 s, 0 salvos); GAME (06h, 290) e JOGOS (noite, 50) já saíram da janela.",
-   "acao": "Vídeo mais forte às 12:00 ou 06:00; à noite só o mais fraco do dia."
+   "titulo": "Abrir a volta com marca grande e objeto de casa",
+   "evidencia": "Histórico: TV e celular 3.291 views, WINDOWS 2.601, APPLE 'não queria' 1.940, PLAY 1.717. Os 6 Reels de 15–19/11 tiveram mediana de 285 e nenhum passou de 330.",
+   "acao": "Ordem: 'A Microsoft não queria' (WINDOWS, 33,7 s), 'substituem apps do Google' (GOOGLE, 33,4 s), 'projetos pro Android' (ANDROID, 34,0 s). Conferir antes se o 'em alta' dos vídeos de 23/11 ainda vale."
   },
   {
    "tipo": "testar",
-   "titulo": "Gancho quente sem lista útil não vira salvar",
-   "evidencia": "(leitura de 03/12, já fora da janela) GTA/PS5: 63,4% passam dos 3 s, 280 views e 0 salvos/0 envios; MARKETING 38,7% e 0 salvos. Retenção média 17% do vídeo (tempo médio 4,3–7,8 s).",
-   "acao": "Marca/jogo no 1º quadro, lista de 5 legível + 'salva' na fala; CTA na nº 3."
+   "titulo": "Manhã x noite com vídeos parecidos",
+   "evidencia": "Últimos 4 Reels: 06h GTA/PS5 281 e GAME 290; 19h30 MARKETING 36 e JOGOS 52. São só 2 de cada lado e com temas diferentes: cedo para culpar o horário.",
+   "acao": "Na volta, pôr um vídeo de marca grande às 06:00 e outro às 19:30 e comparar com 48 h no ar."
+  },
+  {
+   "tipo": "corrigir",
+   "titulo": "Gancho forte precisa virar salvamento",
+   "evidencia": "GTA/PS5: 63,6% passam dos 3 s, 281 views, 0 salvos e 0 envios. GAME: 43,8% nos 3 s, 290 views e 3 salvos. MARKETING: 41,2% e 0 salvos.",
+   "acao": "Próximos roteiros: lista final dos 5 legível, 'salva' na fala e CTA na nº 3. Manter 25–32 s: os 15 prontos têm de 30,8 a 34,0 s, dentro do máximo de 35."
   },
   {
    "tipo": "alerta",
-   "titulo": "Vídeos de 36–37 s abaixo de 300",
-   "evidencia": "(leitura de 03/12, já fora da janela) GTA/PS5 37 s (280), MARKETING 36 s (33), tempo médio 7,8 s e 4,3 s. Os prontos de 26–28/11 têm 32–34 s.",
-   "acao": "Na aprovação, priorizar os de até 33 s; acima de 35 s, cortar texto."
-  },
-  {
-   "tipo": "alerta",
-   "titulo": "TikTok também sem post",
-   "evidencia": "0 vídeos na janela 25/11–09/12; últimos (19/11) tiveram 9 e 7 views, 0 envios.",
-   "acao": "Manter o TikTok como espelho do Instagram, sem esforço extra, até voltar a postar."
+   "titulo": "Categorias e TikTok: sem dado novo para comparar",
+   "evidencia": "Última comparação (08–14/11, mediana): 🆕 432 em 23 Reels, 📜 267 em 5, ⚙️ 258 em 6. TikTok de 17–19/11: 81, 9, 7 e 3 views, 0 envios.",
+   "acao": "Manter 🆕 contagem na volta e o TikTok só como espelho. Rever 📜 e ⚙️ depois de pelo menos 3 Reels novos de cada."
   }
  ]
 }
