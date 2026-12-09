@@ -8,7 +8,7 @@ Sem placa da Nvidia, sem IA no PC? Não é bem assim. 5 projetos grátis rodam I
 2º llama.cpp: faz a IA rodar no seu PC, até no Mac
 1º Ollama: baixa e roda IA no seu PC com um comando
 
-⚠️ O ZLUDA é um projeto independente; a Nvidia proibiu, nos termos do CUDA,  camadas de tradução. Leia a licença antes de usar. Cada IA pede uma memória mínima.
+⚠️ O ZLUDA é um projeto independente; a Nvidia proibiu, nos termos do CUDA, camadas de tradução. Leia a licença antes de usar. Cada IA pede uma memória mínima.
 
 💬 Comenta PLACA e me segue. Deixa o like e manda pra aquele amigo que tem PC gamer.
 

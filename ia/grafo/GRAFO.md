@@ -1,12 +1,12 @@
 # Grafo de conteúdo do IA em 60s
-Gerado em 2026-12-07 05:06 · 389 posts · 1674 nós · 5502 ligações
+Gerado em 2026-12-09 20:35 · 389 posts · 1674 nós · 5502 ligações
 
 ## Use antes de criar
 
-- **Temas saturados (3+ posts em 7 dias, evite):** grátis, ChatGPT, PC, kit, assistente, história, truque, Windows, IA, casa, Microsoft, contas, jogos, senhas, vídeo, cardápio, rotina, dinheiro, PDF, documentos, OCR, streaming, Netflix, filmes, fotos, Google Brain, gato, visão computacional, prompt, resposta, limites, expectativa, alucinação, fonte, Dota 2, OpenAI Five, navegador, extensões, YouTube, Adobe, edição, design, foto, IA local, offline, Ollama, privacidade, Notion, notas, produtividade, organização, GPT-3, Guardian, jornalismo, áudio, WhatsApp, transcrição, Whisper, gameplay, editar vídeo, gravar tela, Loom, OBS, HD cheio, espaço, limpeza, internet, Wi-Fi, propaganda, velocidade, travando, lento, temperatura, segurança, celular, cofre, pendrive, programas
+- **Temas saturados (3+ posts em 7 dias, evite):** grátis, PC, github, Windows, IA, programas, casa, Microsoft, jogos, computador, editar vídeo, vídeo, fotos, produtividade, celular, PDF, documentos, OCR, streaming, Netflix, filmes, assistente, senhas, áudio, WhatsApp, transcrição, Whisper, gameplay, gravar tela, Loom, OBS, HD cheio, espaço, limpeza, internet, Wi-Fi, propaganda, velocidade, travando, lento, temperatura, segurança, cofre, pendrive
 - **Empresas saturadas (3+ posts em 7 dias, evite):** nenhuma
 - **Pilares sem post nos últimos 7 dias (prioridade):** novidade, tutorial, recomendacao, em_alta
-- **Posts por pilar (7 dias):** reel 76
+- **Posts por pilar (7 dias):** reel 51
 
 ## O que vem funcionando
 

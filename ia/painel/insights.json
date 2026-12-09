@@ -1,32 +1,32 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-09 19:39",
+ "em": "2026-12-09 20:35",
  "leitura": "metricool_2026-12-09.json",
- "resumo": "Leitura de 09/12 noite: 0 Reels e 0 TikToks em 25/11–09/12, 20 dias sem post (último 19/11 19:32) e nada agendado até 31/12; a conexão com o Metricool está funcionando. Correção da leitura da manhã: são 15 vídeos prontos esperando o OK do chefe, não 9, e os de Nvidia, Spotify e 'fãs refizeram jogos' que eu sugeri estão descartados.",
+ "resumo": "Atualização de 09/12: o chefe mandou postar e os 15 vídeos prontos estão agendados de 10/12 06:00 a 14/12 19:30, 3 por dia. Eles já estavam aprovados no app desde 18–27/11; o atraso foi nosso, as rotinas não aplicaram as decisões.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "20 dias sem post: 15 vídeos prontos parados",
-   "evidencia": "Metricool 25/11–09/12: 0 Reels, 0 TikToks; agenda vazia até 31/12. Conta inteira: 119 visualizações somadas de 25/11 a 07/12 (3 a 20 por dia), seguidores 128 → 129. Na pasta posts/: 15 vídeos aguardando aprovação e 7 roteiros aprovados.",
-   "acao": "Chefe: aprovar os 3 primeiros (WINDOWS, GOOGLE, ANDROID). Depois do OK, agendar 1 por horário (06:00, 12:00, 19:30) e conferir que nenhum ficou como rascunho."
+   "titulo": "20 dias sem post: volta marcada para 10/12 06:00",
+   "evidencia": "Metricool 25/11–09/12: 0 Reels e 0 TikToks; seguidores 128 → 129. Agenda conferida em 09/12: 45 publicações (15 Reels, 15 TikToks, 15 stories), nenhuma como rascunho. As 15 aprovações no app estavam paradas (aplicada = 0).",
+   "acao": "Comparar os primeiros Reels com 48 h no ar. Toda rotina de produção deve ler as decisões do app antes de dizer que espera o chefe."
   },
   {
    "tipo": "alerta",
    "titulo": "Roteiros aprovados não viram vídeo: Gemini sem créditos",
    "evidencia": "Estúdio, madrugada de 09/12: erro 402 (sem créditos) e 7 roteiros sem voz. Os 15 vídeos prontos não dependem disso.",
-   "acao": "Publicar primeiro o estoque: a 3 por dia, 15 vídeos dão 5 dias. A recarga do Gemini é decisão do chefe."
+   "acao": "O estoque agendado cobre até 14/12. Para ter vídeo a partir de 15/12, o Gemini precisa de créditos; a recarga é decisão do chefe."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Abrir a volta com marca grande e objeto de casa",
+   "titulo": "Volta aberta com marca grande",
    "evidencia": "Histórico: TV e celular 3.291 views, WINDOWS 2.601, APPLE 'não queria' 1.940, PLAY 1.717. Os 6 Reels de 15–19/11 tiveram mediana de 285 e nenhum passou de 330.",
-   "acao": "Ordem: 'A Microsoft não queria' (WINDOWS, 33,7 s), 'substituem apps do Google' (GOOGLE, 33,4 s), 'projetos pro Android' (ANDROID, 34,0 s). Conferir antes se o 'em alta' dos vídeos de 23/11 ainda vale."
+   "acao": "WINDOWS sai em 10/12 06:00, GOOGLE às 12:00 e ANDROID em 12/12 09:00. Se passarem de 700 views, repetir marca grande na próxima rodada."
   },
   {
    "tipo": "testar",
    "titulo": "Manhã x noite com vídeos parecidos",
    "evidencia": "Últimos 4 Reels: 06h GTA/PS5 281 e GAME 290; 19h30 MARKETING 36 e JOGOS 52. São só 2 de cada lado e com temas diferentes: cedo para culpar o horário.",
-   "acao": "Na volta, pôr um vídeo de marca grande às 06:00 e outro às 19:30 e comparar com 48 h no ar."
+   "acao": "Comparar em 12/12: WINDOWS (10/12 06:00), GOOGLE (12:00) e GTA (19:30), com 48 h no ar."
   },
   {
    "tipo": "corrigir",

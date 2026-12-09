@@ -6,7 +6,239 @@ Gerado por `python3 painel/zorcha.py`. Um bloco por Reel publicado ou agendado, 
 
 **Respostas públicas (variar):** "Te mandei na DM! 📩 Se não aparecer, olha em Solicitações de mensagem." · "Enviado no direct! 🚀 Confere lá (às vezes cai em Solicitações)." · "Mandei agora na DM 😉" · "Prontinho, tá na sua DM! 📩" · "Chegou aí? Mandei no direct 🙌"
 
-⚠️ Palavras usadas em mais de um Reel: AGENTE, FOTO, GRATIS. Por isso o gatilho tem que ser o Reel específico.
+⚠️ Palavras usadas em mais de um Reel: PLACA, GTA, WINDOWS, SKILLS, KIT, CLIPE, AGENTE, FOTO, GRATIS. Por isso o gatilho tem que ser o Reel específico.
+
+## GOOGLE · 10/12 12:00
+Post: `2026-11-26-5-projetos-gratis-que-substituem-apps-do-google`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Aegis: https://github.com/beemdevelopment/Aegis
+4º Organic Maps: https://github.com/organicmaps/organicmaps
+3º KeePassXC: https://github.com/keepassxreboot/keepassxc
+2º Syncthing: https://github.com/syncthing/syncthing
+1º Immich: https://github.com/immich-app/immich
+
+⚠️ Projetos independentes, sem ligação com o Google. O Immich pede um servidor próprio (PC ou NAS) e o Aegis é só para Android; leia o README antes.
+
+Brinde: Links dos 5 + qual app do Google cada um substitui.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## EDITAR · 11/12 12:00
+Post: `2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º darktable: https://github.com/darktable-org/darktable
+4º Shotcut: https://github.com/mltframework/shotcut
+3º HandBrake: https://github.com/HandBrake/HandBrake
+2º LosslessCut: https://github.com/mifi/lossless-cut
+1º OBS Studio: https://github.com/obsproject/obs-studio
+
+⚠️ Projetos independentes, sem ligação com a Adobe; baixe só do site oficial.
+
+Brinde: Links dos 5 + qual programa serve pra cada tipo de vídeo.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## ESTUDIO · 14/12 12:00
+Post: `2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Piper: https://github.com/rhasspy/piper
+4º Kokoro: https://github.com/hexgrad/kokoro
+3º whisper.cpp: https://github.com/ggml-org/whisper.cpp
+2º Handy: https://github.com/cjpais/Handy
+1º Whisper: https://github.com/openai/whisper
+
+⚠️ Projetos independentes; baixe só do site oficial e confira a licença da voz escolhida.
+
+Brinde: Links dos 5 + o passo a passo pra narrar vídeo de graça.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## PLACA · 14/12 19:30
+Post: `2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º whisper.cpp: https://github.com/ggml-org/whisper.cpp
+4º Open WebUI: https://github.com/open-webui/open-webui
+3º llama.cpp: https://github.com/ggml-org/llama.cpp
+2º Kokoro: https://github.com/hexgrad/kokoro
+1º Ollama: https://github.com/ollama/ollama
+
+⚠️ Precisa de placa de vídeo razoável; projetos independentes, sem ligação com a Nvidia.
+
+Brinde: Links dos 5 + qual IA cabe em cada placa.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## GTA · 10/12 19:30
+Post: `2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º HandBrake: https://github.com/HandBrake/HandBrake
+4º PySceneDetect: https://github.com/Breakthrough/PySceneDetect
+3º LosslessCut: https://github.com/mifi/lossless-cut
+2º FunClip: https://github.com/modelscope/FunClip
+1º Whisper: https://github.com/openai/whisper
+
+⚠️ Só publique seu jogo onde a produtora libera clipes.
+
+Brinde: Links dos 5 + o passo a passo pra cortar clipe sozinho.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## ANDROID · 12/12 09:00
+Post: `2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º NewPipe: https://github.com/TeamNewPipe/NewPipe
+4º Termux: https://github.com/termux/termux-app
+3º Syncthing: https://github.com/syncthing/syncthing
+2º Immich: https://github.com/immich-app/immich
+1º scrcpy: https://github.com/Genymobile/scrcpy
+
+⚠️ Projetos independentes, sem ligação com Google/YouTube; NewPipe não é o app oficial do YouTube; baixe só do site oficial.
+
+Brinde: Links dos 5 + o passo a passo de cada um.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## COMPUTADOR · 13/12 09:00
+Post: `2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Flameshot: https://github.com/flameshot-org/flameshot
+4º ShareX: https://github.com/ShareX/ShareX
+3º Logseq: https://github.com/logseq/logseq
+2º Joplin: https://github.com/laurent22/joplin
+1º AppFlowy: https://github.com/AppFlowy-IO/AppFlowy
+
+⚠️ ShareX é só pra Windows; projetos independentes, baixe só do site oficial.
+
+Brinde: Links dos 5 + qual serve pra cada rotina.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## WINDOWS · 10/12 06:00
+Post: `2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Sophia Script: https://github.com/farag2/Sophia-Script-for-Windows
+4º ExplorerPatcher: https://github.com/valinet/ExplorerPatcher
+3º Rufus: https://github.com/pbatard/rufus
+2º Win11Debloat: https://github.com/Raphire/Win11Debloat
+1º WinUtil: https://github.com/ChrisTitusTech/winutil
+
+⚠️ Mexe no sistema: faça backup e use só no seu PC; projetos independentes, baixe só do site oficial.
+
+Brinde: Links dos 5 + o passo a passo pra limpar o Windows sem quebrar nada.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## SKILLS · 11/12 06:00
+Post: `2026-11-23-5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Skills da Anthropic: https://github.com/anthropics/skills
+4º Marketing Skills: https://github.com/coreyhaines31/marketingskills
+3º ComposioHQ Skills: https://github.com/ComposioHQ/awesome-claude-skills
+2º UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+1º Superpowers: https://github.com/obra/superpowers
+
+⚠️ Precisa do Claude Code (planos pagos do Claude); projetos independentes.
+
+Brinde: Links dos 5 + como instalar uma skill em 1 minuto.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## SEGUNDA · 14/12 06:00
+Post: `2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Notepad++: https://github.com/notepad-plus-plus/notepad-plus-plus
+4º Files: https://github.com/files-community/Files
+3º Flow Launcher: https://github.com/Flow-Launcher/Flow.Launcher
+2º Stirling PDF: https://github.com/Stirling-Tools/Stirling-PDF
+1º PowerToys: https://github.com/microsoft/PowerToys
+
+⚠️ Programas independentes; baixe só do site oficial.
+
+Brinde: Links dos 5 + os atalhos que mais poupam tempo no PC.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## KIT · 13/12 13:00
+Post: `2026-11-23-5-coisas-que-a-ia-faz-por-voce-no-computador-contas-github`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Syncthing: https://github.com/syncthing/syncthing
+4º Immich: https://github.com/immich-app/immich
+3º Whisper: https://github.com/openai/whisper
+2º Ollama: https://github.com/ollama/ollama
+1º Assistente de contas da casa
+
+⚠️ Projetos independentes; o assistente nº 1 é do kit.
+
+O nº 1 vem no Super Assistente de IA: 10 assistentes prontos por R$ 17.
+👉 https://iaem60s.com/comprar?o=kit-dm
+```
+
+## KIT · 11/12 19:30
+Post: `2026-11-23-5-coisas-que-a-ia-faz-por-voce-em-alta-no-github-cardapio`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Handy: https://github.com/cjpais/Handy
+4º Open WebUI: https://github.com/open-webui/open-webui
+3º Home Assistant: https://github.com/home-assistant/core
+2º Jellyfin: https://github.com/jellyfin/jellyfin
+1º Assistente de cardápio
+
+⚠️ Projetos independentes; o assistente nº 1 é do kit.
+
+O nº 1 vem no Super Assistente de IA: 10 assistentes prontos por R$ 17.
+👉 https://iaem60s.com/comprar?o=kit-dm
+```
+
+## DEVIA · 12/12 19:00
+Post: `2026-11-22-o-windows-esconde-5-programas-gratis`
+
+```
+Tá aqui 👇 os links e as fontes:
+5º Rufus: https://github.com/pbatard/rufus
+4º Flow Launcher: https://github.com/Flow-Launcher/Flow.Launcher
+3º Files: https://github.com/files-community/Files
+2º ShareX: https://github.com/ShareX/ShareX
+1º PowerToys: https://github.com/microsoft/PowerToys
+
+⚠️ Programas de terceiros, exceto o PowerToys (da Microsoft); baixe só do site oficial.
+
+Brinde: Links dos 5 + os atalhos do PowerToys que mais poupam tempo.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
 
 ## GTA · 19/11 06:00
 Post: `2026-11-19-ps5-grava-seu-gta-6`
@@ -23,6 +255,22 @@ Passe o clipe do console pro PC por pendrive ou pelo app do PlayStation. Só use
 P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
 ```
 
+## PLACA · 12/12 13:00
+Post: `2026-11-18-ia-no-pc-sem-placa-nvidia`
+
+```
+Tá aqui 👇 os links dos 5:
+5º Jan: https://github.com/janhq/jan
+4º GPT4All: https://github.com/nomic-ai/gpt4all
+3º ZLUDA: https://github.com/vosen/ZLUDA
+2º llama.cpp: https://github.com/ggml-org/llama.cpp
+1º Ollama: https://github.com/ollama/ollama
+
+⚠️ O ZLUDA é um projeto independente; a Nvidia mudou os termos do CUDA em 2024 contra camadas de tradução. Leia a licença antes de usar. Cada IA pede uma memória mínima.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
 ## JOGOS · 17/11 19:30
 Post: `2026-11-17-jogos-no-celular-e-no-mac`
 
@@ -35,6 +283,22 @@ Tá aqui 👇 os links dos 5:
 1º S2Arm: https://github.com/jhaizhou-ops/S2Arm
 
 ⚠️ Projetos de fãs: use só com jogos que são SEUS. Nada de ROM ou jogo baixado.
+
+P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
+```
+
+## CLIPE · 13/12 19:00
+Post: `2026-11-17-5-programas-gratis-pra-editar-o-video-do-seu-jogo`
+
+```
+Tá aqui 👇 os links dos 5:
+5º Shotcut: https://github.com/mltframework/shotcut
+4º HandBrake: https://github.com/HandBrake/HandBrake
+3º LosslessCut: https://github.com/mifi/lossless-cut
+2º OBS Studio: https://github.com/obsproject/obs-studio
+1º auto-editor: https://github.com/WyattBlue/auto-editor
+
+⚠️ Clipe só o SEU jogo e respeite as regras de conteúdo da Rockstar. OBS grava a tela do PC; no console, só com placa de captura.
 
 P.S.: quer que a IA já te conheça e trabalhe por você? O Super Assistente de IA custa R$ 17. Comenta KIT que eu te mando.
 ```

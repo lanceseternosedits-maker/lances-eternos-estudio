@@ -3,7 +3,7 @@ Comenta CLIPE que eu te mando os 5 links.
 GTA 6 saiu em 19/11 e vai ser o jogo mais clipado de todos. Você não precisa pagar editor: 5 programas grátis dão conta.
 
 5º Shotcut: editor de vídeo completo e grátis
-4º HandBrake: encolhe o vídeo gigante, mantendo boa qualidade sem estragar a imagem
+4º HandBrake: encolhe o vídeo gigante, mantendo boa qualidade
 3º LosslessCut: corta o clipe sem recodificar, na hora
 2º OBS Studio: grava a tela do PC (ou do videogame, com aparelho de captura)
 1º auto-editor: corta sozinho as partes paradas do vídeo
