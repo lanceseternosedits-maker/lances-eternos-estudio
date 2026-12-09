@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-08 19:41",
- "leitura": "metricool_2026-12-08.json",
- "resumo": "Leitura de 08/12 noite: nada mudou desde a manhã — janela 24/11–08/12 com 0 Reels e 0 TikToks, 19 dias sem post (último 19/11 19:32). Fila igual (15 vídeos aguardando aprovação, 7 roteiros aprovados); ainda é cedo para aprendizado novo até os prontos irem ao ar.",
+ "em": "2026-12-09 07:42",
+ "leitura": "metricool_2026-12-09.json",
+ "resumo": "Leitura de 09/12 manhã: janela 25/11–09/12 segue com 0 Reels e 0 TikToks, 20 dias sem post (último 19/11 19:32). Nada mudou desde ontem à noite; sem aprendizado novo até os vídeos prontos irem ao ar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Janela vazia: 19 dias sem post",
-   "evidencia": "Metricool 24/11–08/12 (lido 19:40): 0 Reels, 0 TikToks. Último post 19/11 19:32. Em posts/: 15 'vídeo aguardando aprovação' e 7 'roteiro aprovado', iguais à leitura da manhã (07:42).",
+   "titulo": "Janela vazia: 20 dias sem post",
+   "evidencia": "Metricool 25/11–09/12 (lido 07:40): 0 Reels, 0 TikToks. Último post 19/11 19:32. Em posts/: 9 com vídeo aguardando aprovação e 7 roteiros aprovados, parados.",
    "acao": "Chefe: aprovar e agendar 2–3 dos prontos (06:00 e 12:00). Sem post, as próximas leituras continuam em branco e o algoritmo esfria a conta."
   },
   {
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok também sem post",
-   "evidencia": "0 vídeos na janela 24/11–08/12; últimos (19/11) tiveram 9 e 7 views, 0 envios.",
+   "evidencia": "0 vídeos na janela 25/11–09/12; últimos (19/11) tiveram 9 e 7 views, 0 envios.",
    "acao": "Manter o TikTok como espelho do Instagram, sem esforço extra, até voltar a postar."
   }
  ]
