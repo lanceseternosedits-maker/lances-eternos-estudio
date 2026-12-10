@@ -1,20 +1,20 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-10 07:39",
+ "em": "2026-12-10 19:39",
  "leitura": "metricool_2026-12-10.json",
- "resumo": "Voltamos a publicar: o WINDOWS saiu hoje às 06:00 no Instagram, no story e no TikTok. Ainda é cedo para avaliar: o Metricool não entregou os números do Reel e o TikTok tem 21 views com cerca de 1h30 no ar.",
+ "resumo": "Os 3 Reels de hoje saíram (WINDOWS 06:00, GOOGLE 12:00, GTA 19:30), com story e TikTok, mas o Metricool ainda não devolve números de nenhum Reel. Ainda é cedo: só o TikTok WINDOWS tem leitura, 21 views e nenhuma interação em ~13 h.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "A volta saiu: primeiro post desde 19/11",
-   "evidencia": "Metricool, 10/12 07:40: Reel WINDOWS, story e TikTok publicados. GOOGLE (12:00) e GTA (19:30) estão pendentes no horário, sem rascunho. Na leitura de 09/12 eram 0 posts em 14 dias.",
+   "titulo": "Volta confirmada: 3 Reels no ar hoje",
+   "evidencia": "Metricool, 10/12 19:39: Reels WINDOWS (06:00), GOOGLE (12:00) e GTA (19:30) publicados no Instagram e no TikTok, com stories de 06:15 e 12:15; story de 19:45 pendente no horário. De manhã, GOOGLE e GTA ainda estavam pendentes.",
    "acao": "Não mudar roteiro com base no dia de hoje. Primeira avaliação do WINDOWS em 12/12, com 48 h no ar."
   },
   {
    "tipo": "alerta",
-   "titulo": "Reel WINDOWS ainda sem números",
-   "evidencia": "A busca de Reels de 26/11 a 10/12 voltou vazia, embora o Reel conste como publicado no Metricool. Views, gancho, retenção e salvamentos: sem dado.",
-   "acao": "Conferir na leitura das 19:43. Se continuar vazio em 11/12, verificar a conexão do Instagram no Metricool."
+   "titulo": "Reels sem números há 13 h",
+   "evidencia": "A busca de Reels de 26/11 a 10/12 voltou vazia de novo, com os 3 Reels marcados como publicados. No TikTok só o WINDOWS aparece (GOOGLE e GTA ainda não). Views, gancho, retenção e salvamentos: sem dado.",
+   "acao": "Se a leitura de 11/12 07:40 continuar vazia com o WINDOWS 24 h no ar, verificar a conexão do Instagram no Metricool."
   },
   {
    "tipo": "testar",
@@ -37,7 +37,7 @@
   {
    "tipo": "testar",
    "titulo": "Categorias e TikTok: cedo para concluir",
-   "evidencia": "Última comparação (08–14/11, mediana): 🆕 432 em 23 Reels, 📜 267 em 5, ⚙️ 258 em 6. TikTok WINDOWS: 21 views, 0 curtidas, 0 comentários e 0 envios em cerca de 1h30; mediana de 15–19/11: 29,5.",
+   "evidencia": "Última comparação (08–14/11, mediana): 🆕 432 em 23 Reels, 📜 267 em 5, ⚙️ 258 em 6. TikTok WINDOWS: 21 views, 0 curtidas, 0 comentários e 0 envios em ~13 h (mesmo número da leitura das 07:40, ou seja, parou); mediana de 15–19/11: 29,5.",
    "acao": "Manter 🆕 contagem e o TikTok como espelho. Rever 📜 e ⚙️ só com pelo menos 3 Reels novos de cada."
   }
  ],
