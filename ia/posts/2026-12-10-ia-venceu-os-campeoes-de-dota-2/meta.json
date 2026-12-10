@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-13",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "história",
+  "OpenAI Five",
+  "Dota 2",
+  "OG",
+  "jogos",
+  "IA"
+ ],
+ "fontes": [
+  "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+  "https://www.engadget.com/2019/04/14/openai-ai-defeats-dota-2-esports-team/",
+  "https://gameinformer.com/2019/04/13/ai-powered-dota-2-team-beats-world-champions-now-taking-on-challengers"
+ ],
+ "prova_viral": "OpenAI (15/04/2019, texto lido): OpenAI Five venceu a OG por 2 a 0 na final; ~45.000 anos de Dota em autojogo em 10 meses (~250 anos/dia); Arena aberta de 18 a 21/04/2019. Engadget (14/04/2019) e Game Informer (13/04/2019) confirmam (só títulos). Rende agora: história de IA em jogo (xadrez/Deep Blue deu 2.756 views).",
+ "cta": "DOTA",
+ "polemica": false,
+ "candidato": "ia-venceu-os-campeoes-de-dota-2",
+ "primeiro_comentario": "💬 Comenta DOTA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 10/12 (vagas livres: sex 21:30, sáb 20:30, dom 20:30, seg 21:30)",
+ "status": "descartado",
+ "horario": "20:30",
+ "horarios": {
+  "instagram": "2026-12-13 20:30",
+  "tiktok": "2026-12-13 20:30"
+ },
+ "vaga": 3,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 45%, abaixo do corte"
+}

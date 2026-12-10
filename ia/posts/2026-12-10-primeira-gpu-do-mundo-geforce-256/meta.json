@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-11",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "história",
+  "Nvidia",
+  "GeForce 256",
+  "GPU",
+  "AlexNet",
+  "videogame"
+ ],
+ "fontes": [
+  "https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/",
+  "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+  "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+ ],
+ "prova_viral": "computinghistory.org.uk (texto lido): lançamento 11/10/1999, \"primeira GPU\" é o termo da Nvidia, mínimo de 10 milhões de polígonos/s. AlexNet (NeurIPS 2012): treinado em 2 GPUs Nvidia (conferir no artigo antes de produzir). Rende agora: semana Nvidia (Huang no Congresso, 10/12).",
+ "cta": "GPU",
+ "polemica": false,
+ "candidato": "primeira-gpu-do-mundo-geforce-256",
+ "primeiro_comentario": "💬 Comenta GPU que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 10/12 (vagas livres: sex 21:30, sáb 20:30, dom 20:30, seg 21:30)",
+ "status": "descartado",
+ "horario": "21:30",
+ "horarios": {
+  "instagram": "2026-12-11 21:30",
+  "tiktok": "2026-12-11 21:30"
+ },
+ "vaga": 1,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 35%, abaixo do corte"
+}

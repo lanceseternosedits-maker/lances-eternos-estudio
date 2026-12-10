@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "DOTA",
+ "tese": "A IA que venceu os campeões mundiais de Dota 2 treinando 45 mil anos",
+ "conceito": "historia: contagem 5→1; a IA que treinou 45 mil anos e venceu os campeões; arena de e-sports lotada, mascote de headset de narrador",
+ "brinde": "Links das fontes + prompt \"Monte um plano de treino de 4 semanas para eu melhorar no jogo X\".",
+ "fontes": [
+  "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+  "https://www.engadget.com/2019/04/14/openai-ai-defeats-dota-2-esports-team/",
+  "https://gameinformer.com/2019/04/13/ai-powered-dota-2-team-beats-world-champions-now-taking-on-challengers"
+ ],
+ "prova_viral": "OpenAI (15/04/2019, texto lido): OpenAI Five venceu a OG por 2 a 0 na final; ~45.000 anos de Dota em autojogo em 10 meses (~250 anos/dia); Arena aberta de 18 a 21/04/2019. Engadget (14/04/2019) e Game Informer (13/04/2019) confirmam (só títulos). Rende agora: história de IA em jogo (xadrez/Deep Blue deu 2.756 views).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA QUE VENCEU OS CAMPEÕES DE DOTA 2",
+   "fala": "Uma IA venceu os campeões mundiais de Dota. Treinando quarenta e cinco mil anos.",
+   "legenda": "Uma IA venceu os campeões mundiais de Dota. Treinando quarenta e cinco mil anos.",
+   "visual": "A IA QUE VENCEU OS CAMPEÕES MUNDIAIS DE DOTA 2 TREINANDO 45 MIL ANOS",
+   "itens": "ia-venceu-os-campeoes-de-dota-2",
+   "etiqueta": [
+    "A IA QUE VENCEU OS CAMPEÕES DE DOTA 2",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Abril de 2019",
+   "fala": "Quinto: Abril de 2019. A OpenAI Five encara a OG, campeã mundial.",
+   "legenda": "Quinto: Abril de 2019. A OpenAI Five encara a OG, campeã mundial.",
+   "visual": "Palco de e-sports com duas equipes.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Dois a zero",
+   "fala": "Quarto: Dois a zero para a IA.",
+   "legenda": "Quarto: Dois a zero para a IA.",
+   "visual": "Placar 2 a 0 no telão.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Contra si mesma",
+   "fala": "Terceiro: Duzentos e cinquenta anos de jogo por dia, contra si mesma. Essa é legalzinha… comenta DOTA que eu mando a fonte.",
+   "legenda": "Terceiro: Duzentos e cinquenta anos de jogo por dia, contra si mesma. Essa é legalzinha… comenta DOTA que eu mando a fonte.",
+   "visual": "Relógio acelerado girando sobre o mapa.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "45 mil anos",
+   "fala": "Segundo: Quarenta e cinco mil anos de jogo, em dez meses.",
+   "legenda": "Segundo: Quarenta e cinco mil anos de jogo, em dez meses.",
+   "visual": "Contador de anos subindo até 45 mil.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Aberta ao público",
+   "fala": "E o primeiro: Depois, qualquer pessoa podia jogar contra ela.",
+   "legenda": "E o primeiro: Depois, qualquer pessoa podia jogar contra ela.",
+   "visual": "Fila de gamers diante de um PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta DOTA e me segue. Quanto tempo você já gastou num jogo só?",
+   "legenda": "Salva pra contar. Comenta DOTA e me segue. Quanto tempo você já gastou num jogo só?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "d) letreiro split-flap",
+  "contador": "f) termômetro",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "d) virada de página",
+  "camera": "e) câmera na mão",
+  "fechamento": "e) página de caderno",
+  "tipografia": "e) Caveat",
+  "mascote": "de headset de narrador de e-sports, sentado na mesa dos comentaristas",
+  "cenario": "arena de e-sports lotada com telão"
+ },
+ "palavras": 92,
+ "duracao_estimada_s": 32.9
+}

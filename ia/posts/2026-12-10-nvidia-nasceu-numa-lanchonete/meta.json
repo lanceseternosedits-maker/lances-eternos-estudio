@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-11",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "história",
+  "Nvidia",
+  "Denny's",
+  "Jensen Huang",
+  "GeForce 256",
+  "GPU"
+ ],
+ "fontes": [
+  "https://fortune.com/2023/06/01/nvidia-started-dennys-now-worth-trillion/",
+  "https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554",
+  "https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/"
+ ],
+ "prova_viral": "Fortune (01/06/2023, texto lido): três cofundadores, cabine de Denny's perto de San Jose, 1993, marcas de bala; CNBC/NBC e PC Gamer (só títulos) confirmam. GeForce 256: 11/10/1999, \"primeira GPU\" é o termo da própria Nvidia (computinghistory.org.uk). Rende agora: semana de Huang no Congresso (10/12) e foco Nvidia do Vitor.",
+ "cta": "DENNYS",
+ "polemica": false,
+ "candidato": "nvidia-nasceu-numa-lanchonete",
+ "primeiro_comentario": "💬 Comenta DENNYS que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 10/12 (vagas livres: sex 21:30, sáb 20:30, dom 20:30, seg 21:30)",
+ "status": "descartado",
+ "horario": "21:30",
+ "horarios": {
+  "instagram": "2026-12-11 21:30",
+  "tiktok": "2026-12-11 21:30"
+ },
+ "vaga": 1,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 39%, abaixo do corte"
+}

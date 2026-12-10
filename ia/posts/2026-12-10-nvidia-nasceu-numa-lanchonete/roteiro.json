@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "DENNYS",
+ "tese": "A Nvidia nasceu numa cabine de Denny's, em 1993",
+ "conceito": "historia: contagem 5→1; a empresa de chips que nasceu numa cabine de lanchonete; cabine de Denny's de madrugada, mascote de avental servindo café",
+ "brinde": "Links das fontes + prompt \"Aja como meu sócio cético e teste minha ideia de negócio em 5 perguntas\".",
+ "fontes": [
+  "https://fortune.com/2023/06/01/nvidia-started-dennys-now-worth-trillion/",
+  "https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554",
+  "https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/"
+ ],
+ "prova_viral": "Fortune (01/06/2023, texto lido): três cofundadores, cabine de Denny's perto de San Jose, 1993, marcas de bala; CNBC/NBC e PC Gamer (só títulos) confirmam. GeForce 256: 11/10/1999, \"primeira GPU\" é o termo da própria Nvidia (computinghistory.org.uk). Rende agora: semana de Huang no Congresso (10/12) e foco Nvidia do Vitor.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A GIGANTE DOS CHIPS NASCEU NUMA LANCHONETE",
+   "fala": "Uma gigante dos chips nasceu numa lanchonete. E a mesa tem marca de bala.",
+   "legenda": "Uma gigante dos chips nasceu numa lanchonete. E a mesa tem marca de bala.",
+   "visual": "A NVIDIA NASCEU NUMA CABINE DE DENNY'S, EM 1993",
+   "itens": "nvidia-nasceu-numa-lanchonete",
+   "etiqueta": [
+    "A GIGANTE DOS CHIPS NASCEU NUMA LANCHONETE",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Três amigos",
+   "fala": "Quinto: Três amigos. Jensen Huang, Chris Malachowsky e Curtis Priem.",
+   "legenda": "Quinto: Três amigos. Jensen Huang, Chris Malachowsky e Curtis Priem.",
+   "visual": "Os três cofundadores lado a lado.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Ano de 1993",
+   "fala": "Quarto: 1993. Eles planejaram a empresa numa cabine do Denny's.",
+   "legenda": "Quarto: 1993. Eles planejaram a empresa numa cabine do Denny's.",
+   "visual": "Cabine de lanchonete com café na mesa.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Marcas de bala",
+   "fala": "Terceiro: Marcas de bala na cabine. Essa é legalzinha… comenta DENNYS que eu mando a fonte.",
+   "legenda": "Terceiro: Marcas de bala na cabine. Essa é legalzinha… comenta DENNYS que eu mando a fonte.",
+   "visual": "Cabine com furos de bala.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Primeira GPU",
+   "fala": "Segundo: Em 1999, a GeForce 256, a primeira GPU, como a Nvidia a chamou.",
+   "legenda": "Segundo: Em 1999, a GeForce 256, a primeira GPU, como a Nvidia a chamou.",
+   "visual": "Placa GeForce 256 sobre a mesa da lanchonete.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Clube do trilhão",
+   "fala": "E o primeiro: Em 2023, a Nvidia entrou no clube do trilhão.",
+   "legenda": "E o primeiro: Em 2023, a Nvidia entrou no clube do trilhão.",
+   "visual": "Placar com 1 trilhão de dólares.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta DENNYS e me segue. Que lugar do seu dia viraria seu escritório?",
+   "legenda": "Salva pra contar. Comenta DENNYS e me segue. Que lugar do seu dia viraria seu escritório?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de avental, servindo café e apontando o placar",
+  "cenario": "cabine de lanchonete de madrugada com neon da rua"
+ },
+ "palavras": 92,
+ "duracao_estimada_s": 32.9
+}

@@ -1,0 +1,14 @@
+Comenta ATARI que eu te mando os links. 💬
+
+A IA que aprendeu 49 jogos de Atari só olhando a tela. 5 fatos que você pode conferir.
+
+5º Fevereiro de 2015: DQN na Nature.
+4º 49 jogos clássicos do Atari.
+3º Só pixels e pontuação, sem manual.
+2º Superou os métodos anteriores em 43 jogos.
+1º No Breakout, abriu um túnel na parede de tijolos.
+
+Fontes: Google Research (25/02/2015), Nature, PCWorld. Perfil independente, sem ligação com as empresas citadas.
+Animação e voz feitas com IA.
+
+#atari #deepmind #ia #games #historia

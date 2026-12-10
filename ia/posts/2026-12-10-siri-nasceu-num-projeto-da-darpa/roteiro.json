@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "SIRI",
+ "tese": "A Siri não nasceu na Apple: nasceu num projeto de IA ligado à DARPA",
+ "conceito": "historia: contagem 5→1; a assistente que nasceu num laboratório antes da Apple; laboratório de pesquisa dos anos 2000, mascote de jaleco e fone",
+ "brinde": "Links das fontes + prompt \"Aja como minha assistente pessoal: organize meu dia em 3 prioridades\".",
+ "fontes": [
+  "https://www.sri.com/case-studies/siri/",
+  "https://www.technologyreview.com/2011/10/04/21478/apples-new-iphone-would-like-to-talk/",
+  "https://macrumors.com/2026/10/14/apple-launched-iphone-4s-15-years-ago/"
+ ],
+ "prova_viral": "SRI International (texto lido): Siri nasceu de pesquisa de IA no projeto CALO (programa PAL da DARPA); Siri, Inc. criada em 2007 (US$ 24 milhões em duas rodadas); Apple comprou em abril de 2010; lançada com o iPhone 4S em outubro de 2011. MIT Technology Review (04/10/2011) e MacRumors (14/10/2026), só títulos. Rende agora: corrida dos assistentes de IA; marca grande (Apple, padrão APPLE 1.940).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A SIRI NÃO NASCEU NA APPLE",
+   "fala": "A Siri não nasceu na Apple. Nasceu num projeto de IA ligado ao governo americano.",
+   "legenda": "A Siri não nasceu na Apple. Nasceu num projeto de IA ligado ao governo americano.",
+   "visual": "A SIRI NÃO NASCEU NA APPLE: NASCEU NUM PROJETO DE IA LIGADO À DARPA",
+   "itens": "siri-nasceu-num-projeto-da-darpa",
+   "etiqueta": [
+    "A SIRI NÃO NASCEU NA APPLE",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Projeto CALO",
+   "fala": "Quinto: SRI. Décadas de pesquisa em IA, no projeto CALO, com a DARPA.",
+   "legenda": "Quinto: SRI. Décadas de pesquisa em IA, no projeto CALO, com a DARPA.",
+   "visual": "Laboratório com o letreiro CALO.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Startup Siri",
+   "fala": "Quarto: 2007. A SRI cria a startup Siri, Inc.",
+   "legenda": "Quarto: 2007. A SRI cria a startup Siri, Inc.",
+   "visual": "Porta de escritório de startup.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "24 milhões",
+   "fala": "Terceiro: Vinte e quatro milhões de dólares captados. Essa é legalzinha… comenta SIRI que eu mando a fonte.",
+   "legenda": "Terceiro: Vinte e quatro milhões de dólares captados. Essa é legalzinha… comenta SIRI que eu mando a fonte.",
+   "visual": "Cheque gigante de investimento.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Apple compra",
+   "fala": "Segundo: Abril de 2010. A Apple compra a Siri.",
+   "legenda": "Segundo: Abril de 2010. A Apple compra a Siri.",
+   "visual": "Maçã carimbando o contrato.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "iPhone 4S",
+   "fala": "E o primeiro: Outubro de 2011. A Siri chega no iPhone 4S.",
+   "legenda": "E o primeiro: Outubro de 2011. A Siri chega no iPhone 4S.",
+   "visual": "iPhone 4S com a Siri ouvindo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta SIRI e me segue. Que pedido você já fez pra Siri?",
+   "legenda": "Salva pra contar. Comenta SIRI e me segue. Que pedido você já fez pra Siri?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "d) letreiro split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "f) zoom atravessando uma tela",
+  "camera": "d) órbita",
+  "fechamento": "e) página de caderno",
+  "tipografia": "c) Fraunces",
+  "mascote": "de jaleco e fone, falando com um celular",
+  "cenario": "laboratório de pesquisa com quadro branco e celulares antigos"
+ },
+ "palavras": 91,
+ "duracao_estimada_s": 32.5
+}

@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "PLAYSTATION",
+ "tese": "O PlayStation nasceu porque a Nintendo deixou a Sony na mão, em 1991",
+ "conceito": "historia: contagem 5→1; o bolo da Nintendo que criou o PlayStation; sala de reuniões dos anos 90, mascote de terno com controle de console",
+ "brinde": "Links das fontes + prompt \"Monte a linha do tempo dos consoles que eu tive\".",
+ "fontes": [
+  "https://www.videogameschronicle.com/features/playstation-at-30-the-betrayal-and-revenge-story-of-the-ps1/",
+  "https://gameinformer.com/feature/2019/12/03/the-first-25-years-a-playstation-oral-history",
+  "https://techradar.com/news/the-ultimate-console-war-how-sony-beat-nintendo-and-sega-at-their-own-game"
+ ],
+ "prova_viral": "VGC (texto lido): Sony e Nintendo faziam um add-on de CD-ROM para o Super Nintendo; na CES de junho de 1991 a Nintendo anunciou a parceria com a Philips cerca de um dia depois do anúncio da Sony; Sony seguiu com o console próprio; lançamento no Japão em 03/12/1994, 100 mil unidades esgotadas no 1º dia. Game Informer e TechRadar (só títulos) confirmam. Marca grande + \"o que a X não queria\" (padrão APPLE 1.940 / PLAY 1.717).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A NINTENDO DEIXOU A SONY NA MÃO E NASCEU O PLAYSTATION",
+   "fala": "A Nintendo deixou a Sony na mão. E a Sony fez o PlayStation.",
+   "legenda": "A Nintendo deixou a Sony na mão. E a Sony fez o PlayStation.",
+   "visual": "O PLAYSTATION NASCEU PORQUE A NINTENDO DEIXOU A SONY NA MÃO, EM 1991",
+   "itens": "playstation-nasceu-de-um-bolo-da-nintendo",
+   "etiqueta": [
+    "A NINTENDO DEIXOU A SONY NA MÃO E NASCEU O PLAYSTATION",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Super Nintendo",
+   "fala": "Quinto: Super Nintendo. A Sony ajudava a criar o leitor de CD.",
+   "legenda": "Quinto: Super Nintendo. A Sony ajudava a criar o leitor de CD.",
+   "visual": "Super Nintendo com um leitor de CD acoplado.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Junho de 1991",
+   "fala": "Quarto: Junho de 1991. Na CES, a Nintendo anuncia parceria com a Philips.",
+   "legenda": "Quarto: Junho de 1991. Na CES, a Nintendo anuncia parceria com a Philips.",
+   "visual": "Palco da feira CES com o logo da Philips.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Um dia depois",
+   "fala": "Terceiro: Um dia depois do anúncio da Sony. Essa é legalzinha… comenta PLAYSTATION que eu mando a fonte.",
+   "legenda": "Terceiro: Um dia depois do anúncio da Sony. Essa é legalzinha… comenta PLAYSTATION que eu mando a fonte.",
+   "visual": "Dois calendários seguidos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Não vamos desistir",
+   "fala": "Segundo: O chefe da Sony: não vamos desistir desse negócio.",
+   "legenda": "Segundo: O chefe da Sony: não vamos desistir desse negócio.",
+   "visual": "Executivo batendo na mesa.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Esgotou",
+   "fala": "E o primeiro: Três de dezembro de 1994. O PlayStation esgota no primeiro dia.",
+   "legenda": "E o primeiro: Três de dezembro de 1994. O PlayStation esgota no primeiro dia.",
+   "visual": "Prateleira vazia com a caixa do PlayStation.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta PLAYSTATION e me segue. Qual console marcou sua infância?",
+   "legenda": "Salva pra contar. Comenta PLAYSTATION e me segue. Qual console marcou sua infância?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "c) velocímetro circular",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "e) glitch RGB",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de terno, segurando um controle de console",
+  "cenario": "sala de reuniões dos anos 90 com maquete de console"
+ },
+ "palavras": 93,
+ "duracao_estimada_s": 33.2
+}

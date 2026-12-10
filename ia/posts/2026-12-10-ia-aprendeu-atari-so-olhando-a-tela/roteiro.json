@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "ATARI",
+ "tese": "A IA que aprendeu 49 jogos de Atari só olhando a tela",
+ "conceito": "historia: contagem 5→1; a IA que aprendeu Atari sozinha e cavou um túnel no Breakout; sala dos anos 80, TV de tubo, mascote com joystick",
+ "brinde": "Links das fontes + prompt \"Explique o jogo X em 5 regras e me dê 3 truques\".",
+ "fontes": [
+  "https://research.google/blog/from-pixels-to-actions-human-level-control-through-deep-reinforcement-learning/",
+  "https://www.doi.org/10.1038/NATURE14236",
+  "https://www.pcworld.com/article/432091/google-ai-program-masters-classic-atari-video-games.html"
+ ],
+ "prova_viral": "Google Research (25/02/2015, texto lido): DQN em 49 jogos de Atari, entrada = pixels e pontuação (mais o conjunto de ações), superou métodos anteriores em 43; no Breakout \"cavou um túnel\" na parede. Nature (doi 10.1038/nature14236, 26/02/2015) e PCWorld (só título) confirmam. Rende agora: história de IA em jogo.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA QUE APRENDEU ATARI SÓ OLHANDO A TELA",
+   "fala": "Uma IA aprendeu quarenta e nove jogos de Atari sem manual. E inventou um truque.",
+   "legenda": "Uma IA aprendeu quarenta e nove jogos de Atari sem manual. E inventou um truque.",
+   "visual": "A IA QUE APRENDEU 49 JOGOS DE ATARI SÓ OLHANDO A TELA",
+   "itens": "ia-aprendeu-atari-so-olhando-a-tela",
+   "etiqueta": [
+    "A IA QUE APRENDEU ATARI SÓ OLHANDO A TELA",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Fevereiro de 2015",
+   "fala": "Quinto: Fevereiro de 2015. A DeepMind publica o DQN na Nature.",
+   "legenda": "Quinto: Fevereiro de 2015. A DeepMind publica o DQN na Nature.",
+   "visual": "Revista Nature sobre o console.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "49 jogos",
+   "fala": "Quarto: Quarenta e nove jogos clássicos do Atari.",
+   "legenda": "Quarto: Quarenta e nove jogos clássicos do Atari.",
+   "visual": "Parede de cartuchos de Atari.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Só a tela",
+   "fala": "Terceiro: Só a tela. Pixels e pontuação. Essa é legalzinha… comenta ATARI que eu mando a fonte.",
+   "legenda": "Terceiro: Só a tela. Pixels e pontuação. Essa é legalzinha… comenta ATARI que eu mando a fonte.",
+   "visual": "Olho olhando para a tela do console.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "43 de 49",
+   "fala": "Segundo: Superou os métodos anteriores em quarenta e três jogos.",
+   "legenda": "Segundo: Superou os métodos anteriores em quarenta e três jogos.",
+   "visual": "Placar 43 de 49.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "O túnel",
+   "fala": "E o primeiro: No Breakout, ela cavou um túnel na parede e a bola fez o resto.",
+   "legenda": "E o primeiro: No Breakout, ela cavou um túnel na parede e a bola fez o resto.",
+   "visual": "Bola passando por um túnel de tijolos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta ATARI e me segue. Qual jogo antigo você ainda sabe de cabeça?",
+   "legenda": "Salva pra contar. Comenta ATARI e me segue. Qual jogo antigo você ainda sabe de cabeça?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme",
+  "nome": "c) máquina de escrever",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "c) íris circular",
+  "camera": "d) órbita",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "d) Press Start 2P",
+  "mascote": "de camiseta retrô, segurando o joystick",
+  "cenario": "sala dos anos 80 com TV de tubo e cartuchos"
+ },
+ "palavras": 94,
+ "duracao_estimada_s": 33.6
+}

@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "CLIPPY",
+ "tese": "O Clippy, o assistente que sumiu antes do Copilot",
+ "conceito": "historia: contagem 5→1; o clipe de papel que a Microsoft aposentou; escritório de 1997 com monitor bege, mascote de gravata e clipe no bolso",
+ "brinde": "Links das fontes + prompt \"Aja como um assistente que só avisa quando é útil: resuma meu dia em 3 itens\".",
+ "fontes": [
+  "https://www.tomshardware.com/software/windows/clippy-microsofts-hapless-office-assistant-was-retired-25-years-ago-today-its-irritating-spirit-lives-on-in-100-copilots",
+  "https://www.eweek.com/mobile/microsoft-gives-clippy-the-ax/",
+  "https://www.theregister.com/2023/06/12/clippy_designer_embarrassed"
+ ],
+ "prova_viral": "Tom's Hardware (texto lido): Clippit estreou no Office 97, vinha desativado por padrão no Office XP (11/04/2001) e saiu de vez no Office 2007; Microsoft segue apostando em assistentes (Copilot). eWeek e The Register (só títulos) confirmam. Rende agora: a corrida dos assistentes de IA.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O ASSISTENTE QUE TODO MUNDO ODIAVA VOLTOU DISFARÇADO",
+   "fala": "Esse assistente irritou o mundo inteiro. Hoje a Microsoft tem um novo.",
+   "legenda": "Esse assistente irritou o mundo inteiro. Hoje a Microsoft tem um novo.",
+   "visual": "O CLIPPY, O ASSISTENTE QUE SUMIU ANTES DO COPILOT",
+   "itens": "clippy-o-assistente-que-todo-mundo-odiava",
+   "etiqueta": [
+    "O ASSISTENTE QUE TODO MUNDO ODIAVA VOLTOU DISFARÇADO",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Office 97",
+   "fala": "Quinto: Office 97. O Clippy aparece no Word.",
+   "legenda": "Quinto: Office 97. O Clippy aparece no Word.",
+   "visual": "Clipe de papel surgindo no canto do Word.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Nome oficial",
+   "fala": "Quarto: Nome oficial. Ele se chamava Clippit.",
+   "legenda": "Quarto: Nome oficial. Ele se chamava Clippit.",
+   "visual": "Crachá com o nome Clippit.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Carta?",
+   "fala": "Terceiro: Parece que você está escrevendo uma carta. Essa é legalzinha… comenta CLIPPY que eu mando a fonte.",
+   "legenda": "Terceiro: Parece que você está escrevendo uma carta. Essa é legalzinha… comenta CLIPPY que eu mando a fonte.",
+   "visual": "Balão de fala do Clippy sobre o Word.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Desligado",
+   "fala": "Segundo: Desligado. Em 2001, o Office XP já vinha com ele desativado.",
+   "legenda": "Segundo: Desligado. Em 2001, o Office XP já vinha com ele desativado.",
+   "visual": "Interruptor virando para desligado.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Sumiu",
+   "fala": "E o primeiro: Sumiu. No Office 2007 não dava mais nem para chamar.",
+   "legenda": "E o primeiro: Sumiu. No Office 2007 não dava mais nem para chamar.",
+   "visual": "Clipe de papel desaparecendo da tela.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta CLIPPY e me segue. Qual aviso do computador mais te irritava?",
+   "legenda": "Salva pra contar. Comenta CLIPPY e me segue. Qual aviso do computador mais te irritava?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "b) carimbo batendo",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "b) chicote de câmera",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "b) pódio",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de gravata, com um clipe de papel gigante no bolso",
+  "cenario": "escritório dos anos 90 com monitor bege"
+ },
+ "palavras": 85,
+ "duracao_estimada_s": 30.4
+}

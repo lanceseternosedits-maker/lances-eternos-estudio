@@ -1,0 +1,4 @@
+Aqui estão as fontes: computinghistory.org.uk (GeForce 256) e o artigo do AlexNet (NeurIPS 2012). Brinde: cola na sua IA: "Explique como o meu PC roda jogos, com 3 analogias do dia a dia".
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.
+Nota: "primeira GPU" é o nome que a própria Nvidia deu à GeForce 256.

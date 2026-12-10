@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "GTA",
+ "tese": "O GTA 5 ganhou US$ 815,7 milhões em um único dia, em 2013",
+ "conceito": "historia: contagem 5→1; o dia em que o GTA 5 bateu o recorde de faturamento; loja de games à meia-noite, mascote de boné e crachá de vendedor",
+ "brinde": "Links das fontes + prompt \"Ache 5 trechos de 20 segundos do meu gameplay com gancho na primeira frase\".",
+ "fontes": [
+  "https://www.guinnessworldrecords.com/news/2013/10/confirmed-grand-theft--auto-breaks-six-sales-world-records-51900",
+  "https://www.engadget.com/2013-09-20-grand-theft-auto-5-sales-surpass-1-billion.html",
+  "https://gematsu.com/2013/09/grand-theft-auto-v-sales-surpass-1-billion-in-first-three-days"
+ ],
+ "prova_viral": "Guinness World Records (texto lido): lançamento 17/09/2013; 11,21 milhões de cópias e US$ 815,7 milhões em 24 h; US$ 1 bilhão em 3 dias (20/09/2013); a página diz \"seis recordes\" e lista sete (não cravar o número). Engadget e Gematsu (só títulos) confirmam o bilhão em 3 dias. Rende agora: GTA 6 saiu em 19/11/2026 (estimativas ~US$ 1,84 bi no 1º dia, Fox5; número oficial não verificado, fora do vídeo).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O JOGO QUE FATUROU MAIS QUE QUALQUER FILME EM 1 DIA",
+   "fala": "Um jogo faturou mais de oitocentos milhões de dólares em um dia.",
+   "legenda": "Um jogo faturou mais de oitocentos milhões de dólares em um dia.",
+   "visual": "O GTA 5 GANHOU US$ 815,7 MILHÕES EM UM ÚNICO DIA, EM 2013",
+   "itens": "gta-5-ganhou-815-milhoes-em-um-dia",
+   "etiqueta": [
+    "O JOGO QUE FATUROU MAIS QUE QUALQUER FILME EM 1 DIA",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "17 de setembro",
+   "fala": "Quinto: Dezessete de setembro de 2013. Sai o GTA 5.",
+   "legenda": "Quinto: Dezessete de setembro de 2013. Sai o GTA 5.",
+   "visual": "Capa do GTA 5 numa prateleira de loja.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "11 milhões",
+   "fala": "Quarto: Onze milhões de cópias em vinte e quatro horas.",
+   "legenda": "Quarto: Onze milhões de cópias em vinte e quatro horas.",
+   "visual": "Fila de gente com a caixa na mão.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "815 milhões",
+   "fala": "Terceiro: Oitocentos e quinze milhões de dólares. Essa é legalzinha… comenta GTA que eu mando a fonte.",
+   "legenda": "Terceiro: Oitocentos e quinze milhões de dólares. Essa é legalzinha… comenta GTA que eu mando a fonte.",
+   "visual": "Contador de dólares subindo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Três dias",
+   "fala": "Segundo: Um bilhão de dólares em apenas três dias.",
+   "legenda": "Segundo: Um bilhão de dólares em apenas três dias.",
+   "visual": "Calendário com três dias marcados.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Recordes",
+   "fala": "E o primeiro: O Guinness confirmou os recordes.",
+   "legenda": "E o primeiro: O Guinness confirmou os recordes.",
+   "visual": "Troféu do Guinness ao lado do jogo.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta GTA e me segue. Qual jogo você comprou no dia que saiu?",
+   "legenda": "Salva pra contar. Comenta GTA e me segue. Qual jogo você comprou no dia que saiu?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "a) caixa creme",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "c) íris circular",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "d) tela CONTINUE?",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de boné e crachá de vendedor, passando caixas no caixa",
+  "cenario": "loja de games de madrugada com fila na porta"
+ },
+ "palavras": 82,
+ "duracao_estimada_s": 29.3
+}

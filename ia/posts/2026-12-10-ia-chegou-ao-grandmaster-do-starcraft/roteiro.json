@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "STARCRAFT",
+ "tese": "A IA que chegou ao Grandmaster do StarCraft 2 jogando como humano",
+ "conceito": "historia: contagem 5→1; a IA que subiu no ranking do StarCraft sem ninguém saber; lan house dos anos 2010, mascote de moletom e fone",
+ "brinde": "Links das fontes + prompt \"Analise minhas últimas partidas e diga 3 erros que se repetem\".",
+ "fontes": [
+  "https://deepmind.google/discover/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning/",
+  "https://www.nature.com/articles/s41586-019-1724-z",
+  "https://www.pcgamer.com/au/deepminds-alphastar-ai-is-now-a-full-blown-starcraft-2-grandmaster/"
+ ],
+ "prova_viral": "DeepMind (30/10/2019, texto lido): AlphaStar chegou ao nível Grandmaster nas 3 raças, acima de 99,8% dos jogadores ativos do Battle.net, jogando anonimamente, com câmera como humano e limite de 22 ações a cada 5 s (aprovado pelo pro TLO). Nature (s41586-019-1724-z) e PC Gamer (só títulos) confirmam. Rende agora: história de IA em jogo.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA QUE JOGOU STARCRAFT COMO HUMANO E GANHOU",
+   "fala": "Uma IA entrou no StarCraft sem avisar ninguém. E bateu quase todos.",
+   "legenda": "Uma IA entrou no StarCraft sem avisar ninguém. E bateu quase todos.",
+   "visual": "A IA QUE CHEGOU AO GRANDMASTER DO STARCRAFT 2 JOGANDO COMO HUMANO",
+   "itens": "ia-chegou-ao-grandmaster-do-starcraft",
+   "etiqueta": [
+    "A IA QUE JOGOU STARCRAFT COMO HUMANO E GANHOU",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Outubro de 2019",
+   "fala": "Quinto: Outubro de 2019. A DeepMind mostra a AlphaStar.",
+   "legenda": "Quinto: Outubro de 2019. A DeepMind mostra a AlphaStar.",
+   "visual": "Tela de abertura do StarCraft 2.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Três raças",
+   "fala": "Quarto: Três raças. Jogou com todas.",
+   "legenda": "Quarto: Três raças. Jogou com todas.",
+   "visual": "Três emblemas de raças.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Limite humano",
+   "fala": "Terceiro: Limite humano, como a gente. Essa é legalzinha… comenta STARCRAFT que eu mando a fonte.",
+   "legenda": "Terceiro: Limite humano, como a gente. Essa é legalzinha… comenta STARCRAFT que eu mando a fonte.",
+   "visual": "Mãos limitadas por uma trava.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Anônima",
+   "fala": "Segundo: Anônima. Jogou no servidor oficial.",
+   "legenda": "Segundo: Anônima. Jogou no servidor oficial.",
+   "visual": "Máscara sobre o nome de usuário.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Grandmaster",
+   "fala": "E o primeiro: Grandmaster, acima de noventa e nove vírgula oito por cento dos jogadores ativos.",
+   "legenda": "E o primeiro: Grandmaster, acima de noventa e nove vírgula oito por cento dos jogadores ativos.",
+   "visual": "Placar com o topo do ranking.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta STARCRAFT e me segue. Em que jogo ninguém te ganha?",
+   "legenda": "Salva pra contar. Comenta STARCRAFT e me segue. Em que jogo ninguém te ganha?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "f) escrito à mão",
+  "contador": "c) velocímetro circular",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "a) flash branco",
+  "camera": "c) travelling lateral",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de moletom e fone, jogando no teclado",
+  "cenario": "lan house à noite com vários monitores"
+ },
+ "palavras": 79,
+ "duracao_estimada_s": 28.2
+}

@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "ARTE",
+ "tese": "A obra feita com Midjourney que ganhou o 1º lugar numa feira em 2022",
+ "conceito": "historia: contagem 5→1; o quadro de IA que ganhou a feira; galeria de arte, mascote de boina e pincel",
+ "brinde": "Links das fontes + prompt \"Crie 5 prompts de imagem para o meu projeto X, com luz e estilo\".",
+ "fontes": [
+  "https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/",
+  "https://www.cbsnews.com/colorado/news/ai-created-art-exhibit-first-place-colorado-state-fair-causing-controversy-jason-allen/",
+  "https://wtop.com/arts/2022/09/ai-won-an-art-contest-and-artists-are-furious/"
+ ],
+ "prova_viral": "Smithsonian Magazine (texto lido): \"Théâtre D'opéra Spatial\", de Jason Allen (Pueblo, CO), feita com Midjourney, 1º lugar em artes digitais na Colorado State Fair, US$ 300; ~80 h de trabalho, mais de 900 imagens, 3 escolhidas; os jurados disseram não saber do uso de IA. CBS Colorado e WTOP (só títulos) confirmam. Polêmica verdadeira, dentro da lei. Pergunta final é opinião sobre a vida/regra (revisor deve avaliar).",
+ "obs": "",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A IA GANHOU UM CONCURSO DE ARTE E OS ARTISTAS SURTARAM",
+   "fala": "Uma obra feita por IA ganhou um concurso de arte. Os jurados não sabiam.",
+   "legenda": "Uma obra feita por IA ganhou um concurso de arte. Os jurados não sabiam.",
+   "visual": "A OBRA FEITA COM MIDJOURNEY QUE GANHOU O 1º LUGAR NUMA FEIRA EM 2022",
+   "itens": "ia-ganhou-concurso-de-arte-em-2022",
+   "etiqueta": [
+    "A IA GANHOU UM CONCURSO DE ARTE E OS ARTISTAS SURTARAM",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Agosto de 2022",
+   "fala": "Quinto: Agosto de 2022, feira estadual do Colorado.",
+   "legenda": "Quinto: Agosto de 2022, feira estadual do Colorado.",
+   "visual": "Pavilhão de feira com quadros na parede.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Jason Allen",
+   "fala": "Quarto: Jason Allen, designer de jogos, mandou três obras.",
+   "legenda": "Quarto: Jason Allen, designer de jogos, mandou três obras.",
+   "visual": "Designer diante de três molduras.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "900 imagens",
+   "fala": "Terceiro: Mais de novecentas imagens geradas, três escolhidas. Essa é legalzinha… comenta ARTE que eu mando a fonte.",
+   "legenda": "Terceiro: Mais de novecentas imagens geradas, três escolhidas. Essa é legalzinha… comenta ARTE que eu mando a fonte.",
+   "visual": "Montanha de imagens geradas.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "US$ 300",
+   "fala": "Segundo: Primeiro lugar em artes digitais: trezentos dólares.",
+   "legenda": "Segundo: Primeiro lugar em artes digitais: trezentos dólares.",
+   "visual": "Fita azul de primeiro lugar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Sem saber",
+   "fala": "E o primeiro: Os jurados disseram que não sabiam do uso de IA.",
+   "legenda": "E o primeiro: Os jurados disseram que não sabiam do uso de IA.",
+   "visual": "Jurados diante da obra.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta ARTE e me segue. Que trabalho seu a IA já te ajudou a fazer?",
+   "legenda": "Salva pra contar. Comenta ARTE e me segue. Que trabalho seu a IA já te ajudou a fazer?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "f) escrito à mão",
+  "contador": "a) número + barra de blocos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "d) virada de página",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "c) post-its na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de boina e pincel, pintando o placar",
+  "cenario": "pavilhão de feira com quadros e fita azul"
+ },
+ "palavras": 88,
+ "duracao_estimada_s": 31.4
+}

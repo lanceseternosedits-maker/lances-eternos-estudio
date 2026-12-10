@@ -1906,5 +1906,11 @@
  },
  "leitura_api_2026_12_07": {
   "nota": "Metricool devolveu vazio para Instagram Reels e TikTok de 23/11 a 07/12: nada publicado desde 19/11; sem dado novo. Leitura anterior (03/12) segue valendo."
+ },
+ "leitura_api_2026_12_10": {
+  "janela": "2026-11-26 a 2026-12-10 04:47 (Brasília)",
+  "instagram_reels": {},
+  "tiktok": {},
+  "nota": "Metricool devolveu rows vazias para os 16 campos (IGRE e TKPO): nada publicado desde 19/11; os 15 vídeos agendados começam a sair hoje 10/12 06:00. Vale a leitura de 03/12."
  }
 }

@@ -9147,6 +9147,378 @@
    "label": "windows-melhor-c3",
    "data": "2026-12-08",
    "score": null
+  },
+  {
+   "id": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava",
+   "tipo": "post",
+   "label": "clippy-o-assistente-que-todo-mundo-odiava",
+   "data": "2026-12-14",
+   "score": null
+  },
+  {
+   "id": "tema:Office 97",
+   "tipo": "tema",
+   "label": "Office 97"
+  },
+  {
+   "id": "tema:Copilot",
+   "tipo": "tema",
+   "label": "Copilot"
+  },
+  {
+   "id": "fonte:https://www.tomshardware.com/software/windows/clippy-microsofts-hapless-office-assistant-was-retired-25-years-ago-today-its-irritating-spirit-lives-on-in-100-copilots",
+   "tipo": "fonte",
+   "label": "https://www.tomshardware.com/software/windows/clippy-microsofts-hapless-office-assistant-was-retired-25-years-ago-today-its-irritating-spirit-lives-on-in-100-copilots"
+  },
+  {
+   "id": "fonte:https://www.eweek.com/mobile/microsoft-gives-clippy-the-ax/",
+   "tipo": "fonte",
+   "label": "https://www.eweek.com/mobile/microsoft-gives-clippy-the-ax/"
+  },
+  {
+   "id": "fonte:https://www.theregister.com/2023/06/12/clippy_designer_embarrassed",
+   "tipo": "fonte",
+   "label": "https://www.theregister.com/2023/06/12/clippy_designer_embarrassed"
+  },
+  {
+   "id": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia",
+   "tipo": "post",
+   "label": "gta-5-ganhou-815-milhoes-em-um-dia",
+   "data": "2026-12-12",
+   "score": null
+  },
+  {
+   "id": "tema:GTA 5",
+   "tipo": "tema",
+   "label": "GTA 5"
+  },
+  {
+   "id": "tema:Guinness",
+   "tipo": "tema",
+   "label": "Guinness"
+  },
+  {
+   "id": "tema:Rockstar",
+   "tipo": "tema",
+   "label": "Rockstar"
+  },
+  {
+   "id": "fonte:https://gematsu.com/2013/09/grand-theft-auto-v-sales-surpass-1-billion-in-first-three-days",
+   "tipo": "fonte",
+   "label": "https://gematsu.com/2013/09/grand-theft-auto-v-sales-surpass-1-billion-in-first-three-days"
+  },
+  {
+   "id": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "tipo": "post",
+   "label": "ia-aprendeu-atari-so-olhando-a-tela",
+   "data": "2026-12-13",
+   "score": null
+  },
+  {
+   "id": "cta:ATARI",
+   "tipo": "cta",
+   "label": "ATARI"
+  },
+  {
+   "id": "tema:DQN",
+   "tipo": "tema",
+   "label": "DQN"
+  },
+  {
+   "id": "tema:Atari",
+   "tipo": "tema",
+   "label": "Atari"
+  },
+  {
+   "id": "tema:Breakout",
+   "tipo": "tema",
+   "label": "Breakout"
+  },
+  {
+   "id": "fonte:https://research.google/blog/from-pixels-to-actions-human-level-control-through-deep-reinforcement-learning/",
+   "tipo": "fonte",
+   "label": "https://research.google/blog/from-pixels-to-actions-human-level-control-through-deep-reinforcement-learning/"
+  },
+  {
+   "id": "fonte:https://www.doi.org/10.1038/NATURE14236",
+   "tipo": "fonte",
+   "label": "https://www.doi.org/10.1038/NATURE14236"
+  },
+  {
+   "id": "fonte:https://www.pcworld.com/article/432091/google-ai-program-masters-classic-atari-video-games.html",
+   "tipo": "fonte",
+   "label": "https://www.pcworld.com/article/432091/google-ai-program-masters-classic-atari-video-games.html"
+  },
+  {
+   "id": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "tipo": "post",
+   "label": "ia-chegou-ao-grandmaster-do-starcraft",
+   "data": "2026-12-13",
+   "score": null
+  },
+  {
+   "id": "cta:STARCRAFT",
+   "tipo": "cta",
+   "label": "STARCRAFT"
+  },
+  {
+   "id": "tema:AlphaStar",
+   "tipo": "tema",
+   "label": "AlphaStar"
+  },
+  {
+   "id": "tema:StarCraft II",
+   "tipo": "tema",
+   "label": "StarCraft II"
+  },
+  {
+   "id": "fonte:https://deepmind.google/discover/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning/",
+   "tipo": "fonte",
+   "label": "https://deepmind.google/discover/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning/"
+  },
+  {
+   "id": "fonte:https://www.nature.com/articles/s41586-019-1724-z",
+   "tipo": "fonte",
+   "label": "https://www.nature.com/articles/s41586-019-1724-z"
+  },
+  {
+   "id": "fonte:https://www.pcgamer.com/au/deepminds-alphastar-ai-is-now-a-full-blown-starcraft-2-grandmaster/",
+   "tipo": "fonte",
+   "label": "https://www.pcgamer.com/au/deepminds-alphastar-ai-is-now-a-full-blown-starcraft-2-grandmaster/"
+  },
+  {
+   "id": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "tipo": "post",
+   "label": "ia-ganhou-concurso-de-arte-em-2022",
+   "data": "2026-12-14",
+   "score": null
+  },
+  {
+   "id": "cta:ARTE",
+   "tipo": "cta",
+   "label": "ARTE"
+  },
+  {
+   "id": "tema:Midjourney",
+   "tipo": "tema",
+   "label": "Midjourney"
+  },
+  {
+   "id": "tema:arte",
+   "tipo": "tema",
+   "label": "arte"
+  },
+  {
+   "id": "tema:Colorado",
+   "tipo": "tema",
+   "label": "Colorado"
+  },
+  {
+   "id": "tema:concurso",
+   "tipo": "tema",
+   "label": "concurso"
+  },
+  {
+   "id": "fonte:https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/",
+   "tipo": "fonte",
+   "label": "https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/"
+  },
+  {
+   "id": "fonte:https://www.cbsnews.com/colorado/news/ai-created-art-exhibit-first-place-colorado-state-fair-causing-controversy-jason-allen/",
+   "tipo": "fonte",
+   "label": "https://www.cbsnews.com/colorado/news/ai-created-art-exhibit-first-place-colorado-state-fair-causing-controversy-jason-allen/"
+  },
+  {
+   "id": "fonte:https://wtop.com/arts/2022/09/ai-won-an-art-contest-and-artists-are-furious/",
+   "tipo": "fonte",
+   "label": "https://wtop.com/arts/2022/09/ai-won-an-art-contest-and-artists-are-furious/"
+  },
+  {
+   "id": "2026-12-10-ia-venceu-os-campeoes-de-dota-2",
+   "tipo": "post",
+   "label": "ia-venceu-os-campeoes-de-dota-2",
+   "data": "2026-12-13",
+   "score": null
+  },
+  {
+   "id": "tema:OG",
+   "tipo": "tema",
+   "label": "OG"
+  },
+  {
+   "id": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+   "tipo": "fonte",
+   "label": "https://openai.com/index/openai-five-defeats-dota-2-world-champions"
+  },
+  {
+   "id": "fonte:https://www.engadget.com/2019/04/14/openai-ai-defeats-dota-2-esports-team/",
+   "tipo": "fonte",
+   "label": "https://www.engadget.com/2019/04/14/openai-ai-defeats-dota-2-esports-team/"
+  },
+  {
+   "id": "fonte:https://gameinformer.com/2019/04/13/ai-powered-dota-2-team-beats-world-champions-now-taking-on-challengers",
+   "tipo": "fonte",
+   "label": "https://gameinformer.com/2019/04/13/ai-powered-dota-2-team-beats-world-champions-now-taking-on-challengers"
+  },
+  {
+   "id": "2026-12-10-nvidia-nasceu-numa-lanchonete",
+   "tipo": "post",
+   "label": "nvidia-nasceu-numa-lanchonete",
+   "data": "2026-12-11",
+   "score": null
+  },
+  {
+   "id": "tema:Denny's",
+   "tipo": "tema",
+   "label": "Denny's"
+  },
+  {
+   "id": "tema:GeForce 256",
+   "tipo": "tema",
+   "label": "GeForce 256"
+  },
+  {
+   "id": "fonte:https://fortune.com/2023/06/01/nvidia-started-dennys-now-worth-trillion/",
+   "tipo": "fonte",
+   "label": "https://fortune.com/2023/06/01/nvidia-started-dennys-now-worth-trillion/"
+  },
+  {
+   "id": "fonte:https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/",
+   "tipo": "fonte",
+   "label": "https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/"
+  },
+  {
+   "id": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "tipo": "post",
+   "label": "playstation-nasceu-de-um-bolo-da-nintendo",
+   "data": "2026-12-12",
+   "score": null
+  },
+  {
+   "id": "cta:PLAYSTATION",
+   "tipo": "cta",
+   "label": "PLAYSTATION"
+  },
+  {
+   "id": "tema:Sony",
+   "tipo": "tema",
+   "label": "Sony"
+  },
+  {
+   "id": "tema:Super Nintendo",
+   "tipo": "tema",
+   "label": "Super Nintendo"
+  },
+  {
+   "id": "fonte:https://www.videogameschronicle.com/features/playstation-at-30-the-betrayal-and-revenge-story-of-the-ps1/",
+   "tipo": "fonte",
+   "label": "https://www.videogameschronicle.com/features/playstation-at-30-the-betrayal-and-revenge-story-of-the-ps1/"
+  },
+  {
+   "id": "fonte:https://gameinformer.com/feature/2019/12/03/the-first-25-years-a-playstation-oral-history",
+   "tipo": "fonte",
+   "label": "https://gameinformer.com/feature/2019/12/03/the-first-25-years-a-playstation-oral-history"
+  },
+  {
+   "id": "fonte:https://techradar.com/news/the-ultimate-console-war-how-sony-beat-nintendo-and-sega-at-their-own-game",
+   "tipo": "fonte",
+   "label": "https://techradar.com/news/the-ultimate-console-war-how-sony-beat-nintendo-and-sega-at-their-own-game"
+  },
+  {
+   "id": "2026-12-10-primeira-gpu-do-mundo-geforce-256",
+   "tipo": "post",
+   "label": "primeira-gpu-do-mundo-geforce-256",
+   "data": "2026-12-11",
+   "score": null
+  },
+  {
+   "id": "cta:GPU",
+   "tipo": "cta",
+   "label": "GPU"
+  },
+  {
+   "id": "fonte:https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+   "tipo": "fonte",
+   "label": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/"
+  },
+  {
+   "id": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "tipo": "post",
+   "label": "siri-nasceu-num-projeto-da-darpa",
+   "data": "2026-12-14",
+   "score": null
+  },
+  {
+   "id": "tema:Apple",
+   "tipo": "tema",
+   "label": "Apple"
+  },
+  {
+   "id": "tema:SRI",
+   "tipo": "tema",
+   "label": "SRI"
+  },
+  {
+   "id": "tema:DARPA",
+   "tipo": "tema",
+   "label": "DARPA"
+  },
+  {
+   "id": "tema:iPhone 4S",
+   "tipo": "tema",
+   "label": "iPhone 4S"
+  },
+  {
+   "id": "fonte:https://www.sri.com/case-studies/siri/",
+   "tipo": "fonte",
+   "label": "https://www.sri.com/case-studies/siri/"
+  },
+  {
+   "id": "fonte:https://www.technologyreview.com/2011/10/04/21478/apples-new-iphone-would-like-to-talk/",
+   "tipo": "fonte",
+   "label": "https://www.technologyreview.com/2011/10/04/21478/apples-new-iphone-would-like-to-talk/"
+  },
+  {
+   "id": "fonte:https://macrumors.com/2026/10/14/apple-launched-iphone-4s-15-years-ago/",
+   "tipo": "fonte",
+   "label": "https://macrumors.com/2026/10/14/apple-launched-iphone-4s-15-years-ago/"
+  },
+  {
+   "id": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "tipo": "post",
+   "label": "trailer-do-gta-6-475-milhoes-em-um-dia",
+   "data": "2026-12-12",
+   "score": null
+  },
+  {
+   "id": "cta:TRAILER",
+   "tipo": "cta",
+   "label": "TRAILER"
+  },
+  {
+   "id": "tema:trailer",
+   "tipo": "tema",
+   "label": "trailer"
+  },
+  {
+   "id": "tema:views",
+   "tipo": "tema",
+   "label": "views"
+  },
+  {
+   "id": "fonte:https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours",
+   "tipo": "fonte",
+   "label": "https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours"
+  },
+  {
+   "id": "fonte:https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/",
+   "tipo": "fonte",
+   "label": "https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/"
+  },
+  {
+   "id": "fonte:https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/",
+   "tipo": "fonte",
+   "label": "https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/"
   }
  ],
  "links": [
@@ -10887,6 +11259,50 @@
    "target": "2026-12-07-windows-melhor-c3"
   },
   {
+   "source": "rede:instagram",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
    "source": "rede:tiktok",
    "target": "2026-11-01-anthropic-ipo-p3"
   },
@@ -12321,6 +12737,50 @@
   {
    "source": "rede:tiktok",
    "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
    "source": "rede:youtube",
@@ -13935,6 +14395,50 @@
    "target": "2026-12-07-windows-melhor-c3"
   },
   {
+   "source": "horario:20h",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
    "source": "2026-11-01-github-agentes",
    "target": "tema:programação"
   },
@@ -14531,6 +15035,10 @@
    "target": "2026-11-19-siri-2011-a-assistente-que-entrou-no-bolso"
   },
   {
+   "source": "cta:SIRI",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
    "source": "tema:IA no celular",
    "target": "2026-11-02-ferramentas-gratis"
   },
@@ -14829,6 +15337,18 @@
   {
    "source": "tema:jogos",
    "target": "2026-12-07-cortar-gameplay-c3"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
   },
   {
    "source": "2026-11-02-gemini-carbon",
@@ -16731,6 +17251,50 @@
    "target": "2026-12-07-windows-melhor-c3"
   },
   {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
    "source": "empresa:Anthropic (Claude)",
    "target": "2026-11-07-5-skills"
   },
@@ -18401,6 +18965,50 @@
   {
    "source": "pilar:reel",
    "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
    "source": "formato:palco",
@@ -20139,6 +20747,10 @@
    "target": "2026-11-16-nvidia-nasceu-numa-lanchonete"
   },
   {
+   "source": "fonte:https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
    "source": "2026-11-09-internet-somada",
    "target": "cta:INTERNET"
   },
@@ -20933,6 +21545,10 @@
   {
    "source": "cta:GTA",
    "target": "2026-11-23-editar-video-do-gta-6-sozinho-cinco-programas-gratis-do-github"
+  },
+  {
+   "source": "cta:GTA",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
   },
   {
    "source": "2026-11-12-ia-esquece-o-comeco",
@@ -22603,6 +23219,10 @@
    "target": "fonte:https://en.wikipedia.org/wiki/Nvidia"
   },
   {
+   "source": "cta:DENNYS",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
    "source": "tema:Nvidia",
    "target": "2026-11-16-nvidia-perdeu-o-chefe"
   },
@@ -22701,6 +23321,14 @@
   {
    "source": "tema:Nvidia",
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "tema:Nvidia",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "tema:Nvidia",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
   },
   {
    "source": "tema:história",
@@ -22823,6 +23451,50 @@
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
+   "source": "tema:história",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
    "source": "tema:GPU",
    "target": "2026-11-16-por-que-a-placa-de-video-roda-ia"
   },
@@ -22831,8 +23503,20 @@
    "target": "2026-11-21-5-coisas-pra-saber-antes-de-comprar-placa-pra-ia"
   },
   {
+   "source": "tema:GPU",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "tema:GPU",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
    "source": "tema:AlexNet",
    "target": "2026-11-17-alexnet-2012-a-ia-aprendeu-a-ver"
+  },
+  {
+   "source": "tema:AlexNet",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
   },
   {
    "source": "2026-11-16-nvidia-perdeu-o-chefe",
@@ -22901,6 +23585,10 @@
   {
    "source": "tema:Jensen Huang",
    "target": "2026-11-17-nvidia-nasceu-numa-mesa-de-lanchonete"
+  },
+  {
+   "source": "tema:Jensen Huang",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
   },
   {
    "source": "fonte:https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
@@ -23197,6 +23885,22 @@
   {
    "source": "tema:IA",
    "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
   },
   {
    "source": "2026-11-16-por-que-a-placa-de-video-roda-ia",
@@ -23673,6 +24377,14 @@
   {
    "source": "tema:assistente",
    "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
   },
   {
    "source": "tema:kit",
@@ -24583,6 +25295,50 @@
    "target": "2026-12-07-windows-melhor-c3"
   },
   {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
    "source": "tema:github",
    "target": "2026-11-18-ia-no-pc-sem-placa-nvidia"
   },
@@ -25087,6 +25843,10 @@
    "target": "2026-11-19-clipe-do-word-o-assistente-que-todo-mundo-odiou"
   },
   {
+   "source": "tema:Clippy",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
+  },
+  {
    "source": "tema:Microsoft",
    "target": "2026-11-19-clipe-do-word-o-assistente-que-todo-mundo-odiou"
   },
@@ -25125,6 +25885,10 @@
   {
    "source": "tema:Microsoft",
    "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
   },
   {
    "source": "fonte:https://en.wikipedia.org/wiki/Office_Assistant",
@@ -25225,6 +25989,14 @@
   {
    "source": "tema:GTA 6",
    "target": "2026-11-23-editar-video-do-gta-6-sozinho-cinco-programas-gratis-do-github"
+  },
+  {
+   "source": "tema:GTA 6",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "tema:GTA 6",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
    "source": "tema:lançamento",
@@ -25331,6 +26103,10 @@
    "target": "2026-11-23-5-consoles-que-mudaram-o-jogo"
   },
   {
+   "source": "tema:PlayStation",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
    "source": "2026-11-17-nvidia-nasceu-numa-mesa-de-lanchonete",
    "target": "cta:MESA"
   },
@@ -25353,6 +26129,10 @@
   {
    "source": "fonte:https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554",
    "target": "2026-11-20-5-viradas-da-nvidia-da-lanchonete-ao-escandalo"
+  },
+  {
+   "source": "fonte:https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554",
+   "target": "2026-12-10-nvidia-nasceu-numa-lanchonete"
   },
   {
    "source": "2026-11-17-por-que-a-ia-erra-letras-de-morango",
@@ -25635,8 +26415,24 @@
    "target": "2026-11-20-5-numeros-do-gta-que-assustam"
   },
   {
+   "source": "tema:recorde",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
+   "source": "tema:recorde",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
+   "source": "fonte:https://www.guinnessworldrecords.com/news/2013/10/confirmed-grand-theft--auto-breaks-six-sales-world-records-51900",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
+  },
+  {
    "source": "fonte:https://www.engadget.com/2013-09-20-grand-theft-auto-5-sales-surpass-1-billion.html",
    "target": "2026-11-20-5-numeros-do-gta-que-assustam"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2013-09-20-grand-theft-auto-5-sales-surpass-1-billion.html",
+   "target": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia"
   },
   {
    "source": "2026-11-18-gta6-5-coisas-antes-da-meia-noite",
@@ -25875,6 +26671,10 @@
    "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
   },
   {
+   "source": "cta:DOTA",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
    "source": "tema:Dota 2",
    "target": "2026-11-18-openai-five-vence-os-campeoes-de-dota"
   },
@@ -25891,6 +26691,10 @@
    "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
   },
   {
+   "source": "tema:Dota 2",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
    "source": "tema:OpenAI Five",
    "target": "2026-11-18-openai-five-vence-os-campeoes-de-dota"
   },
@@ -25905,6 +26709,10 @@
   {
    "source": "tema:OpenAI Five",
    "target": "2026-12-03-uma-ia-venceu-os-campeoes-do-mundo-num-jogo-que-ninguem-achava-possive"
+  },
+  {
+   "source": "tema:OpenAI Five",
+   "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
   },
   {
    "source": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions/",
@@ -26389,6 +27197,10 @@
   {
    "source": "tema:Siri",
    "target": "2026-11-21-5-assistentes-que-todo-mundo-conheceu"
+  },
+  {
+   "source": "tema:Siri",
+   "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
   },
   {
    "source": "tema:iPhone",
@@ -27113,6 +27925,10 @@
   {
    "source": "2026-11-21-5-assistentes-que-todo-mundo-conheceu",
    "target": "tema:ChatGPT"
+  },
+  {
+   "source": "cta:CLIPPY",
+   "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
   },
   {
    "source": "tema:ChatGPT",
@@ -28385,6 +29201,14 @@
   {
    "source": "2026-11-23-5-consoles-que-mudaram-o-jogo",
    "target": "fonte:https://www.playstation.com/"
+  },
+  {
+   "source": "tema:videogame",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "tema:Nintendo",
+   "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
   },
   {
    "source": "2026-11-23-5-datas-da-ia-que-voce-precisa-saber",
@@ -30359,6 +31183,14 @@
    "target": "2026-12-03-zero-derrotas-em-100-partidas-contra-o-melhor-do-xadrez"
   },
   {
+   "source": "tema:DeepMind",
+   "target": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela"
+  },
+  {
+   "source": "tema:DeepMind",
+   "target": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft"
+  },
+  {
    "source": "fonte:https://arxiv.org/abs/1712.01815",
    "target": "2026-12-03-ela-aprendeu-xadrez-sozinha-e-ninguem-mostrou-nenhuma-jogada"
   },
@@ -31157,6 +31989,254 @@
   {
    "source": "tema:pendrive",
    "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
+   "source": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava",
+   "target": "tema:Office 97"
+  },
+  {
+   "source": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava",
+   "target": "tema:Copilot"
+  },
+  {
+   "source": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava",
+   "target": "fonte:https://www.tomshardware.com/software/windows/clippy-microsofts-hapless-office-assistant-was-retired-25-years-ago-today-its-irritating-spirit-lives-on-in-100-copilots"
+  },
+  {
+   "source": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava",
+   "target": "fonte:https://www.eweek.com/mobile/microsoft-gives-clippy-the-ax/"
+  },
+  {
+   "source": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava",
+   "target": "fonte:https://www.theregister.com/2023/06/12/clippy_designer_embarrassed"
+  },
+  {
+   "source": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia",
+   "target": "tema:GTA 5"
+  },
+  {
+   "source": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia",
+   "target": "tema:Guinness"
+  },
+  {
+   "source": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia",
+   "target": "tema:Rockstar"
+  },
+  {
+   "source": "2026-12-10-gta-5-ganhou-815-milhoes-em-um-dia",
+   "target": "fonte:https://gematsu.com/2013/09/grand-theft-auto-v-sales-surpass-1-billion-in-first-three-days"
+  },
+  {
+   "source": "tema:Rockstar",
+   "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "cta:ATARI"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "tema:DQN"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "tema:Atari"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "tema:Breakout"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "fonte:https://research.google/blog/from-pixels-to-actions-human-level-control-through-deep-reinforcement-learning/"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "fonte:https://www.doi.org/10.1038/NATURE14236"
+  },
+  {
+   "source": "2026-12-10-ia-aprendeu-atari-so-olhando-a-tela",
+   "target": "fonte:https://www.pcworld.com/article/432091/google-ai-program-masters-classic-atari-video-games.html"
+  },
+  {
+   "source": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "target": "cta:STARCRAFT"
+  },
+  {
+   "source": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "target": "tema:AlphaStar"
+  },
+  {
+   "source": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "target": "tema:StarCraft II"
+  },
+  {
+   "source": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "target": "fonte:https://deepmind.google/discover/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning/"
+  },
+  {
+   "source": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "target": "fonte:https://www.nature.com/articles/s41586-019-1724-z"
+  },
+  {
+   "source": "2026-12-10-ia-chegou-ao-grandmaster-do-starcraft",
+   "target": "fonte:https://www.pcgamer.com/au/deepminds-alphastar-ai-is-now-a-full-blown-starcraft-2-grandmaster/"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "cta:ARTE"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "tema:Midjourney"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "tema:arte"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "tema:Colorado"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "tema:concurso"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "fonte:https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "fonte:https://www.cbsnews.com/colorado/news/ai-created-art-exhibit-first-place-colorado-state-fair-causing-controversy-jason-allen/"
+  },
+  {
+   "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
+   "target": "fonte:https://wtop.com/arts/2022/09/ai-won-an-art-contest-and-artists-are-furious/"
+  },
+  {
+   "source": "2026-12-10-ia-venceu-os-campeoes-de-dota-2",
+   "target": "tema:OG"
+  },
+  {
+   "source": "2026-12-10-ia-venceu-os-campeoes-de-dota-2",
+   "target": "fonte:https://openai.com/index/openai-five-defeats-dota-2-world-champions"
+  },
+  {
+   "source": "2026-12-10-ia-venceu-os-campeoes-de-dota-2",
+   "target": "fonte:https://www.engadget.com/2019/04/14/openai-ai-defeats-dota-2-esports-team/"
+  },
+  {
+   "source": "2026-12-10-ia-venceu-os-campeoes-de-dota-2",
+   "target": "fonte:https://gameinformer.com/2019/04/13/ai-powered-dota-2-team-beats-world-champions-now-taking-on-challengers"
+  },
+  {
+   "source": "2026-12-10-nvidia-nasceu-numa-lanchonete",
+   "target": "tema:Denny's"
+  },
+  {
+   "source": "2026-12-10-nvidia-nasceu-numa-lanchonete",
+   "target": "tema:GeForce 256"
+  },
+  {
+   "source": "2026-12-10-nvidia-nasceu-numa-lanchonete",
+   "target": "fonte:https://fortune.com/2023/06/01/nvidia-started-dennys-now-worth-trillion/"
+  },
+  {
+   "source": "2026-12-10-nvidia-nasceu-numa-lanchonete",
+   "target": "fonte:https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/"
+  },
+  {
+   "source": "tema:GeForce 256",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "fonte:https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/",
+   "target": "2026-12-10-primeira-gpu-do-mundo-geforce-256"
+  },
+  {
+   "source": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "target": "cta:PLAYSTATION"
+  },
+  {
+   "source": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "target": "tema:Sony"
+  },
+  {
+   "source": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "target": "tema:Super Nintendo"
+  },
+  {
+   "source": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "target": "fonte:https://www.videogameschronicle.com/features/playstation-at-30-the-betrayal-and-revenge-story-of-the-ps1/"
+  },
+  {
+   "source": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "target": "fonte:https://gameinformer.com/feature/2019/12/03/the-first-25-years-a-playstation-oral-history"
+  },
+  {
+   "source": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo",
+   "target": "fonte:https://techradar.com/news/the-ultimate-console-war-how-sony-beat-nintendo-and-sega-at-their-own-game"
+  },
+  {
+   "source": "2026-12-10-primeira-gpu-do-mundo-geforce-256",
+   "target": "cta:GPU"
+  },
+  {
+   "source": "2026-12-10-primeira-gpu-do-mundo-geforce-256",
+   "target": "fonte:https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "tema:Apple"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "tema:SRI"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "tema:DARPA"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "tema:iPhone 4S"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "fonte:https://www.sri.com/case-studies/siri/"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "fonte:https://www.technologyreview.com/2011/10/04/21478/apples-new-iphone-would-like-to-talk/"
+  },
+  {
+   "source": "2026-12-10-siri-nasceu-num-projeto-da-darpa",
+   "target": "fonte:https://macrumors.com/2026/10/14/apple-launched-iphone-4s-15-years-ago/"
+  },
+  {
+   "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "target": "cta:TRAILER"
+  },
+  {
+   "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "target": "tema:trailer"
+  },
+  {
+   "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "target": "tema:views"
+  },
+  {
+   "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "target": "fonte:https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours"
+  },
+  {
+   "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "target": "fonte:https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/"
+  },
+  {
+   "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
+   "target": "fonte:https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/"
   }
  ]
 }

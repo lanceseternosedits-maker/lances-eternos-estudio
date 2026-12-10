@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "GPU",
+ "tese": "A placa de videogame de 1999 que a Nvidia chamou de primeira GPU",
+ "conceito": "historia: contagem 5→1; a placa de videogame de 1999 que virou o chip da IA; quarto de adolescente de 1999, PC de torre, mascote de fone gamer",
+ "brinde": "Links das fontes + prompt \"Explique como meu PC roda jogos, com 3 analogias do dia a dia\".",
+ "fontes": [
+  "https://www.computinghistory.org.uk/det/32766/Nvidia-releases-GeForce-256/",
+  "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+  "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+ ],
+ "prova_viral": "computinghistory.org.uk (texto lido): lançamento 11/10/1999, \"primeira GPU\" é o termo da Nvidia, mínimo de 10 milhões de polígonos/s. AlexNet (NeurIPS 2012): treinado em 2 GPUs Nvidia (conferir no artigo antes de produzir). Rende agora: semana Nvidia (Huang no Congresso, 10/12).",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A PLACA DE VIDEOGAME QUE VIROU CÉREBRO DA IA",
+   "fala": "Uma placa de videogame de 1999 mudou o mundo. Hoje ela treina IA.",
+   "legenda": "Uma placa de videogame de 1999 mudou o mundo. Hoje ela treina IA.",
+   "visual": "A PLACA DE VIDEOGAME DE 1999 QUE A NVIDIA CHAMOU DE PRIMEIRA GPU",
+   "itens": "primeira-gpu-do-mundo-geforce-256",
+   "etiqueta": [
+    "A PLACA DE VIDEOGAME QUE VIROU CÉREBRO DA IA",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Outubro de 1999",
+   "fala": "Quinto: Outubro de 1999. Sai a GeForce 256.",
+   "legenda": "Quinto: Outubro de 1999. Sai a GeForce 256.",
+   "visual": "Caixa da GeForce 256 sendo aberta.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Chip único",
+   "fala": "Quarto: Chip único. Luz e formas do jogo juntas.",
+   "legenda": "Quarto: Chip único. Luz e formas do jogo juntas.",
+   "visual": "Chip com setas de luz e triângulos.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Nome de marketing",
+   "fala": "Terceiro: Primeira GPU, nome que a Nvidia deu. Essa é legalzinha… comenta GPU que eu mando a fonte.",
+   "legenda": "Terceiro: Primeira GPU, nome que a Nvidia deu. Essa é legalzinha… comenta GPU que eu mando a fonte.",
+   "visual": "Etiqueta GPU colada na caixa.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "10 milhões",
+   "fala": "Segundo: Dez milhões de polígonos por segundo, no mínimo.",
+   "legenda": "Segundo: Dez milhões de polígonos por segundo, no mínimo.",
+   "visual": "Contador girando até 10 milhões.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Virou IA",
+   "fala": "E o primeiro: Em 2012, o AlexNet treinou em duas placas de videogame da Nvidia.",
+   "legenda": "E o primeiro: Em 2012, o AlexNet treinou em duas placas de videogame da Nvidia.",
+   "visual": "Duas placas de vídeo dentro de um PC.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta GPU e me segue. Qual foi o primeiro jogo no seu PC?",
+   "legenda": "Salva pra contar. Comenta GPU e me segue. Qual foi o primeiro jogo no seu PC?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "b) carimbo batendo",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "e) glitch RGB",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "b) pódio",
+  "tipografia": "d) Press Start 2P",
+  "mascote": "de fone gamer, montando o PC",
+  "cenario": "quarto de 1999 com monitor de tubo e pôster de jogo"
+ },
+ "palavras": 88,
+ "duracao_estimada_s": 31.4
+}

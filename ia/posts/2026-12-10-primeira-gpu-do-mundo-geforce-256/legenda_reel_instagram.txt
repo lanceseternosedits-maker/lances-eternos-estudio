@@ -1,0 +1,14 @@
+Comenta GPU que eu te mando os links. 💬
+
+A placa de videogame de 1999 que virou o chip da IA. 5 fatos que você pode conferir.
+
+5º Outubro de 1999: lançamento da GeForce 256.
+4º Chip único com luz e formas do jogo.
+3º "Primeira GPU do mundo" é o nome que a Nvidia deu.
+2º Mínimo de 10 milhões de polígonos por segundo.
+1º 2012: o AlexNet treinou em duas placas de videogame da Nvidia.
+
+Fontes: computinghistory.org.uk, Engadget, NeurIPS 2012. Perfil independente, sem ligação com as empresas citadas.
+Animação e voz feitas com IA.
+
+#nvidia #gpu #geforce #historia #ia

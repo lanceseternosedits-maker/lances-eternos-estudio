@@ -1,0 +1,128 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "TRAILER",
+ "tese": "O trailer do GTA 6 que passou o Deadpool e o Homem-Aranha em 24 horas",
+ "conceito": "historia: contagem 5→1; o trailer que bateu os de cinema; sala de cinema vazia com tela gigante, mascote de pipoca na mão e óculos 3D",
+ "brinde": "Links das fontes + prompt \"Ache 5 trechos de 20 segundos do meu gameplay com gancho na primeira frase\".",
+ "fontes": [
+  "https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours",
+  "https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/",
+  "https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/"
+ ],
+ "prova_viral": "TechRadar (08/05/2025, texto lido): Rockstar informou 475 milhões de views em todas as plataformas em 24 h; Deadpool e Wolverine 365 mi, Homem-Aranha Sem Volta pra Casa 355,5 mi; trailer 1 teve 93 milhões em 24 h no YouTube. TechCrunch e KitGuru (só títulos) confirmam. Rende agora: GTA 6 saiu em 19/11/2026.",
+ "obs": "",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "UM TRAILER DE JOGO BATEU OS DE CINEMA EM 24 H",
+   "fala": "Um trailer de jogo passou os de cinema em um dia. Foi o do GTA 6.",
+   "legenda": "Um trailer de jogo passou os de cinema em um dia. Foi o do GTA 6.",
+   "visual": "O TRAILER DO GTA 6 QUE PASSOU O DEADPOOL E O HOMEM-ARANHA EM 24 HORAS",
+   "itens": "trailer-do-gta-6-475-milhoes-em-um-dia",
+   "etiqueta": [
+    "UM TRAILER DE JOGO BATEU OS DE CINEMA EM 24 H",
+    "5 FATOS QUE VOCÊ PODE CONFERIR",
+    "E O Nº 1 É BIZARRO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Dezembro de 2023",
+   "fala": "Quinto: Dezembro de 2023. Sai o primeiro trailer.",
+   "legenda": "Quinto: Dezembro de 2023. Sai o primeiro trailer.",
+   "visual": "Tela de cinema com o trailer 1.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "93 milhões",
+   "fala": "Quarto: Noventa e três milhões de views no YouTube, no primeiro dia.",
+   "legenda": "Quarto: Noventa e três milhões de views no YouTube, no primeiro dia.",
+   "visual": "Contador subindo até 93 milhões.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Maio de 2025",
+   "fala": "Terceiro: Maio de 2025, o trailer dois. Essa é legalzinha… comenta TRAILER que eu mando a fonte.",
+   "legenda": "Terceiro: Maio de 2025, o trailer dois. Essa é legalzinha… comenta TRAILER que eu mando a fonte.",
+   "visual": "Calendário virando para maio.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "475 milhões",
+   "fala": "Segundo: Quatrocentos e setenta e cinco milhões de views em um dia, segundo a Rockstar.",
+   "legenda": "Segundo: Quatrocentos e setenta e cinco milhões de views em um dia, segundo a Rockstar.",
+   "visual": "Painel com 475 milhões.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Passou o cinema",
+   "fala": "E o primeiro: Passou o Deadpool e Wolverine.",
+   "legenda": "E o primeiro: Passou o Deadpool e Wolverine.",
+   "visual": "Dois cartazes de cinema perdendo para o placar.",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar. Comenta TRAILER e me segue. Você viu o trailer no dia que saiu?",
+   "legenda": "Salva pra contar. Comenta TRAILER e me segue. Você viu o trailer no dia que saiu?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop para o 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "c) letreiro neon",
+  "nome": "c) máquina de escrever",
+  "contador": "a) número + barra de blocos",
+  "legenda": "b) uma palavra gigante por vez",
+  "transicao": "f) zoom atravessando uma tela",
+  "camera": "d) órbita",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "c) Fraunces",
+  "mascote": "de óculos 3D, comendo pipoca e olhando o placar",
+  "cenario": "sala de cinema vazia com tela gigante"
+ },
+ "palavras": 92,
+ "duracao_estimada_s": 32.9
+}
