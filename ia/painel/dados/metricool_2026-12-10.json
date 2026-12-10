@@ -1,0 +1,46 @@
+{
+ "lido_em": "2026-12-10 07:39",
+ "periodo": [
+  "2026-11-26",
+  "2026-12-10"
+ ],
+ "instagram_campos": [
+  "data_utc",
+  "url",
+  "views",
+  "alcance",
+  "curtidas",
+  "comentarios",
+  "salvamentos",
+  "envios",
+  "tempo_medio_s",
+  "taxa_3s",
+  "titulo",
+  "pasta"
+ ],
+ "instagram": [],
+ "tiktok_campos": [
+  "data_utc",
+  "url",
+  "duracao_s",
+  "views",
+  "curtidas",
+  "comentarios",
+  "envios",
+  "titulo",
+  "pasta"
+ ],
+ "tiktok": [
+  [
+   "20261210090704",
+   "https://www.tiktok.com/@lanceseternoss/video/7717599295767104782",
+   33,
+   21,
+   0,
+   0,
+   0,
+   "5 programas pro Windows limpo",
+   "2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows"
+  ]
+ ]
+}

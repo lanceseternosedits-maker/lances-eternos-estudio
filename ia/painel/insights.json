@@ -1,44 +1,50 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-09 20:35",
- "leitura": "metricool_2026-12-09.json",
- "resumo": "Atualização de 09/12: o chefe mandou postar e os 15 vídeos prontos estão agendados de 10/12 06:00 a 14/12 19:30, 3 por dia. Eles já estavam aprovados no app desde 18–27/11; o atraso foi nosso, as rotinas não aplicaram as decisões.",
+ "em": "2026-12-10 07:39",
+ "leitura": "metricool_2026-12-10.json",
+ "resumo": "Voltamos a publicar: o WINDOWS saiu hoje às 06:00 no Instagram, no story e no TikTok. Ainda é cedo para avaliar: o Metricool não entregou os números do Reel e o TikTok tem 21 views com cerca de 1h30 no ar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "20 dias sem post: volta marcada para 10/12 06:00",
-   "evidencia": "Metricool 25/11–09/12: 0 Reels e 0 TikToks; seguidores 128 → 129. Agenda conferida em 09/12: 45 publicações (15 Reels, 15 TikToks, 15 stories), nenhuma como rascunho. As 15 aprovações no app estavam paradas (aplicada = 0).",
-   "acao": "Comparar os primeiros Reels com 48 h no ar. Toda rotina de produção deve ler as decisões do app antes de dizer que espera o chefe."
+   "titulo": "A volta saiu: primeiro post desde 19/11",
+   "evidencia": "Metricool, 10/12 07:40: Reel WINDOWS, story e TikTok publicados. GOOGLE (12:00) e GTA (19:30) estão pendentes no horário, sem rascunho. Na leitura de 09/12 eram 0 posts em 14 dias.",
+   "acao": "Não mudar roteiro com base no dia de hoje. Primeira avaliação do WINDOWS em 12/12, com 48 h no ar."
   },
   {
    "tipo": "alerta",
-   "titulo": "Roteiros aprovados não viram vídeo: Gemini sem créditos",
-   "evidencia": "Estúdio, madrugada de 09/12: erro 402 (sem créditos) e 7 roteiros sem voz. Os 15 vídeos prontos não dependem disso.",
-   "acao": "O estoque agendado cobre até 14/12. Para ter vídeo a partir de 15/12, o Gemini precisa de créditos; a recarga é decisão do chefe."
-  },
-  {
-   "tipo": "fazer_mais",
-   "titulo": "Volta aberta com marca grande",
-   "evidencia": "Histórico: TV e celular 3.291 views, WINDOWS 2.601, APPLE 'não queria' 1.940, PLAY 1.717. Os 6 Reels de 15–19/11 tiveram mediana de 285 e nenhum passou de 330.",
-   "acao": "WINDOWS sai em 10/12 06:00, GOOGLE às 12:00 e ANDROID em 12/12 09:00. Se passarem de 700 views, repetir marca grande na próxima rodada."
+   "titulo": "Reel WINDOWS ainda sem números",
+   "evidencia": "A busca de Reels de 26/11 a 10/12 voltou vazia, embora o Reel conste como publicado no Metricool. Views, gancho, retenção e salvamentos: sem dado.",
+   "acao": "Conferir na leitura das 19:43. Se continuar vazio em 11/12, verificar a conexão do Instagram no Metricool."
   },
   {
    "tipo": "testar",
-   "titulo": "Manhã x noite com vídeos parecidos",
-   "evidencia": "Últimos 4 Reels: 06h GTA/PS5 281 e GAME 290; 19h30 MARKETING 36 e JOGOS 52. São só 2 de cada lado e com temas diferentes: cedo para culpar o horário.",
-   "acao": "Comparar em 12/12: WINDOWS (10/12 06:00), GOOGLE (12:00) e GTA (19:30), com 48 h no ar."
+   "titulo": "Marca grande na volta: WINDOWS, GOOGLE e GTA",
+   "evidencia": "Histórico: WINDOWS 2.601 views, APPLE 1.940 e PLAY 1.717. Os 6 Reels de 15–19/11 tiveram mediana de 285 e máximo de 328.",
+   "acao": "Com 48 h no ar, passar de 700 views indica repetir marca grande na próxima rodada. Os três também dão a primeira comparação entre 06:00, 12:00 e 19:30, mas com 1 Reel por horário ela não fecha conclusão."
   },
   {
    "tipo": "corrigir",
    "titulo": "Gancho forte precisa virar salvamento",
-   "evidencia": "GTA/PS5: 63,6% passam dos 3 s, 281 views, 0 salvos e 0 envios. GAME: 43,8% nos 3 s, 290 views e 3 salvos. MARKETING: 41,2% e 0 salvos.",
-   "acao": "Próximos roteiros: lista final dos 5 legível, 'salva' na fala e CTA na nº 3. Manter 25–32 s: os 15 prontos têm de 30,8 a 34,0 s, dentro do máximo de 35."
+   "evidencia": "Sem dado novo. Última medição: GTA/PS5 com 63,6% passando dos 3 s, 281 views, 0 salvos e 0 envios; GAME com 43,8%, 290 views e 3 salvos.",
+   "acao": "Nos próximos roteiros: lista final dos 5 legível, \"salva\" na fala, CTA na nº 3 e 25–32 s."
   },
   {
    "tipo": "alerta",
-   "titulo": "Categorias e TikTok: sem dado novo para comparar",
-   "evidencia": "Última comparação (08–14/11, mediana): 🆕 432 em 23 Reels, 📜 267 em 5, ⚙️ 258 em 6. TikTok de 17–19/11: 81, 9, 7 e 3 views, 0 envios.",
-   "acao": "Manter 🆕 contagem na volta e o TikTok só como espelho. Rever 📜 e ⚙️ depois de pelo menos 3 Reels novos de cada."
+   "titulo": "Falta vídeo a partir de 15/12",
+   "evidencia": "Agenda cheia só até 14/12 19:30. Estúdio, 10/12 01:14: 7 roteiros sem voz por falta de créditos no Gemini (erro 402). Rodada de hoje: 11 candidatos 📜, 0 acima do corte de 56%.",
+   "acao": "A recarga do Gemini é decisão do chefe. Na próxima rodada, priorizar 🆕 contagem com marca grande."
+  },
+  {
+   "tipo": "testar",
+   "titulo": "Categorias e TikTok: cedo para concluir",
+   "evidencia": "Última comparação (08–14/11, mediana): 🆕 432 em 23 Reels, 📜 267 em 5, ⚙️ 258 em 6. TikTok WINDOWS: 21 views, 0 curtidas, 0 comentários e 0 envios em cerca de 1h30; mediana de 15–19/11: 29,5.",
+   "acao": "Manter 🆕 contagem e o TikTok como espelho. Rever 📜 e ⚙️ só com pelo menos 3 Reels novos de cada."
   }
+ ],
+ "semanas": [
+  "As duas últimas semanas com Reels medidos são 08–14/11 e 15–19/11; dezembro ainda não tem Reel medido.",
+  "Reels: 34 → 6. Views somadas: 23.667 → 1.278. Mediana por Reel: 411 → 285.",
+  "Acima de 1.000 views: 7 → 0.",
+  "Gancho quase igual (44,7% → 44,4% passam dos 3 s); salvar caiu de 1,9% para 0,7% e enviar de 0,6% para 0,0%."
  ]
 }
