@@ -1,28 +1,145 @@
 {
- "gerado_em": "2026-12-10 19:39",
- "leitura": "metricool_2026-12-10.json",
- "lido_em": "2026-12-10 19:39",
+ "gerado_em": "2026-12-11 07:38",
+ "leitura": "metricool_2026-12-11.json",
+ "lido_em": "2026-12-11 07:40",
  "periodo": [
-  "2026-11-26",
-  "2026-12-10"
+  "2026-11-27",
+  "2026-12-11"
  ],
  "totais": {
-  "reels_medidos": 0,
-  "views_ig": 0,
-  "alcance_ig": 0,
-  "salvamentos": 0,
-  "envios": 0,
-  "comentarios": 0,
-  "mediana_views_ig": 1,
+  "reels_medidos": 3,
+  "views_ig": 1010,
+  "alcance_ig": 807,
+  "salvamentos": 25,
+  "envios": 9,
+  "comentarios": 9,
+  "mediana_views_ig": 179,
   "views_tiktok_video": 21,
   "mediana_tiktok_video": 21,
   "mediana_tiktok_fotos": null
  },
- "reels": [],
- "por_formato": [],
- "por_categoria": [],
- "por_faixa": [],
- "insights_auto": [],
+ "reels": [
+  {
+   "pasta": "2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows",
+   "titulo": "5 programas pro Windows limpo",
+   "url": "https://www.instagram.com/reel/Dgwy3knC48n/",
+   "quando": "2026-12-10 06:08",
+   "faixa": "manhã (6–11h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 700,
+   "alcance": 558,
+   "curtidas": 20,
+   "comentarios": 5,
+   "salvamentos": 20,
+   "envios": 8,
+   "tempo_medio_s": 10.416,
+   "duracao_s": 33.7,
+   "assistido_pct": 30.9,
+   "passou_3s_pct": 43.7,
+   "salvar_pct": 3.6,
+   "enviar_pct": 1.4,
+   "comentar_pct": 0.9,
+   "tiktok_views": 21,
+   "vs_mediana": 3.9
+  },
+  {
+   "pasta": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google",
+   "titulo": "O que o Google não queria",
+   "url": "https://www.instagram.com/reel/DgxcTZKBNTM/",
+   "quando": "2026-12-10 12:10",
+   "faixa": "tarde (12–17h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 179,
+   "alcance": 138,
+   "curtidas": 8,
+   "comentarios": 3,
+   "salvamentos": 4,
+   "envios": 1,
+   "tempo_medio_s": 6.982,
+   "duracao_s": 33.4,
+   "assistido_pct": 20.9,
+   "passou_3s_pct": 44.2,
+   "salvar_pct": 2.9,
+   "enviar_pct": 0.7,
+   "comentar_pct": 2.2,
+   "tiktok_views": null,
+   "vs_mediana": 1.0
+  },
+  {
+   "pasta": "2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github",
+   "titulo": "5 programas pra editar vídeo do GTA 6",
+   "url": "https://www.instagram.com/reel/DgyO0wRypdP/",
+   "quando": "2026-12-10 19:31",
+   "faixa": "noite (18h+)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 131,
+   "alcance": 111,
+   "curtidas": 2,
+   "comentarios": 1,
+   "salvamentos": 1,
+   "envios": 0,
+   "tempo_medio_s": 5.688,
+   "duracao_s": 32.6,
+   "assistido_pct": 17.4,
+   "passou_3s_pct": 46.5,
+   "salvar_pct": 0.9,
+   "enviar_pct": 0.0,
+   "comentar_pct": 0.9,
+   "tiktok_views": null,
+   "vs_mediana": 0.7
+  }
+ ],
+ "por_formato": [
+  {
+   "nome": "contagem (formato 3)",
+   "n": 3,
+   "mediana_views": 179,
+   "salvar_pct": 2.9,
+   "passou_3s_pct": 44.2
+  }
+ ],
+ "por_categoria": [
+  {
+   "nome": "novidade",
+   "n": 3,
+   "mediana_views": 179,
+   "salvar_pct": 2.9,
+   "passou_3s_pct": 44.2
+  }
+ ],
+ "por_faixa": [
+  {
+   "nome": "manhã (6–11h)",
+   "n": 1,
+   "mediana_views": 700,
+   "salvar_pct": 3.6,
+   "passou_3s_pct": 43.7
+  },
+  {
+   "nome": "tarde (12–17h)",
+   "n": 1,
+   "mediana_views": 179,
+   "salvar_pct": 2.9,
+   "passou_3s_pct": 44.2
+  },
+  {
+   "nome": "noite (18h+)",
+   "n": 1,
+   "mediana_views": 131,
+   "salvar_pct": 0.9,
+   "passou_3s_pct": 46.5
+  }
+ ],
+ "insights_auto": [
+  "Melhor Reel: 5 programas pro Windows limpo com 700 views (3,9× a mediana); salvamento 3,6% e envio 1,4% do alcance.",
+  "Gancho: só 44,2% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
+  "Retenção: quem fica assiste em média 21% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
+  "O público salva (2,9% do alcance) mais do que comenta (0,9%). Conteúdo útil funciona; o comentário ainda é o ponto fraco.",
+  "TikTok travado: mediana de 21 views por vídeo contra 179 no Instagram."
+ ],
  "semana_x_semana": {
   "semanas": [
    {
@@ -48,7 +165,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 34.7,
+    "idade_mediana_dias": 35.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -100,7 +217,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 30.4,
+    "idade_mediana_dias": 30.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -156,7 +273,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 22.8,
+    "idade_mediana_dias": 23.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -180,6 +297,54 @@
     "tiktok_videos": 6,
     "tiktok_views": 206,
     "tiktok_mediana": 29.5
+   },
+   {
+    "nome": "S2 dez",
+    "de_iso": "2026-12-08",
+    "de": "08/12",
+    "ate": "10/12",
+    "ate_nominal": "14/12",
+    "completa": false,
+    "dias": 3,
+    "reels": 3,
+    "reels_por_dia": 1.0,
+    "views": 1010,
+    "views_por_dia": 337,
+    "mediana_views": 179,
+    "media_views": 337,
+    "acima_1000": 0,
+    "alcance": 807,
+    "salvamentos": 25,
+    "envios": 9,
+    "comentarios": 9,
+    "salvar_pct": 3.1,
+    "enviar_pct": 1.1,
+    "comentar_pct": 1.1,
+    "passou_3s_pct": 44.2,
+    "idade_mediana_dias": 0.8,
+    "top": [
+     {
+      "titulo": "5 programas pro Windows limpo",
+      "views": 700
+     },
+     {
+      "titulo": "O que o Google não queria",
+      "views": 179
+     },
+     {
+      "titulo": "5 programas pra editar vídeo do GTA 6",
+      "views": 131
+     }
+    ],
+    "por_categoria": {
+     "novidade": {
+      "n": 3,
+      "mediana_views": 179
+     }
+    },
+    "tiktok_videos": 1,
+    "tiktok_views": 21,
+    "tiktok_mediana": 21
    }
   ],
   "dias": [
@@ -278,6 +443,12 @@
     "reels": 2,
     "views": 313,
     "mediana": 156
+   },
+   {
+    "data": "2026-12-10",
+    "reels": 3,
+    "views": 1010,
+    "mediana": 179
    }
   ]
  },

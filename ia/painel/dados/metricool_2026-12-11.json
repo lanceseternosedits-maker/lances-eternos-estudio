@@ -1,0 +1,89 @@
+{
+ "lido_em": "2026-12-11 07:40",
+ "periodo": [
+  "2026-11-27",
+  "2026-12-11"
+ ],
+ "instagram_campos": [
+  "data_utc",
+  "url",
+  "views",
+  "alcance",
+  "curtidas",
+  "comentarios",
+  "salvamentos",
+  "envios",
+  "tempo_medio_s",
+  "taxa_3s",
+  "titulo",
+  "pasta"
+ ],
+ "instagram": [
+  [
+   "20261210090849",
+   "https://www.instagram.com/reel/Dgwy3knC48n/",
+   700,
+   558,
+   20,
+   5,
+   20,
+   8,
+   10.416,
+   43.7,
+   "5 programas pro Windows limpo",
+   "2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows"
+  ],
+  [
+   "20261210151035",
+   "https://www.instagram.com/reel/DgxcTZKBNTM/",
+   179,
+   138,
+   8,
+   3,
+   4,
+   1,
+   6.982,
+   44.2,
+   "O que o Google não queria",
+   "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google"
+  ],
+  [
+   "20261210223120",
+   "https://www.instagram.com/reel/DgyO0wRypdP/",
+   131,
+   111,
+   2,
+   1,
+   1,
+   0,
+   5.688,
+   46.5,
+   "5 programas pra editar vídeo do GTA 6",
+   "2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github"
+  ]
+ ],
+ "tiktok_campos": [
+  "data_utc",
+  "url",
+  "duracao_s",
+  "views",
+  "curtidas",
+  "comentarios",
+  "envios",
+  "titulo",
+  "pasta"
+ ],
+ "tiktok": [
+  [
+   "20261210090704",
+   "https://www.tiktok.com/@lanceseternoss/video/7717599295767104782",
+   33,
+   21,
+   0,
+   0,
+   0,
+   "5 programas pro Windows limpo",
+   "2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows"
+  ]
+ ]
+}

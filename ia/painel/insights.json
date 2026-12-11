@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-10 19:39",
- "leitura": "metricool_2026-12-10.json",
- "resumo": "Os 3 Reels de hoje saíram (WINDOWS 06:00, GOOGLE 12:00, GTA 19:30), com story e TikTok, mas o Metricool ainda não devolve números de nenhum Reel. Ainda é cedo: só o TikTok WINDOWS tem leitura, 21 views e nenhuma interação em ~13 h.",
+ "em": "2026-12-11 07:42",
+ "leitura": "metricool_2026-12-11.json",
+ "resumo": "Os números voltaram: WINDOWS fez 700 views em ~22 h, mais que o dobro do platô de ~300 de 15–19/11, com 20 salvos e 8 envios. GOOGLE (179 em ~16 h) e GTA (131 em ~9 h) ainda têm pouco tempo no ar para conclusão.",
  "itens": [
   {
-   "tipo": "alerta",
-   "titulo": "Volta confirmada: 3 Reels no ar hoje",
-   "evidencia": "Metricool, 10/12 19:39: Reels WINDOWS (06:00), GOOGLE (12:00) e GTA (19:30) publicados no Instagram e no TikTok, com stories de 06:15 e 12:15; story de 19:45 pendente no horário. De manhã, GOOGLE e GTA ainda estavam pendentes.",
-   "acao": "Não mudar roteiro com base no dia de hoje. Primeira avaliação do WINDOWS em 12/12, com 48 h no ar."
+   "tipo": "fazer_mais",
+   "titulo": "WINDOWS já furou o platô",
+   "evidencia": "WINDOWS (06:00): 700 views, 558 de alcance, 20 curtidas, 20 salvos (3,6% do alcance), 8 envios, 5 comentários em ~22 h. Platô de 15–19/11: mediana 285, máximo 328. Leitura anterior: Reels sem número nenhum.",
+   "acao": "Próxima rodada: priorizar contagem de 5 programas grátis com objeto de casa/PC + marca grande (Windows, Microsoft) e aviso de uso seguro, 25–32 s."
   },
   {
-   "tipo": "alerta",
-   "titulo": "Reels sem números há 13 h",
-   "evidencia": "A busca de Reels de 26/11 a 10/12 voltou vazia de novo, com os 3 Reels marcados como publicados. No TikTok só o WINDOWS aparece (GOOGLE e GTA ainda não). Views, gancho, retenção e salvamentos: sem dado.",
-   "acao": "Se a leitura de 11/12 07:40 continuar vazia com o WINDOWS 24 h no ar, verificar a conexão do Instagram no Metricool."
-  },
-  {
-   "tipo": "testar",
-   "titulo": "Marca grande na volta: WINDOWS, GOOGLE e GTA",
-   "evidencia": "Histórico: WINDOWS 2.601 views, APPLE 1.940 e PLAY 1.717. Os 6 Reels de 15–19/11 tiveram mediana de 285 e máximo de 328.",
-   "acao": "Com 48 h no ar, passar de 700 views indica repetir marca grande na próxima rodada. Os três também dão a primeira comparação entre 06:00, 12:00 e 19:30, mas com 1 Reel por horário ela não fecha conclusão."
+   "tipo": "fazer_mais",
+   "titulo": "Lista útil volta a gerar salvamento",
+   "evidencia": "Salvar: WINDOWS 20 (3,6%), GOOGLE 4 (2,9%), GTA 1 (0,9%). Comentário segue baixo: 5, 3 e 1 (0,9% na mediana). Antes: GTA/PS5 com 0 salvos.",
+   "acao": "Manter lista final legível dos 5 e \"salva\" na fala; testar pergunta de vida concreta no fim (\"qual app do seu Windows você nunca abriu?\" deu 5 comentários, a melhor das três)."
   },
   {
    "tipo": "corrigir",
-   "titulo": "Gancho forte precisa virar salvamento",
-   "evidencia": "Sem dado novo. Última medição: GTA/PS5 com 63,6% passando dos 3 s, 281 views, 0 salvos e 0 envios; GAME com 43,8%, 290 views e 3 salvos.",
-   "acao": "Nos próximos roteiros: lista final dos 5 legível, \"salva\" na fala, CTA na nº 3 e 25–32 s."
+   "titulo": "Gancho abaixo dos 50%",
+   "evidencia": "Passa dos 3 s: WINDOWS 43,7%, GOOGLE 44,2%, GTA 46,5%, contra 52–63% de APPLE, PLAY e GTA/PS5. Tempo médio 5,7–10,4 s (~21% do vídeo).",
+   "acao": "Nos próximos roteiros: 1º quadro com o objeto/marca grande na tela e conflito na 1ª frase (\"o que a X não queria\" logo no início), sem introdução."
+  },
+  {
+   "tipo": "testar",
+   "titulo": "GOOGLE e GTA: esperar 48 h",
+   "evidencia": "GOOGLE 179 views (~16 h no ar, 12:00); GTA 131 (~9 h, 19:30). Com 1 Reel por horário, ainda não dá para comparar 06:00 x 12:00 x 19:30.",
+   "acao": "Reavaliar em 12/12 à noite; se GOOGLE passar de 700, a fórmula \"o que a X não queria\" fica confirmada em mais um caso."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "TikTok parado no WINDOWS",
+   "evidencia": "TikTok WINDOWS: 21 views, 0 curtidas, 0 comentários, 0 envios (mesmo número de ontem 07:40 e 19:39). GOOGLE e GTA ainda não aparecem no TikTok. Instagram mediana 179.",
+   "acao": "Não mudar roteiro por causa do TikTok; se GOOGLE e GTA também ficarem abaixo de 50, vale olhar a conta/postagem no TikTok."
   },
   {
    "tipo": "alerta",
    "titulo": "Falta vídeo a partir de 15/12",
-   "evidencia": "Agenda cheia só até 14/12 19:30. Estúdio, 10/12 01:14: 7 roteiros sem voz por falta de créditos no Gemini (erro 402). Rodada de hoje: 11 candidatos 📜, 0 acima do corte de 56%.",
-   "acao": "A recarga do Gemini é decisão do chefe. Na próxima rodada, priorizar 🆕 contagem com marca grande."
-  },
-  {
-   "tipo": "testar",
-   "titulo": "Categorias e TikTok: cedo para concluir",
-   "evidencia": "Última comparação (08–14/11, mediana): 🆕 432 em 23 Reels, 📜 267 em 5, ⚙️ 258 em 6. TikTok WINDOWS: 21 views, 0 curtidas, 0 comentários e 0 envios em ~13 h (mesmo número da leitura das 07:40, ou seja, parou); mediana de 15–19/11: 29,5.",
-   "acao": "Manter 🆕 contagem e o TikTok como espelho. Rever 📜 e ⚙️ só com pelo menos 3 Reels novos de cada."
+   "evidencia": "Agenda cheia só até 14/12 19:30. Rodada de 10/12: 11 candidatos 📜, 0 acima do corte de 56%; 7 roteiros sem voz por falta de créditos no Gemini (402).",
+   "acao": "A recarga do Gemini é decisão do chefe. Próxima rodada: 🆕 contagem com marca grande, que é o que funcionou hoje."
   }
  ],
  "semanas": [
