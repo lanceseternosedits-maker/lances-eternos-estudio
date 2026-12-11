@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-11 07:38",
+ "gerado_em": "2026-12-11 19:39",
  "leitura": "metricool_2026-12-11.json",
- "lido_em": "2026-12-11 07:40",
+ "lido_em": "2026-12-11 19:40",
  "periodo": [
   "2026-11-27",
   "2026-12-11"
@@ -14,8 +14,8 @@
   "envios": 9,
   "comentarios": 9,
   "mediana_views_ig": 179,
-  "views_tiktok_video": 21,
-  "mediana_tiktok_video": 21,
+  "views_tiktok_video": 58,
+  "mediana_tiktok_video": 14.5,
   "mediana_tiktok_fotos": null
  },
  "reels": [
@@ -64,7 +64,7 @@
    "salvar_pct": 2.9,
    "enviar_pct": 0.7,
    "comentar_pct": 2.2,
-   "tiktok_views": null,
+   "tiktok_views": 8,
    "vs_mediana": 1.0
   },
   {
@@ -88,7 +88,7 @@
    "salvar_pct": 0.9,
    "enviar_pct": 0.0,
    "comentar_pct": 0.9,
-   "tiktok_views": null,
+   "tiktok_views": 4,
    "vs_mediana": 0.7
   }
  ],
@@ -138,7 +138,7 @@
   "Gancho: só 44,2% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
   "Retenção: quem fica assiste em média 21% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
   "O público salva (2,9% do alcance) mais do que comenta (0,9%). Conteúdo útil funciona; o comentário ainda é o ponto fraco.",
-  "TikTok travado: mediana de 21 views por vídeo contra 179 no Instagram."
+  "TikTok travado: mediana de 14,5 views por vídeo contra 179 no Instagram."
  ],
  "semana_x_semana": {
   "semanas": [
@@ -165,7 +165,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 35.2,
+    "idade_mediana_dias": 35.7,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -217,7 +217,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 30.9,
+    "idade_mediana_dias": 31.4,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -273,7 +273,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 23.3,
+    "idade_mediana_dias": 23.8,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -321,7 +321,7 @@
     "enviar_pct": 1.1,
     "comentar_pct": 1.1,
     "passou_3s_pct": 44.2,
-    "idade_mediana_dias": 0.8,
+    "idade_mediana_dias": 1.3,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
@@ -342,9 +342,9 @@
       "mediana_views": 179
      }
     },
-    "tiktok_videos": 1,
-    "tiktok_views": 21,
-    "tiktok_mediana": 21
+    "tiktok_videos": 4,
+    "tiktok_views": 58,
+    "tiktok_mediana": 14.5
    }
   ],
   "dias": [
@@ -458,6 +458,24 @@
    "views": 21,
    "foto": false,
    "pasta": "2026-11-23-a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows"
+  },
+  {
+   "titulo": "O que o Google não queria",
+   "views": 8,
+   "foto": false,
+   "pasta": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google"
+  },
+  {
+   "titulo": "5 programas pra editar vídeo do GTA 6",
+   "views": 4,
+   "foto": false,
+   "pasta": "2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github"
+  },
+  {
+   "titulo": "5 skills que fazem trabalho de agência",
+   "views": 25,
+   "foto": false,
+   "pasta": "2026-11-23-5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia"
   }
  ]
 }

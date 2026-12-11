@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-11 07:42",
+ "em": "2026-12-11 19:42",
  "leitura": "metricool_2026-12-11.json",
- "resumo": "Os números voltaram: WINDOWS fez 700 views em ~22 h, mais que o dobro do platô de ~300 de 15–19/11, com 20 salvos e 8 envios. GOOGLE (179 em ~16 h) e GTA (131 em ~9 h) ainda têm pouco tempo no ar para conclusão.",
+ "resumo": "Instagram sem atualização desde a manhã: os 3 Reels (WINDOWS 700, GOOGLE 179, GTA 131) vieram com números idênticos aos das 07:40 e o Reel SKILLS de hoje 06:00 ainda não aparece, então o Metricool não sincronizou o Instagram hoje. No TikTok entraram GOOGLE (8), GTA (4) e SKILLS (25), todos com 0 curtidas, 0 comentários e 0 envios.",
  "itens": [
   {
-   "tipo": "fazer_mais",
-   "titulo": "WINDOWS já furou o platô",
-   "evidencia": "WINDOWS (06:00): 700 views, 558 de alcance, 20 curtidas, 20 salvos (3,6% do alcance), 8 envios, 5 comentários em ~22 h. Platô de 15–19/11: mediana 285, máximo 328. Leitura anterior: Reels sem número nenhum.",
-   "acao": "Próxima rodada: priorizar contagem de 5 programas grátis com objeto de casa/PC + marca grande (Windows, Microsoft) e aviso de uso seguro, 25–32 s."
+   "tipo": "alerta",
+   "titulo": "Instagram congelado no Metricool",
+   "evidencia": "WINDOWS 700 / GOOGLE 179 / GTA 131 views: exatamente iguais às 07:40, ~12 h depois. Reel SKILLS (11/12 06:00) não aparece no Instagram; no TikTok já tem 25 views.",
+   "acao": "Não tirar conclusão nova do Instagram nesta leitura. Se amanhã de manhã continuar igual, vale o chefe conferir a conexão do Instagram no Metricool."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Lista útil volta a gerar salvamento",
-   "evidencia": "Salvar: WINDOWS 20 (3,6%), GOOGLE 4 (2,9%), GTA 1 (0,9%). Comentário segue baixo: 5, 3 e 1 (0,9% na mediana). Antes: GTA/PS5 com 0 salvos.",
-   "acao": "Manter lista final legível dos 5 e \"salva\" na fala; testar pergunta de vida concreta no fim (\"qual app do seu Windows você nunca abriu?\" deu 5 comentários, a melhor das três)."
+   "titulo": "WINDOWS segue o melhor da semana",
+   "evidencia": "WINDOWS: 700 views (3,9× a mediana de 179), 20 salvos (3,6% do alcance), 8 envios (1,4%), 5 comentários. Platô de 15–19/11: mediana 285.",
+   "acao": "Próxima rodada: contagem de 5 programas grátis com marca grande (Windows, Microsoft) e aviso de uso seguro, 25–32 s."
   },
   {
    "tipo": "corrigir",
    "titulo": "Gancho abaixo dos 50%",
-   "evidencia": "Passa dos 3 s: WINDOWS 43,7%, GOOGLE 44,2%, GTA 46,5%, contra 52–63% de APPLE, PLAY e GTA/PS5. Tempo médio 5,7–10,4 s (~21% do vídeo).",
-   "acao": "Nos próximos roteiros: 1º quadro com o objeto/marca grande na tela e conflito na 1ª frase (\"o que a X não queria\" logo no início), sem introdução."
+   "evidencia": "Passa dos 3 s: WINDOWS 43,7%, GOOGLE 44,2%, GTA 46,5% (mediana 44,2%) contra 52–63% de APPLE, PLAY e GTA/PS5. Quem fica vê ~21% do vídeo.",
+   "acao": "1º quadro com o objeto/marca grande na tela e conflito na 1ª frase, sem introdução."
+  },
+  {
+   "tipo": "fazer_mais",
+   "titulo": "Salva mais do que comenta",
+   "evidencia": "Salvamento mediano 2,9% do alcance contra 0,9% de comentário. Melhor pergunta final: \"qual app do seu Windows você nunca abriu?\" (5 comentários).",
+   "acao": "Manter lista final legível dos 5 e \"salva\" na fala; pergunta final sobre a vida concreta do público."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "TikTok travado em todos",
+   "evidencia": "TikTok: SKILLS 25, WINDOWS 21 (igual a ontem), GOOGLE 8, GTA 4 views; mediana 14,5 contra 179 no Instagram; 0 curtidas, 0 comentários e 0 envios nos 4.",
+   "acao": "Não mudar roteiro por causa do TikTok. Agora são 4 vídeos abaixo de 50 views: vale o chefe olhar a conta/postagem no TikTok (alcance, restrição, horário)."
   },
   {
    "tipo": "testar",
-   "titulo": "GOOGLE e GTA: esperar 48 h",
-   "evidencia": "GOOGLE 179 views (~16 h no ar, 12:00); GTA 131 (~9 h, 19:30). Com 1 Reel por horário, ainda não dá para comparar 06:00 x 12:00 x 19:30.",
-   "acao": "Reavaliar em 12/12 à noite; se GOOGLE passar de 700, a fórmula \"o que a X não queria\" fica confirmada em mais um caso."
-  },
-  {
-   "tipo": "alerta",
-   "titulo": "TikTok parado no WINDOWS",
-   "evidencia": "TikTok WINDOWS: 21 views, 0 curtidas, 0 comentários, 0 envios (mesmo número de ontem 07:40 e 19:39). GOOGLE e GTA ainda não aparecem no TikTok. Instagram mediana 179.",
-   "acao": "Não mudar roteiro por causa do TikTok; se GOOGLE e GTA também ficarem abaixo de 50, vale olhar a conta/postagem no TikTok."
-  },
-  {
-   "tipo": "alerta",
-   "titulo": "Falta vídeo a partir de 15/12",
-   "evidencia": "Agenda cheia só até 14/12 19:30. Rodada de 10/12: 11 candidatos 📜, 0 acima do corte de 56%; 7 roteiros sem voz por falta de créditos no Gemini (402).",
-   "acao": "A recarga do Gemini é decisão do chefe. Próxima rodada: 🆕 contagem com marca grande, que é o que funcionou hoje."
+   "titulo": "GOOGLE, GTA e SKILLS: esperar dados",
+   "evidencia": "GOOGLE 179 e GTA 131 sem atualização desde a manhã; SKILLS ainda sem número no Instagram. Com 1 Reel por horário, 06:00 x 12:00 x 19:30 segue sem comparação.",
+   "acao": "Reavaliar em 12/12; se GOOGLE passar de 700, a fórmula \"o que a X não queria\" ganha mais um caso."
   }
  ],
  "semanas": [

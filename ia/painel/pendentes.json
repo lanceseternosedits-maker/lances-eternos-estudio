@@ -1,24 +1,8 @@
 {
- "gerado_em": "2026-12-11 07:39",
+ "gerado_em": "2026-12-11 19:39",
  "videos": [],
  "roteiros": [],
  "agenda_3_dias": [
-  {
-   "quando": "2026-12-11 12:00",
-   "titulo": "PAGA PRA EDITAR VÍDEO? 5 GRÁTIS",
-   "redes": [
-    "instagram",
-    "tiktok"
-   ]
-  },
-  {
-   "quando": "2026-12-11 19:30",
-   "titulo": "5 COISAS QUE A IA FAZ POR VOCÊ",
-   "redes": [
-    "tiktok",
-    "instagram"
-   ]
-  },
   {
    "quando": "2026-12-12 09:00",
    "titulo": "CINCO PROJETOS EM ALTA PRO SEU CELULAR ANDROID",
@@ -70,6 +54,22 @@
   {
    "quando": "2026-12-14 06:00",
    "titulo": "PARA DE PERDER TEMPO NA SEGUNDA-FEIRA",
+   "redes": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  {
+   "quando": "2026-12-14 12:00",
+   "titulo": "ESTÚDIO DE VOZ GRÁTIS NO SEU PC",
+   "redes": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  {
+   "quando": "2026-12-14 19:30",
+   "titulo": "IA NO SEU PC COM PLACA NVIDIA",
    "redes": [
     "instagram",
     "tiktok"
