@@ -1,50 +1,52 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-11 19:42",
- "leitura": "metricool_2026-12-11.json",
- "resumo": "Instagram sem atualização desde a manhã: os 3 Reels (WINDOWS 700, GOOGLE 179, GTA 131) vieram com números idênticos aos das 07:40 e o Reel SKILLS de hoje 06:00 ainda não aparece, então o Metricool não sincronizou o Instagram hoje. No TikTok entraram GOOGLE (8), GTA (4) e SKILLS (25), todos com 0 curtidas, 0 comentários e 0 envios.",
+ "em": "2026-12-12 07:42",
+ "leitura": "metricool_2026-12-12.json",
+ "resumo": "O Instagram voltou a sincronizar e entraram os 3 Reels de 11/12, todos bem abaixo dos de 10/12 na mesma idade: SKILLS 88 (WINDOWS tinha 700 com ~22 h), EDITAR 83 (GOOGLE 179 com ~16 h) e KIT 21 (GTA 131 com ~9 h). O gancho caiu junto (19,7–35% passam dos 3 s, contra 44–45% em 10/12), e WINDOWS segue sozinho no topo com 729 views.",
  "itens": [
   {
-   "tipo": "alerta",
-   "titulo": "Instagram congelado no Metricool",
-   "evidencia": "WINDOWS 700 / GOOGLE 179 / GTA 131 views: exatamente iguais às 07:40, ~12 h depois. Reel SKILLS (11/12 06:00) não aparece no Instagram; no TikTok já tem 25 views.",
-   "acao": "Não tirar conclusão nova do Instagram nesta leitura. Se amanhã de manhã continuar igual, vale o chefe conferir a conexão do Instagram no Metricool."
-  },
-  {
-   "tipo": "fazer_mais",
-   "titulo": "WINDOWS segue o melhor da semana",
-   "evidencia": "WINDOWS: 700 views (3,9× a mediana de 179), 20 salvos (3,6% do alcance), 8 envios (1,4%), 5 comentários. Platô de 15–19/11: mediana 285.",
-   "acao": "Próxima rodada: contagem de 5 programas grátis com marca grande (Windows, Microsoft) e aviso de uso seguro, 25–32 s."
-  },
-  {
    "tipo": "corrigir",
-   "titulo": "Gancho abaixo dos 50%",
-   "evidencia": "Passa dos 3 s: WINDOWS 43,7%, GOOGLE 44,2%, GTA 46,5% (mediana 44,2%) contra 52–63% de APPLE, PLAY e GTA/PS5. Quem fica vê ~21% do vídeo.",
-   "acao": "1º quadro com o objeto/marca grande na tela e conflito na 1ª frase, sem introdução."
-  },
-  {
-   "tipo": "fazer_mais",
-   "titulo": "Salva mais do que comenta",
-   "evidencia": "Salvamento mediano 2,9% do alcance contra 0,9% de comentário. Melhor pergunta final: \"qual app do seu Windows você nunca abriu?\" (5 comentários).",
-   "acao": "Manter lista final legível dos 5 e \"salva\" na fala; pergunta final sobre a vida concreta do público."
+   "titulo": "Gancho de 11/12 desabou",
+   "evidencia": "Passa dos 3 s: EDITAR 19,7%, SKILLS 27,7%, KIT 35,0% contra WINDOWS 44,0%, GOOGLE 44,4%, GTA 45,3% (10/12) e 52–63% de APPLE/PLAY/GTA-PS5. Mediana dos 6 de dezembro: 39,5%.",
+   "acao": "Na próxima rodada, 1ª frase com conflito e marca/objeto já no 1º quadro (\"A Microsoft não queria…\", \"Você paga a Adobe…\" na imagem e na fala ao mesmo tempo); nada de abrir com \"Dá pra…\" ou com a lista."
   },
   {
    "tipo": "alerta",
-   "titulo": "TikTok travado em todos",
-   "evidencia": "TikTok: SKILLS 25, WINDOWS 21 (igual a ontem), GOOGLE 8, GTA 4 views; mediana 14,5 contra 179 no Instagram; 0 curtidas, 0 comentários e 0 envios nos 4.",
-   "acao": "Não mudar roteiro por causa do TikTok. Agora são 4 vídeos abaixo de 50 views: vale o chefe olhar a conta/postagem no TikTok (alcance, restrição, horário)."
+   "titulo": "Temas repetidos de novembro não repetem o resultado",
+   "evidencia": "SKILLS 88 views e EDITAR 83 em ~16–22 h, temas que em novembro fizeram 2.955 (5 skills) e 2.947 (editar vídeo). WINDOWS, tema novo com marca, fez 700 no mesmo tempo.",
+   "acao": "Evitar refazer tema que já bombou no perfil; quem já viu passa reto. Preferir marca grande ainda não usada (Spotify, Netflix, Apple em outro ângulo) com projeto grátis."
+  },
+  {
+   "tipo": "fazer_mais",
+   "titulo": "WINDOWS segue o único acima do platô",
+   "evidencia": "WINDOWS: 729 views (6,2× a mediana de 117), 20 salvos (3,4% do alcance), 8 envios (1,4%), 5 comentários; subiu só 29 views desde ontem 19:40 (700 → 729), então está fechando o ciclo.",
+   "acao": "Contagem de 5 programas grátis contra o incômodo de uma marca grande que todo mundo usa (propaganda, assinatura), com aviso de uso seguro, 25–33 s."
   },
   {
    "tipo": "testar",
-   "titulo": "GOOGLE, GTA e SKILLS: esperar dados",
-   "evidencia": "GOOGLE 179 e GTA 131 sem atualização desde a manhã; SKILLS ainda sem número no Instagram. Com 1 Reel por horário, 06:00 x 12:00 x 19:30 segue sem comparação.",
-   "acao": "Reavaliar em 12/12; se GOOGLE passar de 700, a fórmula \"o que a X não queria\" ganha mais um caso."
+   "titulo": "Horário: manhã à frente, mas cedo",
+   "evidencia": "Mediana manhã 408 (WINDOWS 729, SKILLS 88), tarde 140 (GOOGLE 197, EDITAR 83), noite 84 (GTA 146, KIT 21). Só 2 Reels por faixa e idades diferentes.",
+   "acao": "Não mexer na grade ainda; reavaliar com o fim de semana (12–14/12)."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "Kit pago no nº 1 começou fraco",
+   "evidencia": "KIT (cardápio, nº 1 é o assistente pago): 21 views e 18 de alcance em ~9 h, 0 salvos; GTA tinha 131 na mesma idade.",
+   "acao": "Esperar a leitura da noite; se ficar abaixo de 100, não usar o kit como nº 1 em contagem do feed."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "TikTok sem tração",
+   "evidencia": "TikTok: SKILLS 25, WINDOWS 21, GOOGLE 8, GTA 4 views (iguais a ontem 19:40); mediana 14,5 contra 117 no Instagram; 0 curtidas, comentários e envios. EDITAR e KIT ainda não aparecem no TikTok.",
+   "acao": "Não mudar roteiro por causa do TikTok; vale o chefe conferir se os posts de 11/12 saíram lá e o alcance da conta."
   }
  ],
  "semanas": [
-  "As duas últimas semanas com Reels medidos são 08–14/11 e 15–19/11; dezembro ainda não tem Reel medido.",
-  "Reels: 34 → 6. Views somadas: 23.667 → 1.278. Mediana por Reel: 411 → 285.",
-  "Acima de 1.000 views: 7 → 0.",
-  "Gancho quase igual (44,7% → 44,4% passam dos 3 s); salvar caiu de 1,9% para 0,7% e enviar de 0,6% para 0,0%."
+  "Comparando 15–19/11 (S3 nov) com 08–11/12 (S2 dez, a volta): 6 Reels em cada.",
+  "Views somadas quase iguais (1.278 → 1.264), mas a mediana caiu de 285 para 117: um Reel (WINDOWS 729) carrega a semana.",
+  "Acima de 1.000 views: 0 nas duas.",
+  "Salvar subiu de 0,7% para 2,5% e enviar de 0,0% para 1,1% (listas úteis voltaram); comentar quase igual (1,3% → 1,2%).",
+  "Gancho piorou: 44,3% → 39,5% passam dos 3 s, puxado pelos 3 de 11/12 (19,7–35%).",
+  "TikTok caiu de mediana 29,5 para 14,5 views."
  ]
 }
