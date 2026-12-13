@@ -1,19 +1,19 @@
 {
- "gerado_em": "2026-12-12 19:39",
- "leitura": "metricool_2026-12-12.json",
- "lido_em": "2026-12-12 19:40",
+ "gerado_em": "2026-12-13 07:39",
+ "leitura": "metricool_2026-12-13.json",
+ "lido_em": "2026-12-13 07:45",
  "periodo": [
-  "2026-11-28",
-  "2026-12-12"
+  "2026-11-29",
+  "2026-12-13"
  ],
  "totais": {
-  "reels_medidos": 6,
-  "views_ig": 1264,
-  "alcance_ig": 1020,
-  "salvamentos": 26,
-  "envios": 11,
-  "comentarios": 12,
-  "mediana_views_ig": 117,
+  "reels_medidos": 9,
+  "views_ig": 1857,
+  "alcance_ig": 1478,
+  "salvamentos": 36,
+  "envios": 13,
+  "comentarios": 21,
+  "mediana_views_ig": 135,
   "views_tiktok_video": 101,
   "mediana_tiktok_video": 15.0,
   "mediana_tiktok_fotos": null
@@ -27,21 +27,45 @@
    "faixa": "manhã (6–11h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 729,
-   "alcance": 583,
+   "views": 731,
+   "alcance": 584,
    "curtidas": 21,
    "comentarios": 5,
    "salvamentos": 20,
    "envios": 8,
-   "tempo_medio_s": 10.47,
+   "tempo_medio_s": 10.444,
    "duracao_s": 33.7,
-   "assistido_pct": 31.1,
+   "assistido_pct": 31.0,
    "passou_3s_pct": 44.0,
    "salvar_pct": 3.4,
    "enviar_pct": 1.4,
    "comentar_pct": 0.9,
    "tiktok_views": 22,
-   "vs_mediana": 6.2
+   "vs_mediana": 5.4
+  },
+  {
+   "pasta": "2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android",
+   "titulo": "5 projetos grátis pro Android",
+   "url": "https://www.instagram.com/reel/Dg2Qtvqy_3o/",
+   "quando": "2026-12-12 09:06",
+   "faixa": "manhã (6–11h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 279,
+   "alcance": 215,
+   "curtidas": 4,
+   "comentarios": 3,
+   "salvamentos": 6,
+   "envios": 2,
+   "tempo_medio_s": 7.931,
+   "duracao_s": 34.0,
+   "assistido_pct": 23.3,
+   "passou_3s_pct": 43.3,
+   "salvar_pct": 2.8,
+   "enviar_pct": 0.9,
+   "comentar_pct": 1.4,
+   "tiktok_views": null,
+   "vs_mediana": 2.1
   },
   {
    "pasta": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google",
@@ -51,21 +75,21 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 197,
+   "views": 198,
    "alcance": 150,
    "curtidas": 8,
    "comentarios": 3,
    "salvamentos": 4,
    "envios": 2,
-   "tempo_medio_s": 7.26,
+   "tempo_medio_s": 7.293,
    "duracao_s": 33.4,
-   "assistido_pct": 21.7,
-   "passou_3s_pct": 44.4,
+   "assistido_pct": 21.8,
+   "passou_3s_pct": 44.7,
    "salvar_pct": 2.7,
    "enviar_pct": 1.3,
    "comentar_pct": 2.0,
    "tiktok_views": 8,
-   "vs_mediana": 1.7
+   "vs_mediana": 1.5
   },
   {
    "pasta": "2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github",
@@ -75,45 +99,69 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 146,
+   "views": 147,
    "alcance": 125,
    "curtidas": 2,
    "comentarios": 1,
    "salvamentos": 1,
    "envios": 1,
-   "tempo_medio_s": 5.508,
+   "tempo_medio_s": 5.516,
    "duracao_s": 32.6,
    "assistido_pct": 16.9,
-   "passou_3s_pct": 45.3,
+   "passou_3s_pct": 45.7,
    "salvar_pct": 0.8,
    "enviar_pct": 0.8,
    "comentar_pct": 0.8,
    "tiktok_views": 5,
-   "vs_mediana": 1.2
+   "vs_mediana": 1.1
   },
   {
-   "pasta": "2026-11-23-5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia",
-   "titulo": "5 skills que fazem trabalho de agência",
-   "url": "https://www.instagram.com/reel/DgzXm8KtsIc/",
-   "quando": "2026-12-11 06:09",
-   "faixa": "manhã (6–11h)",
+   "pasta": "2026-11-22-o-windows-esconde-5-programas-gratis",
+   "titulo": "5 programas que valem ouro pro Windows",
+   "url": "https://www.instagram.com/reel/Dg3VaD-Bhmh/",
+   "quando": "2026-12-12 19:05",
+   "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 88,
-   "alcance": 79,
-   "curtidas": 1,
-   "comentarios": 1,
+   "views": 135,
+   "alcance": 95,
+   "curtidas": 2,
+   "comentarios": 3,
    "salvamentos": 0,
    "envios": 0,
-   "tempo_medio_s": 3.045,
-   "duracao_s": 33.8,
-   "assistido_pct": 9.0,
-   "passou_3s_pct": 27.7,
+   "tempo_medio_s": 5.906,
+   "duracao_s": 32.7,
+   "assistido_pct": 18.1,
+   "passou_3s_pct": 24.3,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
-   "comentar_pct": 1.3,
-   "tiktok_views": 26,
-   "vs_mediana": 0.8
+   "comentar_pct": 3.2,
+   "tiktok_views": null,
+   "vs_mediana": 1.0
+  },
+  {
+   "pasta": "2026-11-18-ia-no-pc-sem-placa-nvidia",
+   "titulo": "IA no PC sem placa da Nvidia",
+   "url": "https://www.instagram.com/reel/Dg2sZ-jhTY2/",
+   "quando": "2026-12-12 13:09",
+   "faixa": "tarde (12–17h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 133,
+   "alcance": 115,
+   "curtidas": 6,
+   "comentarios": 3,
+   "salvamentos": 3,
+   "envios": 0,
+   "tempo_medio_s": 6.708,
+   "duracao_s": 32.8,
+   "assistido_pct": 20.5,
+   "passou_3s_pct": 44.5,
+   "salvar_pct": 2.6,
+   "enviar_pct": 0.0,
+   "comentar_pct": 2.6,
+   "tiktok_views": null,
+   "vs_mediana": 1.0
   },
   {
    "pasta": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github",
@@ -123,20 +171,44 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 83,
-   "alcance": 65,
+   "views": 107,
+   "alcance": 83,
    "curtidas": 2,
    "comentarios": 1,
-   "salvamentos": 1,
+   "salvamentos": 2,
    "envios": 0,
-   "tempo_medio_s": 5.292,
+   "tempo_medio_s": 5.019,
    "duracao_s": 34.0,
-   "assistido_pct": 15.6,
-   "passou_3s_pct": 19.7,
-   "salvar_pct": 1.5,
+   "assistido_pct": 14.8,
+   "passou_3s_pct": 20.4,
+   "salvar_pct": 2.4,
    "enviar_pct": 0.0,
-   "comentar_pct": 1.5,
+   "comentar_pct": 1.2,
    "tiktok_views": 39,
+   "vs_mediana": 0.8
+  },
+  {
+   "pasta": "2026-11-23-5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia",
+   "titulo": "5 skills que fazem trabalho de agência",
+   "url": "https://www.instagram.com/reel/DgzXm8KtsIc/",
+   "quando": "2026-12-11 06:09",
+   "faixa": "manhã (6–11h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 95,
+   "alcance": 83,
+   "curtidas": 1,
+   "comentarios": 1,
+   "salvamentos": 0,
+   "envios": 0,
+   "tempo_medio_s": 3.33,
+   "duracao_s": 33.8,
+   "assistido_pct": 9.9,
+   "passou_3s_pct": 28.9,
+   "salvar_pct": 0.0,
+   "enviar_pct": 0.0,
+   "comentar_pct": 1.2,
+   "tiktok_views": 26,
    "vs_mediana": 0.7
   },
   {
@@ -147,19 +219,19 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 21,
-   "alcance": 18,
+   "views": 32,
+   "alcance": 28,
    "curtidas": 1,
    "comentarios": 1,
    "salvamentos": 0,
    "envios": 0,
-   "tempo_medio_s": 2.566,
+   "tempo_medio_s": 2.855,
    "duracao_s": 33.6,
-   "assistido_pct": 7.6,
-   "passou_3s_pct": 35.0,
+   "assistido_pct": 8.5,
+   "passou_3s_pct": 35.5,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
-   "comentar_pct": 5.6,
+   "comentar_pct": 3.6,
    "tiktok_views": 1,
    "vs_mediana": 0.2
   }
@@ -167,49 +239,50 @@
  "por_formato": [
   {
    "nome": "contagem (formato 3)",
-   "n": 6,
-   "mediana_views": 117,
-   "salvar_pct": 1.15,
-   "passou_3s_pct": 39.5
+   "n": 9,
+   "mediana_views": 135,
+   "salvar_pct": 2.4,
+   "passou_3s_pct": 43.3
   }
  ],
  "por_categoria": [
   {
    "nome": "novidade",
-   "n": 6,
-   "mediana_views": 117,
-   "salvar_pct": 1.15,
-   "passou_3s_pct": 39.5
+   "n": 9,
+   "mediana_views": 135,
+   "salvar_pct": 2.4,
+   "passou_3s_pct": 43.3
   }
  ],
  "por_faixa": [
   {
    "nome": "manhã (6–11h)",
-   "n": 2,
-   "mediana_views": 408,
-   "salvar_pct": 1.7,
-   "passou_3s_pct": 35.85
-  },
-  {
-   "nome": "tarde (12–17h)",
-   "n": 2,
-   "mediana_views": 140,
-   "salvar_pct": 2.1,
-   "passou_3s_pct": 32.05
+   "n": 3,
+   "mediana_views": 279,
+   "salvar_pct": 2.8,
+   "passou_3s_pct": 43.3
   },
   {
    "nome": "noite (18h+)",
-   "n": 2,
-   "mediana_views": 84,
-   "salvar_pct": 0.4,
-   "passou_3s_pct": 40.15
+   "n": 3,
+   "mediana_views": 135,
+   "salvar_pct": 0.0,
+   "passou_3s_pct": 35.5
+  },
+  {
+   "nome": "tarde (12–17h)",
+   "n": 3,
+   "mediana_views": 133,
+   "salvar_pct": 2.6,
+   "passou_3s_pct": 44.5
   }
  ],
  "insights_auto": [
-  "Melhor Reel: 5 programas pro Windows limpo com 729 views (6,2× a mediana); salvamento 3,4% e envio 1,4% do alcance.",
-  "Gancho: só 39,5% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
-  "Retenção: quem fica assiste em média 16% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
-  "TikTok travado: mediana de 15,0 views por vídeo contra 117 no Instagram."
+  "Melhor Reel: 5 programas pro Windows limpo com 731 views (5,4× a mediana); salvamento 3,4% e envio 1,4% do alcance.",
+  "Gancho: só 43,3% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
+  "Retenção: quem fica assiste em média 18% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
+  "O público salva (2,4% do alcance) mais do que comenta (1,4%). Conteúdo útil funciona; o comentário ainda é o ponto fraco.",
+  "TikTok travado: mediana de 15,0 views por vídeo contra 135 no Instagram."
  ],
  "semana_x_semana": {
   "semanas": [
@@ -236,7 +309,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 36.7,
+    "idade_mediana_dias": 37.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -288,7 +361,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 32.4,
+    "idade_mediana_dias": 32.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -344,7 +417,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 24.8,
+    "idade_mediana_dias": 25.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -373,44 +446,44 @@
     "nome": "S2 dez",
     "de_iso": "2026-12-08",
     "de": "08/12",
-    "ate": "11/12",
+    "ate": "12/12",
     "ate_nominal": "14/12",
     "completa": false,
-    "dias": 4,
-    "reels": 6,
-    "reels_por_dia": 1.5,
-    "views": 1264,
-    "views_por_dia": 316,
-    "mediana_views": 117,
-    "media_views": 211,
+    "dias": 5,
+    "reels": 9,
+    "reels_por_dia": 1.8,
+    "views": 1857,
+    "views_por_dia": 371,
+    "mediana_views": 135,
+    "media_views": 206,
     "acima_1000": 0,
-    "alcance": 1020,
-    "salvamentos": 26,
-    "envios": 11,
-    "comentarios": 12,
-    "salvar_pct": 2.5,
-    "enviar_pct": 1.1,
-    "comentar_pct": 1.2,
-    "passou_3s_pct": 39.5,
+    "alcance": 1478,
+    "salvamentos": 36,
+    "envios": 13,
+    "comentarios": 21,
+    "salvar_pct": 2.4,
+    "enviar_pct": 0.9,
+    "comentar_pct": 1.4,
+    "passou_3s_pct": 43.3,
     "idade_mediana_dias": 1.8,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
-      "views": 729
+      "views": 731
+     },
+     {
+      "titulo": "5 projetos grátis pro Android",
+      "views": 279
      },
      {
       "titulo": "O que o Google não queria",
-      "views": 197
-     },
-     {
-      "titulo": "5 programas pra editar vídeo do GTA 6",
-      "views": 146
+      "views": 198
      }
     ],
     "por_categoria": {
      "novidade": {
-      "n": 6,
-      "mediana_views": 117
+      "n": 9,
+      "mediana_views": 135
      }
     },
     "tiktok_videos": 6,
@@ -518,14 +591,20 @@
    {
     "data": "2026-12-10",
     "reels": 3,
-    "views": 1072,
-    "mediana": 197
+    "views": 1076,
+    "mediana": 198
    },
    {
     "data": "2026-12-11",
     "reels": 3,
-    "views": 192,
-    "mediana": 83
+    "views": 234,
+    "mediana": 95
+   },
+   {
+    "data": "2026-12-12",
+    "reels": 3,
+    "views": 547,
+    "mediana": 135
    }
   ]
  },

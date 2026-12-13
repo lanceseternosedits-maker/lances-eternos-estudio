@@ -1,43 +1,43 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-12 19:40",
- "leitura": "metricool_2026-12-12.json",
- "resumo": "O Metricool não atualizou o Instagram desde a leitura da manhã: os 6 Reels de 10–11/12 têm exatamente os mesmos números (WINDOWS 729, GOOGLE 197, GTA 146, SKILLS 88, EDITAR 83, KIT 21) e os de 12/12 ainda não entraram, então as conclusões da manhã seguem valendo. No TikTok entraram EDITAR (39 views, o melhor de lá) e KIT (1 view), e WINDOWS/SKILLS subiram só 1 view cada.",
+ "em": "2026-12-13 07:45",
+ "leitura": "metricool_2026-12-13.json",
+ "resumo": "Entraram os 3 Reels de 12/12: ANDROID 279 views (~22 h, 2º melhor de dezembro), PLACA 133 (~18 h) e DEVIA 135 (~10 h, refação do tema Windows com só 24,3% nos 3 s). WINDOWS segue o único acima do platô (731) e os 6 de 10–11/12 mal se mexeram desde ontem (+1 a +24 views); TikTok de 12/12 ainda não entrou no Metricool.",
  "itens": [
   {
    "tipo": "corrigir",
-   "titulo": "Gancho de 11/12 desabou",
-   "evidencia": "Passa dos 3 s: EDITAR 19,7%, SKILLS 27,7%, KIT 35,0% contra WINDOWS 44,0%, GOOGLE 44,4%, GTA 45,3% (10/12) e 52–63% de APPLE/PLAY/GTA-PS5. Mediana dos 6 de dezembro: 39,5%.",
-   "acao": "Na próxima rodada, 1ª frase com conflito e marca/objeto já no 1º quadro (\"A Microsoft não queria…\", \"Você paga a Adobe…\" na imagem e na fala ao mesmo tempo); nada de abrir com \"Dá pra…\" ou com a lista."
+   "titulo": "Gancho sem conflito volta a desabar",
+   "evidencia": "Passa dos 3 s: DEVIA (\"valem ouro pro seu Windows\") 24,3%, EDITAR 20,4%, SKILLS 28,9% contra 43–46% de ANDROID, PLACA, GOOGLE, GTA e WINDOWS, que abrem com pergunta/conflito (\"YouTube sem anúncio?\", \"Sem placa da Nvidia, sem IA?\"). Mediana dos 9 de dezembro: 43,3%.",
+   "acao": "1ª frase sempre com conflito ou pergunta de incômodo + marca no 1º quadro; proibido abrir com elogio genérico (\"valem ouro\", \"Dá pra…\")."
   },
   {
    "tipo": "alerta",
-   "titulo": "Temas repetidos de novembro não repetem o resultado",
-   "evidencia": "SKILLS 88 views e EDITAR 83 em ~16–22 h, temas que em novembro fizeram 2.955 (5 skills) e 2.947 (editar vídeo). WINDOWS, tema novo com marca, fez 700 no mesmo tempo.",
-   "acao": "Evitar refazer tema que já bombou no perfil; quem já viu passa reto. Preferir marca grande ainda não usada (Spotify, Netflix, Apple em outro ângulo) com projeto grátis."
+   "titulo": "Refazer tema já usado não funciona (3ª prova)",
+   "evidencia": "DEVIA (Windows de novo, 2 dias depois do WINDOWS 731) fez 135 em ~10 h com 0 salvos; SKILLS 95 e EDITAR 107 repetiram temas que fizeram ~2,9 mil em novembro.",
+   "acao": "Nada de tema/marca repetido em 14 dias, nem com outro título; o painel de pauta deve barrar Windows até ~24/12."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "WINDOWS segue o único acima do platô",
-   "evidencia": "WINDOWS: 729 views (6,2× a mediana de 117), 20 salvos (3,4% do alcance), 8 envios (1,4%), 5 comentários; subiu só 29 views desde ontem 19:40 (700 → 729), então está fechando o ciclo.",
-   "acao": "Contagem de 5 programas grátis contra o incômodo de uma marca grande que todo mundo usa (propaganda, assinatura), com aviso de uso seguro, 25–33 s."
+   "titulo": "Marca grande + incômodo do dia a dia no celular",
+   "evidencia": "ANDROID (YouTube sem anúncio, fotos fora do Google) 279 views, 6 salvos e 2 envios em ~22 h, 43,3% nos 3 s; WINDOWS 731 (20 salvos, 8 envios). Os dois atacam propaganda/assinatura de marca que todo mundo usa.",
+   "acao": "Próximos roteiros: contagem de 5 grátis contra um incômodo concreto de marca ainda não usada (Spotify, Netflix, WhatsApp, iPhone), 25–33 s, aviso de uso seguro."
   },
   {
    "tipo": "testar",
-   "titulo": "Horário: manhã à frente, mas cedo",
-   "evidencia": "Mediana manhã 408 (WINDOWS 729, SKILLS 88), tarde 140 (GOOGLE 197, EDITAR 83), noite 84 (GTA 146, KIT 21). Só 2 Reels por faixa e idades diferentes.",
-   "acao": "Não mexer na grade ainda; reavaliar com o fim de semana (12–14/12)."
+   "titulo": "Horário: manhã à frente, ainda confundido com idade do post",
+   "evidencia": "Manhã x tarde x noite: 10/12 731·198·147; 11/12 95·107·32; 12/12 279·133·135. Manhã ganhou 2 de 3 dias, mas é sempre o post com mais horas no ar.",
+   "acao": "Não mexer na grade; comparar na leitura de 14/12 com o fim de semana completo."
   },
   {
    "tipo": "alerta",
-   "titulo": "Kit pago no nº 1 segue fraco (sem dado novo)",
-   "evidencia": "KIT (cardápio, nº 1 é o assistente pago): 21 views, 18 de alcance, 0 salvos no Instagram (mesmo número da manhã, Metricool sem sincronizar) e 1 view no TikTok; GTA tinha 131 na mesma idade.",
-   "acao": "Até nova leitura, não usar o kit pago como nº 1 em contagem do feed; deixar o kit só na 2ª linha do comentário fixado."
+   "titulo": "Retenção curta segue o teto",
+   "evidencia": "Tempo médio 2,9–10,4 s em vídeos de ~33 s; só WINDOWS passa de 10 s. Salvar (2,4% do alcance) > comentar (1,4%).",
+   "acao": "Item nº 5 já no 2º segundo (sem introdução) e CTA de comentário falado no nº 3, não só no fim."
   },
   {
    "tipo": "alerta",
    "titulo": "TikTok sem tração",
-   "evidencia": "TikTok: EDITAR 39, SKILLS 26, WINDOWS 22, GOOGLE 8, GTA 5, KIT 1 view; mediana 15 contra 117 no Instagram; só 1 curtida no total, 0 comentários e envios. EDITAR e KIT entraram agora.",
+   "evidencia": "Os 6 de 10–11/12: 1 a 39 views (mediana 15); os de 12/12 ainda não aparecem no Metricool.",
    "acao": "Não mudar roteiro por causa do TikTok; vale o chefe conferir o alcance da conta lá."
   }
  ],
