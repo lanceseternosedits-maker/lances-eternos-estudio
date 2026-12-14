@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-13 19:45",
- "leitura": "metricool_2026-12-13.json",
- "resumo": "O Metricool não atualizou o Instagram desde a leitura das 07:45: os 9 Reels de 10–12/12 têm exatamente os mesmos números e os 3 de hoje (COMPUTADOR 09:00, KIT 13:00, CLIPE 19:00), já publicados, ainda não aparecem. Só o TikTok de 12/12 entrou: PLACA 14, ANDROID 8 e DEVIA 1 view; as conclusões da manhã continuam valendo e a comparação de horário fica para 14/12.",
+ "em": "2026-12-14 07:50",
+ "leitura": "metricool_2026-12-14.json",
+ "resumo": "O Metricool atualizou: entraram os 3 Reels de 13/12 e o melhor foi COMPUTADOR (282 views em ~19 h, 43,9% nos 3 s, 8 salvos), tema novo; CLIPE (GTA de novo, 3 dias depois do GTA) fez 113 e 37,1% nos 3 s, 4ª prova de que tema repetido não rende. Horário: os 4 Reels das 06h–09h têm mediana 334 views contra ~130 dos 8 das 12h–19h, mas o tema pesa junto; SEGUNDA (06:08 de hoje) ainda sem dado.",
  "itens": [
   {
-   "tipo": "corrigir",
-   "titulo": "Gancho sem conflito segue derrubando os 3 s",
-   "evidencia": "Passa dos 3 s: DEVIA (\"valem ouro pro seu Windows\") 24,3%, EDITAR 20,4%, SKILLS 28,9% contra 43,3–45,7% de ANDROID, PLACA, GOOGLE, GTA e WINDOWS, que abrem com pergunta/conflito. Mediana dos 9: 43,3%.",
-   "acao": "1ª frase com conflito ou pergunta de incômodo + marca no 1º quadro; nada de abrir com elogio genérico (\"valem ouro\", \"Dá pra…\")."
-  },
-  {
    "tipo": "alerta",
-   "titulo": "Tema repetido não rende (3 provas)",
-   "evidencia": "DEVIA (Windows de novo 2 dias depois do WINDOWS 731) 135 views e 0 salvos; SKILLS 95 e EDITAR 107 repetiram temas que fizeram ~2,9 mil em novembro.",
-   "acao": "Nenhum tema/marca repetido em 14 dias, nem com outro título. Atenção: CLIPE (GTA 6, hoje 19:00) repete o tema do GTA de 10/12 (147 views); conferir na leitura de 14/12."
+   "titulo": "Tema repetido não rende (4 provas)",
+   "evidencia": "CLIPE (GTA 6 de novo, 3 dias depois do GTA 148) fez 113 views e 0 salvos, 37,1% nos 3 s; antes DEVIA 143, SKILLS 95, EDITAR 107. Temas novos de dezembro: WINDOWS 734, ANDROID 386, COMPUTADOR 282, GOOGLE 198.",
+   "acao": "Nenhum tema, jogo ou marca repetido em 14 dias, nem com outro título. Atenção: SEGUNDA (hoje 06h) repete PowerToys/Flow Launcher/Files do DEVIA e a placa Nvidia das 19:30 repete o PLACA de 12/12 — vale ler como teste de repetição."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Marca grande + incômodo do dia a dia",
-   "evidencia": "WINDOWS 731 views (20 salvos, 8 envios, 10,4 s de tempo médio) e ANDROID 279 (6 salvos, 2 envios) atacam propaganda/assinatura de marca que todo mundo usa; são os 2 melhores de dezembro.",
-   "acao": "Próximos roteiros: contagem de 5 grátis contra incômodo concreto de marca ainda não usada (Spotify, Netflix, WhatsApp, iPhone), 25–33 s, aviso de uso seguro."
+   "titulo": "Marca grande ou objeto de casa + incômodo concreto",
+   "evidencia": "WINDOWS (propaganda no Windows) 734, 20 salvos/8 envios; ANDROID (YouTube sem anúncio) subiu de 279 para 386; COMPUTADOR (\"Você ainda paga por programa?\", Notion grátis) 282 em ~19 h, 8 salvos/4 envios.",
+   "acao": "Na próxima rodada: tema novo com marca grande (Microsoft, Google, YouTube, Notion) e um incômodo do dia a dia na 1ª frase (propaganda, mensalidade, anúncio)."
   },
   {
    "tipo": "testar",
-   "titulo": "Kit dentro da contagem: KIT de 11/12 foi o pior",
-   "evidencia": "KIT/cardápio (4 grátis + assistente pago) 32 views, 35,5% nos 3 s, 2,9 s de tempo médio, 0 salvos; hoje saiu outro KIT (contas da casa, 13:00).",
-   "acao": "Comparar o KIT de hoje na leitura de 14/12; se ficar abaixo de 100 views, tirar o kit da contagem e deixá-lo só no 1º comentário."
+   "titulo": "Manhã (06h–09h) parece render mais",
+   "evidencia": "Reels das 06h–09h: WINDOWS 734, ANDROID 386, COMPUTADOR 282, SKILLS 95 (mediana 334). 12h–13h: GOOGLE 198, PLACA 141, KIT 130, EDITAR 107 (mediana ~136). 19h: GTA 148, DEVIA 143, CLIPE 113, KIT 32 (mediana ~128). Só 4 na manhã e com temas melhores: ainda não é firme.",
+   "acao": "Na próxima rodada, pôr o tema mais forte do dia no horário das 06h–09h e o mais fraco à noite; confirmar com mais 1 semana antes de mudar a grade."
+  },
+  {
+   "tipo": "corrigir",
+   "titulo": "Gancho sem conflito segue derrubando os 3 s",
+   "evidencia": "Passa dos 3 s: EDITAR 20,4%, DEVIA 27,0%, SKILLS 28,9%, CLIPE 37,1% contra 43,2–45,4% de quem abre com pergunta/conflito (GTA, GOOGLE, WINDOWS, ANDROID, COMPUTADOR, PLACA). Mediana dos 12: 43,45%.",
+   "acao": "1ª frase com conflito ou pergunta de incômodo + marca no 1º quadro; nada de abrir com elogio genérico nem com data (\"GTA 6 saiu em 19/11…\")."
+  },
+  {
+   "tipo": "testar",
+   "titulo": "Kit: o de contas foi bem melhor que o de cardápio",
+   "evidencia": "KIT contas (13/12, \"Você esquece conta vencendo?\") 130 views, 43,7% nos 3 s, 3 salvos; KIT cardápio (11/12) 32 views, 35,5%. Os dois ainda abaixo da mediana de 141.",
+   "acao": "Kit só com dor de dinheiro/obrigação (conta, boleto, prazo), nunca cardápio; no máximo 1 por semana até passar da mediana."
   },
   {
    "tipo": "alerta",
-   "titulo": "Retenção curta é o teto",
-   "evidencia": "Tempo médio 2,9–10,4 s em vídeos de ~33 s (mediana assiste 18%); só WINDOWS passa de 10 s. Salvar (2,4% do alcance) > comentar (1,4%).",
-   "acao": "Item nº 5 já com a imagem do resultado e corte a cada 1,5–2 s; CTA do meio na nº 3 (quem fica até o fim é minoria)."
-  },
-  {
-   "tipo": "alerta",
-   "titulo": "TikTok sem tração",
-   "evidencia": "Os 9 de 10–12/12: 1 a 39 views (mediana 8); os de 12/12 entraram com PLACA 14, ANDROID 8, DEVIA 1, contra 133–279 no Instagram.",
-   "acao": "Não gastar roteiro exclusivo no TikTok; manter só o espelhamento até a leitura semanal."
+   "titulo": "Retenção curta e TikTok parado",
+   "evidencia": "Tempo médio 2,9–10,4 s (quem fica vê ~17% do vídeo); só WINDOWS passa de 10 s. TikTok: mediana 8 views em 9 vídeos (EDITAR 39, SKILLS 26, WINDOWS 22); os 3 de 13/12 ainda não entraram.",
+   "acao": "Nº 5 da contagem já com o nome e o benefício em até 6 s; no TikTok nada muda até haver 1 semana com dados."
   }
  ],
  "semanas": [
