@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "LAR",
+ "tese": "O que a Amazon e o Google não queriam: sua casa obedecendo sem eles.",
+ "conceito": "contagem 5→1: o que a alexa não queria (casa, gancho 4); casa em corte à noite clara, mascote de pijama, apagando luzes",
+ "brinde": "Links dos 5 + por onde começar sem comprar aparelho caro",
+ "fontes": [
+  "https://github.com/esphome/esphome",
+  "https://github.com/Koenkk/zigbee2mqtt",
+  "https://github.com/node-red/node-red",
+  "https://github.com/blakeblackshear/frigate",
+  "https://github.com/home-assistant/core"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): ESPHome 12.282, Zigbee2MQTT 15.926, Node-RED 23.975, Frigate 38.579, Home Assistant 92.850; total 183.612.",
+ "obs": "Programas grátis; aparelhos (lâmpada, sensor, câmera) são à parte; pedem um computador ligado em casa.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE A ALEXA NÃO QUERIA",
+   "fala": "O que a Amazon e o Google não queriam: sua casa obedecendo sem eles.",
+   "legenda": "O que a Amazon e o Google não queriam: sua casa obedecendo sem eles.",
+   "visual": "O QUE A ALEXA NÃO QUERIA: planta da casa com luzes acendendo",
+   "itens": "casa-c4",
+   "etiqueta": [
+    "O QUE A ALEXA NÃO QUERIA",
+    "+183 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 MANDA EM TUDO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "ESPHome",
+   "fala": "Quinto: ESPHome. Cria sensor caseiro com plaquinha barata.",
+   "legenda": "Quinto: ESPHome. Cria sensor caseiro com plaquinha barata.",
+   "visual": "plaquinha virando sensor",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "esphome/esphome",
+   "estrelas": 12282
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Zigbee2MQTT",
+   "fala": "Quarto: Zigbee2MQTT. Junta aparelhos de marcas diferentes.",
+   "legenda": "Quarto: Zigbee2MQTT. Junta aparelhos de marcas diferentes.",
+   "visual": "lâmpadas de várias marcas num só fio",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Koenkk/zigbee2mqtt",
+   "estrelas": 15926
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Node-RED",
+   "fala": "Terceiro: Node-RED. Monta regras ligando blocos na tela. Essa é legalzinha… comenta LAR, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Node-RED. Monta regras ligando blocos na tela. Essa é legalzinha… comenta LAR, deixa o like e manda pra um amigo.",
+   "visual": "blocos encaixando",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "node-red/node-red",
+   "estrelas": 23975
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Frigate",
+   "fala": "Segundo: Frigate. A câmera reconhece pessoa na hora.",
+   "legenda": "Segundo: Frigate. A câmera reconhece pessoa na hora.",
+   "visual": "câmera marcando um boneco no portão",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "blakeblackshear/frigate",
+   "estrelas": 38579
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Home Assistant",
+   "fala": "E o primeiro: Home Assistant. Controla a casa toda num painel.",
+   "legenda": "E o primeiro: Home Assistant. Controla a casa toda num painel.",
+   "visual": "planta da casa com luzes acendendo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "home-assistant/core",
+   "estrelas": 92850
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta LAR e me segue. O que você esquece ligado: luz, ventilador ou televisão?",
+   "legenda": "Comenta LAR e me segue. O que você esquece ligado: luz, ventilador ou televisão?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "c) Fraunces",
+  "mascote": "de pijama, apagando luzes",
+  "cenario": "casa em corte à noite clara"
+ },
+ "palavras": 83,
+ "duracao_estimada_s": 29.1
+}

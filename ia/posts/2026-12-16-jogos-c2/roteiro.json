@@ -1,0 +1,141 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "DOOM",
+ "tese": "Você jogou isso e nunca viu por dentro. Agora é grátis.",
+ "conceito": "contagem 5→1: você nunca viu por dentro (jogos, gancho 2); museu de videogame, mascote de óculos 3D, abrindo um baú",
+ "brinde": "Links dos 5 códigos oficiais + 1 curiosidade de cada",
+ "fontes": [
+  "https://github.com/id-Software/wolf3d",
+  "https://github.com/electronicarts/CnC_Red_Alert",
+  "https://github.com/jmechner/Prince-of-Persia-Apple-II",
+  "https://github.com/id-Software/Quake-III-Arena",
+  "https://github.com/id-Software/DOOM",
+  "https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Wolfenstein 3D 2.581, Red Alert 6.702, Prince of Persia 6.932, Quake 3 8.366, Doom 20.045; total 44.626.",
+ "obs": "O código é aberto para estudar; arte, fases e som dos jogos continuam com os donos.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "VOCÊ NUNCA VIU POR DENTRO",
+   "fala": "Você jogou isso e nunca viu por dentro. Agora é grátis.",
+   "legenda": "Você jogou isso e nunca viu por dentro. Agora é grátis.",
+   "visual": "VOCÊ NUNCA VIU POR DENTRO: o mesmo jogo em calculadora, relógio e geladeira",
+   "itens": "jogos-c2",
+   "etiqueta": [
+    "VOCÊ NUNCA VIU POR DENTRO",
+    "+44 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 RODA EM QUASE TUDO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Wolfenstein 3D",
+   "fala": "Quinto: Wolfenstein 3D. O avô dos jogos de tiro.",
+   "legenda": "Quinto: Wolfenstein 3D. O avô dos jogos de tiro.",
+   "visual": "labirinto de blocos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "id-Software/wolf3d",
+   "estrelas": 2581
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Red Alert",
+   "fala": "Quarto: Red Alert. A própria EA publicou o código.",
+   "legenda": "Quarto: Red Alert. A própria EA publicou o código.",
+   "visual": "tanques de brinquedo no mapa",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "electronicarts/CnC_Red_Alert",
+   "estrelas": 6702
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Prince of Persia",
+   "fala": "Terceiro: Prince of Persia. Feito no Apple 2 nos anos oitenta. Essa é legalzinha… comenta DOOM, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Prince of Persia. Feito no Apple 2 nos anos oitenta. Essa é legalzinha… comenta DOOM, deixa o like e manda pra um amigo.",
+   "visual": "disquete e príncipe de blocos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jmechner/Prince-of-Persia-Apple-II",
+   "estrelas": 6932
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Quake 3",
+   "fala": "Segundo: Quake 3. Liberado pela própria criadora.",
+   "legenda": "Segundo: Quake 3. Liberado pela própria criadora.",
+   "visual": "arena 3D de blocos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "id-Software/Quake-III-Arena",
+   "estrelas": 8366
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Doom",
+   "fala": "E o primeiro: Doom. O código que foi parar em todo canto.",
+   "legenda": "E o primeiro: Doom. O código que foi parar em todo canto.",
+   "visual": "o mesmo jogo em calculadora, relógio e geladeira",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "id-Software/DOOM",
+   "estrelas": 20045
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar pra alguém. Comenta DOOM e me segue. Qual jogo marcou sua infância: de luta, de tiro ou de corrida?",
+   "legenda": "Salva pra contar pra alguém. Comenta DOOM e me segue. Qual jogo marcou sua infância: de luta, de tiro ou de corrida?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "e) letras caindo",
+  "contador": "f) termômetro",
+  "legenda": "e) tarja de TV",
+  "transicao": "f) zoom atravessando tela",
+  "camera": "f) plongée",
+  "fechamento": "d) tela CONTINUE",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de óculos 3D, abrindo um baú",
+  "cenario": "museu de videogame"
+ },
+ "palavras": 94,
+ "duracao_estimada_s": 33.0
+}

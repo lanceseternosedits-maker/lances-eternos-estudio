@@ -1,0 +1,7 @@
+Aqui está o kit Super Assistente de IA (R$ 17), com o Organizador da semana e mais 9: iaem60s.com/kit?o=dm
+
+E os links grátis do vídeo:
+2. Home Assistant: github.com/home-assistant/core
+3. Frigate: github.com/blakeblackshear/frigate
+4. Node-RED: github.com/node-red/node-red
+5. Zigbee2MQTT: github.com/Koenkk/zigbee2mqtt

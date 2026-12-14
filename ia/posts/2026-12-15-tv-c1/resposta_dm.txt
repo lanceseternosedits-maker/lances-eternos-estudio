@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Sunshine: github.com/SunshineStream/Sunshine
+2. Kodi: github.com/xbmc/xbmc
+3. Moonlight: github.com/moonlight-stream/moonlight-android
+4. LibreELEC: github.com/LibreELEC/LibreELEC.tv
+5. Jellyfin: github.com/jellyfin/jellyfin-androidtv
+
+Qual instalar primeiro na sua tv: comece pelo Sunshine. Projetos independentes; LibreELEC instala um sistema em aparelho próprio (PC pequeno ou Raspberry Pi), não na TV em si; Moonlight precisa do Sunshine no PC; Jellyfin usa seus próprios vídeos.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

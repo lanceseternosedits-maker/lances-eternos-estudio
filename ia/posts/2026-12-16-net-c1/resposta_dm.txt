@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. NetAlertX: github.com/netalertx/NetAlertX
+2. OpenWrt: github.com/openwrt/openwrt
+3. WiFiAnalyzer: github.com/VREMSoftwareDevelopment/WiFiAnalyzer
+4. LibreSpeed: github.com/librespeed/speedtest
+5. iperf: github.com/esnet/iperf
+
+Passo a passo pra achar o ponto fraco do sinal: comece pelo NetAlertX. Use só na sua própria rede; OpenWrt troca o sistema do roteador e só serve em modelos compatíveis (pode inutilizar o aparelho).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

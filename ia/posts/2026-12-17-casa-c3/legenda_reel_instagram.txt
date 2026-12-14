@@ -1,0 +1,20 @@
+Comenta KIT que eu te mando os links. 💬
+
+Sua semana vive uma bagunça? Cinco coisas que se organizam sozinhas.
+
+5º Zigbee2MQTT: Junta aparelhos de marcas diferentes.
+4º Node-RED: Monta regras ligando blocos na tela.
+3º Frigate: A câmera reconhece pessoa na hora.
+2º Home Assistant: Controla a casa toda num painel.
+1º Organizador da semana: Monta sua semana em blocos, sem esquecimento.
+
+⚠️ Programas grátis; aparelhos (lâmpada, sensor, câmera) são à parte; pedem um computador ligado em casa. A nº 1 é do Super Assistente de IA (pago, R$ 17).
+
+💬 Comenta KIT e me segue. Deixa o like e manda pra um amigo.
+
+O que você esquece ligado: luz, ventilador ou televisão? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 14/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#casainteligente #automacao #alexa #gratis #tecnologia

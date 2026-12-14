@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-18",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "livros",
+  "leitura",
+  "audiolivro",
+  "Kindle",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/gotson/komga",
+  "https://github.com/Kareadita/Kavita",
+  "https://github.com/advplyr/audiobookshelf",
+  "https://github.com/kovidgoyal/calibre",
+  "https://github.com/koreader/koreader"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Komga 6.926, Kavita 12.297, Audiobookshelf 15.327, Calibre 26.722, KOReader 31.807; total 93.079.",
+ "cta": "LIVRO",
+ "polemica": false,
+ "candidato": "livro-c2",
+ "primeiro_comentario": "💬 Comenta LIVRO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-18 06:00",
+  "tiktok": "2026-12-18 06:00"
+ },
+ "vaga": 13,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 40%, abaixo do corte"
+}

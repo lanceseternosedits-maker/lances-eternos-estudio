@@ -1,0 +1,20 @@
+Comenta WIFI que eu te mando os links. 💬
+
+Cinco programas grátis pro seu computador mostram quem usa seu Wi-Fi.
+
+5º iperf: Mede a velocidade entre dois aparelhos seus.
+4º LibreSpeed: Faz seu próprio teste de velocidade.
+3º WiFiAnalyzer: Mostra qual canal está lotado.
+2º OpenWrt: Dá um sistema novo a roteador compatível.
+1º NetAlertX: Avisa quando um aparelho desconhecido entra.
+
+⚠️ Use só na sua própria rede; OpenWrt troca o sistema do roteador e só serve em modelos compatíveis (pode inutilizar o aparelho).
+
+💬 Comenta WIFI e me segue. Deixa o like e manda pra um amigo.
+
+Onde o Wi-Fi morre na sua casa: quarto, banheiro ou cozinha? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 14/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#wifi #internet #casa #gratis #tecnologia

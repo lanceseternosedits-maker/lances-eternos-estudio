@@ -1,0 +1,137 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Boleto venceu de novo? Cinco coisas que a IA e a casa fazem.",
+ "conceito": "contagem 5→1: boleto venceu de novo? (tv, gancho 3); sala de domingo com cortina amarela, mascote de roupão, carregando um sofá",
+ "brinde": "DM do kit (checkout)",
+ "fontes": [
+  "https://github.com/LibreELEC/LibreELEC.tv",
+  "https://github.com/moonlight-stream/moonlight-android",
+  "https://github.com/xbmc/xbmc",
+  "https://github.com/SunshineStream/Sunshine"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): LibreELEC 2.902, Moonlight 7.797, Kodi 21.621, Sunshine 44.845; total 77.165.",
+ "obs": "Projetos independentes; LibreELEC instala um sistema em aparelho próprio (PC pequeno ou Raspberry Pi), não na TV em si; Moonlight precisa do Sunshine no PC; Jellyfin usa seus próprios vídeos. A nº 1 é do Super Assistente de IA (pago, R$ 17).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "BOLETO VENCEU DE NOVO?",
+   "fala": "Boleto venceu de novo? Cinco coisas que a IA e a casa fazem.",
+   "legenda": "Boleto venceu de novo? Cinco coisas que a IA e a casa fazem.",
+   "visual": "BOLETO VENCEU DE NOVO?: PC na mesa enviando um feixe de luz à TV",
+   "itens": "tv-c3",
+   "etiqueta": [
+    "BOLETO VENCEU DE NOVO?",
+    "+77 MIL ESTRELAS SOMADAS",
+    "E A Nº 1 É DO KIT"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "LibreELEC",
+   "fala": "Quinto: LibreELEC. Transforma um Raspberry Pi em central de mídia.",
+   "legenda": "Quinto: LibreELEC. Transforma um Raspberry Pi em central de mídia.",
+   "visual": "plaquinha virando aparelho de TV",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "LibreELEC/LibreELEC.tv",
+   "estrelas": 2902
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Moonlight",
+   "fala": "Quarto: Moonlight. Leva o jogo do PC pra TV.",
+   "legenda": "Quarto: Moonlight. Leva o jogo do PC pra TV.",
+   "visual": "jogo saindo do PC e entrando na TV",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "moonlight-stream/moonlight-android",
+   "estrelas": 7797
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Kodi",
+   "fala": "Terceiro: Kodi. Organiza filme, música e foto na sala. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Kodi. Organiza filme, música e foto na sala. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "visual": "menu de cinema na sala",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "xbmc/xbmc",
+   "estrelas": 21621
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Sunshine",
+   "fala": "Segundo: Sunshine. É o que faz seu PC transmitir pra TV.",
+   "legenda": "Segundo: Sunshine. É o que faz seu PC transmitir pra TV.",
+   "visual": "PC na mesa enviando um feixe de luz à TV",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "SunshineStream/Sunshine",
+   "estrelas": 44845
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Assistente de contas da casa",
+   "fala": "E o primeiro: Assistente de contas da casa. Organiza boletos e avisa o que vence.",
+   "legenda": "E o primeiro: Assistente de contas da casa. Organiza boletos e avisa o que vence.",
+   "visual": "assistente do kit montando a lista",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. O que passa na sua TV no jantar: série, jogo ou notícia?",
+   "legenda": "Comenta KIT e me segue. O que passa na sua TV no jantar: série, jogo ou notícia?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "c) Fraunces",
+  "mascote": "de roupão, carregando um sofá",
+  "cenario": "sala de domingo com cortina amarela"
+ },
+ "palavras": 97,
+ "duracao_estimada_s": 34.0
+}

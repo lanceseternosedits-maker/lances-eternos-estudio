@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-18",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "estudo",
+  "memória",
+  "prova",
+  "repetição espaçada",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/excalidraw/excalidraw",
+  "https://github.com/zotero/zotero",
+  "https://github.com/logseq/logseq",
+  "https://github.com/laurent22/joplin",
+  "https://github.com/ankitects/anki"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Excalidraw 137.388, Zotero 16.191, Logseq 45.877, Joplin 57.606, Anki 33.491; total 290.553.",
+ "cta": "PROVA",
+ "polemica": false,
+ "candidato": "prova-c5",
+ "primeiro_comentario": "💬 Comenta PROVA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-18 12:00",
+  "tiktok": "2026-12-18 12:00"
+ },
+ "vaga": 14,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 39%, abaixo do corte"
+}

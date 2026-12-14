@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Upscayl: github.com/upscayl/upscayl
+2. Real-ESRGAN: github.com/xinntao/Real-ESRGAN
+3. GFPGAN: github.com/TencentARC/GFPGAN
+4. IOPaint: github.com/Sanster/IOPaint
+5. rembg: github.com/danielgatis/rembg
+
+Qual usar em cada tipo de foto: comece pelo Upscayl. Rodam no computador; a IA inventa detalhes e não recupera a foto original; alguns pedem instalação por comandos.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

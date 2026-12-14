@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "ANUNCIO",
+ "tese": "O que o YouTube não queria: cinco projetos grátis contra propaganda.",
+ "conceito": "contagem 5→1: o que o youtube não queria (ads, gancho 4); campo com placas voando, mascote de goleiro, defendendo banners",
+ "brinde": "Links dos 5 + passo a passo pra bloquear anúncio no seu PC e Wi-Fi",
+ "fontes": [
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/brave/brave-browser",
+  "https://github.com/AdguardTeam/AdGuardHome",
+  "https://github.com/pi-hole/pi-hole",
+  "https://github.com/gorhill/uBlock"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): SponsorBlock 14.351, Brave 24.468, AdGuard Home 39.295, Pi-hole 62.731, uBlock Origin 70.223; total 211.068.",
+ "obs": "Bloquear anúncio no seu aparelho é permitido em muitos casos, mas pode violar os termos de alguns sites; nem todo anúncio some (ex.: os do próprio app de vídeo na TV).",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O YOUTUBE NÃO QUERIA",
+   "fala": "O que o YouTube não queria: cinco projetos grátis contra propaganda.",
+   "legenda": "O que o YouTube não queria: cinco projetos grátis contra propaganda.",
+   "visual": "O QUE O YOUTUBE NÃO QUERIA: página limpa, banners caindo",
+   "itens": "ads-c4",
+   "etiqueta": [
+    "O QUE O YOUTUBE NÃO QUERIA",
+    "+211 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 LIMPA A CASA TODA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "SponsorBlock",
+   "fala": "Quinto: SponsorBlock. Pula o merchan dentro do vídeo.",
+   "legenda": "Quinto: SponsorBlock. Pula o merchan dentro do vídeo.",
+   "visual": "tesoura cortando um trecho do vídeo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ajayyy/SponsorBlock",
+   "estrelas": 14351
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Brave",
+   "fala": "Quarto: Brave. Navegador que já bloqueia anúncio.",
+   "legenda": "Quarto: Brave. Navegador que já bloqueia anúncio.",
+   "visual": "navegador com escudo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "brave/brave-browser",
+   "estrelas": 24468
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "AdGuard Home",
+   "fala": "Terceiro: AdGuard Home. Filtra propaganda na rede de casa. Essa é legalzinha… comenta ANUNCIO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: AdGuard Home. Filtra propaganda na rede de casa. Essa é legalzinha… comenta ANUNCIO, deixa o like e manda pra um amigo.",
+   "visual": "peneira no roteador",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "AdguardTeam/AdGuardHome",
+   "estrelas": 39295
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Pi-hole",
+   "fala": "Segundo: Pi-hole. Um buraco negro pra anúncio no Wi-Fi.",
+   "legenda": "Segundo: Pi-hole. Um buraco negro pra anúncio no Wi-Fi.",
+   "visual": "buraco negro engolindo banners",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "pi-hole/pi-hole",
+   "estrelas": 62731
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "uBlock Origin",
+   "fala": "E o primeiro: uBlock Origin. Some com o anúncio no navegador.",
+   "legenda": "E o primeiro: uBlock Origin. Some com o anúncio no navegador.",
+   "visual": "página limpa, banners caindo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "gorhill/uBlock",
+   "estrelas": 70223
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta ANUNCIO e me segue. Onde o anúncio mais te irrita: no celular, no PC ou na TV?",
+   "legenda": "Comenta ANUNCIO e me segue. Onde o anúncio mais te irrita: no celular, no PC ou na TV?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "d) virada de página",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) cartazes na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de goleiro, defendendo banners",
+  "cenario": "campo com placas voando"
+ },
+ "palavras": 86,
+ "duracao_estimada_s": 30.2
+}

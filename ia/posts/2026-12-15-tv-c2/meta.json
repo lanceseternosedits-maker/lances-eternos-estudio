@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-15",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "TV",
+  "Android TV",
+  "jogos",
+  "sala",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/jellyfin/jellyfin-androidtv",
+  "https://github.com/LibreELEC/LibreELEC.tv",
+  "https://github.com/moonlight-stream/moonlight-android",
+  "https://github.com/xbmc/xbmc",
+  "https://github.com/SunshineStream/Sunshine"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Jellyfin 4.813, LibreELEC 2.902, Moonlight 7.797, Kodi 21.621, Sunshine 44.845; total 81.978.",
+ "cta": "SOFA",
+ "polemica": false,
+ "candidato": "tv-c2",
+ "primeiro_comentario": "💬 Comenta SOFA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-15 06:00",
+  "tiktok": "2026-12-15 06:00"
+ },
+ "vaga": 1,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 32%, abaixo do corte"
+}

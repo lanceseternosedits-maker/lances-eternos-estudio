@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "PROVA",
+ "tese": "Seu computador pode te ajudar a passar: cinco programas grátis de estudo.",
+ "conceito": "contagem 5→1: seu pc ajuda a estudar (prova, gancho 5); mesa de estudo amarela, mascote de capelo, riscando o calendário",
+ "brinde": "Links dos 5 + o passo a passo da repetição espaçada",
+ "fontes": [
+  "https://github.com/excalidraw/excalidraw",
+  "https://github.com/zotero/zotero",
+  "https://github.com/logseq/logseq",
+  "https://github.com/laurent22/joplin",
+  "https://github.com/ankitects/anki"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Excalidraw 137.388, Zotero 16.191, Logseq 45.877, Joplin 57.606, Anki 33.491; total 290.553.",
+ "obs": "Nenhum app garante nota; o Anki é grátis no computador e no Android, pago no iPhone.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEU PC AJUDA A ESTUDAR",
+   "fala": "Seu computador pode te ajudar a passar: cinco programas grátis de estudo.",
+   "legenda": "Seu computador pode te ajudar a passar: cinco programas grátis de estudo.",
+   "visual": "SEU PC AJUDA A ESTUDAR: cartão voltando no calendário",
+   "itens": "prova-c5",
+   "etiqueta": [
+    "SEU PC AJUDA A ESTUDAR",
+    "+290 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 REPETE NA HORA CERTA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Excalidraw",
+   "fala": "Quinto: Excalidraw. Desenhe a matéria em vez de só ler.",
+   "legenda": "Quinto: Excalidraw. Desenhe a matéria em vez de só ler.",
+   "visual": "quadro branco com desenhos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "excalidraw/excalidraw",
+   "estrelas": 137388
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Zotero",
+   "fala": "Quarto: Zotero. Guarda as fontes do seu trabalho.",
+   "legenda": "Quarto: Zotero. Guarda as fontes do seu trabalho.",
+   "visual": "fichário",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "zotero/zotero",
+   "estrelas": 16191
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Logseq",
+   "fala": "Terceiro: Logseq. Liga uma anotação na outra. Essa é legalzinha… comenta PROVA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Logseq. Liga uma anotação na outra. Essa é legalzinha… comenta PROVA, deixa o like e manda pra um amigo.",
+   "visual": "notas conectadas por fios",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "logseq/logseq",
+   "estrelas": 45877
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Joplin",
+   "fala": "Segundo: Joplin. Junta tudo num caderno só seu.",
+   "legenda": "Segundo: Joplin. Junta tudo num caderno só seu.",
+   "visual": "caderno engolindo papéis",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "laurent22/joplin",
+   "estrelas": 57606
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Anki",
+   "fala": "E o primeiro: Anki. Mostra a pergunta antes de você esquecer.",
+   "legenda": "E o primeiro: Anki. Mostra a pergunta antes de você esquecer.",
+   "visual": "cartão voltando no calendário",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ankitects/anki",
+   "estrelas": 33491
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta PROVA e me segue. Quando você estuda: no ônibus, de noite ou na véspera?",
+   "legenda": "Comenta PROVA e me segue. Quando você estuda: no ônibus, de noite ou na véspera?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua",
+  "nome": "b) carimbo batendo",
+  "contador": "c) medidor circular",
+  "legenda": "b) palavra gigante com pop",
+  "transicao": "c) íris circular",
+  "camera": "d) órbita",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de capelo, riscando o calendário",
+  "cenario": "mesa de estudo amarela"
+ },
+ "palavras": 84,
+ "duracao_estimada_s": 29.5
+}

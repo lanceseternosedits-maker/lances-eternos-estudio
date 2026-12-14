@@ -1,12 +1,12 @@
 # Grafo de conteúdo do IA em 60s
-Gerado em 2026-12-10 05:00 · 400 posts · 1744 nós · 5679 ligações
+Gerado em 2026-12-14 04:57 · 470 posts · 1897 nós · 6887 ligações
 
 ## Use antes de criar
 
-- **Temas saturados (3+ posts em 7 dias, evite):** grátis, PC, IA, github, Windows, programas, história, jogos, Microsoft, casa, computador, editar vídeo, assistente, vídeo, fotos, produtividade, celular, PDF, documentos, OCR, streaming, Netflix, filmes, Nvidia, senhas, GTA 6, áudio, WhatsApp, transcrição, Whisper, gameplay, gravar tela, Loom, OBS, HD cheio, espaço, limpeza, internet, Wi-Fi, propaganda, velocidade, travando, lento, temperatura, segurança, cofre, pendrive
+- **Temas saturados (3+ posts em 7 dias, evite):** grátis, história, código aberto, jogos, PC, IA, Doom, internet, casa, github, GTA 6, celular, TV, Microsoft, PlayStation, Apple, história da computação, Apollo 11, HD cheio, espaço, limpeza, PS5, jogo remoto, Android TV, sala, iPhone, AirDrop, Mac antigo, fotos, foto borrada, jogos clássicos, Quake, Wi-Fi, roteador, propaganda, bloqueador de anúncios, PC travando, temperatura, ventoinha, notebook, casa inteligente, automação, câmera, luz, MS-DOS, Windows antigo, livros, leitura, audiolivro, Kindle, estudo, memória, prova, repetição espaçada, produtividade, computador, programas, Windows, assistente
 - **Empresas saturadas (3+ posts em 7 dias, evite):** nenhuma
 - **Pilares sem post nos últimos 7 dias (prioridade):** novidade, tutorial, recomendacao, em_alta
-- **Posts por pilar (7 dias):** reel 62
+- **Posts por pilar (7 dias):** reel 88
 
 ## O que vem funcionando
 
@@ -16,7 +16,7 @@ Gerado em 2026-12-10 05:00 · 400 posts · 1744 nós · 5679 ligações
 | lista | 7 | 247 |
 | tutorial | 8 | 98 |
 | em_alta | 4 | 94 |
-| reel | 366 | 56 |
+| reel | 436 | 50 |
 | notícia | 2 | 8 |
 | novidade | 9 | 3 |
 | recomendacao | 3 | sem dado |
@@ -52,7 +52,7 @@ Gerado em 2026-12-10 05:00 · 400 posts · 1744 nós · 5679 ligações
 | paleta vermelho NO AR + madeira + verde-válvula | 1 | 306 |
 | paleta azul-klein + laranja + branco-papel | 1 | 149 |
 | paleta 0 | 1 | 94 |
-| paleta None | 375 | 82 |
+| paleta None | 445 | 73 |
 | paleta 2 | 5 | 23 |
 | paleta 1 | 9 | 5 |
 | paleta 3 | 4 | 3 |
@@ -67,14 +67,14 @@ Gerado em 2026-12-10 05:00 · 400 posts · 1744 nós · 5679 ligações
 | 08h | 2 | 220 |
 | 19h | 6 | 94 |
 | 12h | 3 | 94 |
-| 20h | 345 | 53 |
+| 20h | 415 | 47 |
 | 04h | 1 | 23 |
 
 ### Rede
 | Rede | posts | engajamento médio |
 |---|---|---|
-| tiktok | 371 | 84 |
-| instagram | 374 | 83 |
+| tiktok | 441 | 75 |
+| instagram | 444 | 74 |
 | story | 8 | 25 |
 | instagram_reel | 1 | 23 |
 | youtube | 15 | 3 |
@@ -103,20 +103,20 @@ Gerado em 2026-12-10 05:00 · 400 posts · 1744 nós · 5679 ligações
 
 | Tema | posts |
 |---|---|
-| grátis | 111 |
-| PC | 81 |
-| IA | 55 |
-| jogos | 51 |
+| grátis | 171 |
+| PC | 86 |
+| IA | 60 |
+| jogos | 56 |
+| história | 52 |
 | github | 44 |
-| história | 42 |
+| celular | 36 |
 | produtividade | 34 |
 | assistente | 33 |
-| celular | 31 |
 | ChatGPT | 30 |
 | Nvidia | 28 |
-| kit | 24 |
 | programas | 24 |
+| kit | 24 |
+| GTA 6 | 22 |
 | Windows | 20 |
-| GTA 6 | 17 |
 
 Engajamento = salvamentos×3 + compartilhamentos×3 + comentários×2 + curtidas, somado nas redes.

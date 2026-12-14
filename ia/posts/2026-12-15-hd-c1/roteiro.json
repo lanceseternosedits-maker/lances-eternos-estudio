@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "DISCO",
+ "tese": "Seu HD vive cheio e você nem sabe do quê? Veja cinco programas grátis.",
+ "conceito": "contagem 5→1: hd cheio de quê? (hd, gancho 1); depósito claro com prateleiras, mascote de macacão, empurrando caixas",
+ "brinde": "Links dos 5 + passo a passo pra liberar espaço sem apagar o que importa",
+ "fontes": [
+  "https://github.com/windirstat/windirstat",
+  "https://github.com/Byron/dua-cli",
+  "https://github.com/bleachbit/bleachbit",
+  "https://github.com/microsoft/calculator",
+  "https://github.com/qarmin/czkawka"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): WinDirStat 4.788, dua-cli 6.665, BleachBit 7.773, Calculadora do Windows 31.099, Czkawka 36.145; total 86.470.",
+ "obs": "Todos grátis; confira antes de apagar; WinDirStat é para Windows; dua-cli é de terminal (mais técnico).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "HD CHEIO DE QUÊ?",
+   "fala": "Seu HD vive cheio e você nem sabe do quê? Veja cinco programas grátis.",
+   "legenda": "Seu HD vive cheio e você nem sabe do quê? Veja cinco programas grátis.",
+   "visual": "HD CHEIO DE QUÊ?: fotos iguais lado a lado",
+   "itens": "hd-c1",
+   "etiqueta": [
+    "HD CHEIO DE QUÊ?",
+    "+86 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 ACHA ARQUIVO REPETIDO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "WinDirStat",
+   "fala": "Quinto: WinDirStat. Mostra em blocos o que lota o disco.",
+   "legenda": "Quinto: WinDirStat. Mostra em blocos o que lota o disco.",
+   "visual": "mapa colorido do disco",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "windirstat/windirstat",
+   "estrelas": 4788
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "dua-cli",
+   "fala": "Quarto: dua-cli. Lista as pastas mais pesadas, bem rápido.",
+   "legenda": "Quarto: dua-cli. Lista as pastas mais pesadas, bem rápido.",
+   "visual": "ranking de pastas",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Byron/dua-cli",
+   "estrelas": 6665
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "BleachBit",
+   "fala": "Terceiro: BleachBit. Apaga arquivos temporários que sobram. Essa é legalzinha… comenta DISCO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: BleachBit. Apaga arquivos temporários que sobram. Essa é legalzinha… comenta DISCO, deixa o like e manda pra um amigo.",
+   "visual": "vassoura em pilha de arquivos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bleachbit/bleachbit",
+   "estrelas": 7773
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Calculadora do Windows",
+   "fala": "Segundo: Calculadora do Windows. Também converte bytes em gigas.",
+   "legenda": "Segundo: Calculadora do Windows. Também converte bytes em gigas.",
+   "visual": "calculadora convertendo números",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/calculator",
+   "estrelas": 31099
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Czkawka (lê-se tchávka)",
+   "fala": "E o primeiro: Tchávka. Acha foto repetida. Confira antes de apagar.",
+   "legenda": "E o primeiro: Tchávka. Acha foto repetida. Confira antes de apagar.",
+   "visual": "fotos iguais lado a lado",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "qarmin/czkawka",
+   "estrelas": 36145
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta DISCO e me segue. O que mais lota o seu PC: fotos, vídeos ou jogos?",
+   "legenda": "Comenta DISCO e me segue. O que mais lota o seu PC: fotos, vídeos ou jogos?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua",
+  "nome": "b) carimbo batendo",
+  "contador": "c) medidor circular",
+  "legenda": "b) palavra gigante com pop",
+  "transicao": "c) íris circular",
+  "camera": "d) órbita",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de macacão, empurrando caixas",
+  "cenario": "depósito claro com prateleiras"
+ },
+ "palavras": 89,
+ "duracao_estimada_s": 31.2
+}

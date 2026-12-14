@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-16",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Apple",
+  "iPhone",
+  "AirDrop",
+  "Mac antigo",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/libimobiledevice/libimobiledevice",
+  "https://github.com/FDH2/UxPlay",
+  "https://github.com/KDE/kdeconnect-kde",
+  "https://github.com/dortania/OpenCore-Legacy-Patcher",
+  "https://github.com/localsend/localsend"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): libimobiledevice 8.433, UxPlay 3.454, KDE Connect 4.263, OpenCore 19.266, LocalSend 103.784; total 139.200.",
+ "cta": "MACA",
+ "polemica": true,
+ "candidato": "apple-c2",
+ "primeiro_comentario": "💬 Comenta MACA que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-16 19:30",
+  "tiktok": "2026-12-16 19:30"
+ },
+ "vaga": 7,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 36%, abaixo do corte"
+}

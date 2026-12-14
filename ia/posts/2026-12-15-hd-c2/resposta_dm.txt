@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Czkawka: github.com/qarmin/czkawka
+2. Calculadora do Windows: github.com/microsoft/calculator
+3. BleachBit: github.com/bleachbit/bleachbit
+4. dua-cli: github.com/Byron/dua-cli
+5. WinDirStat: github.com/windirstat/windirstat
+
+Passo a passo pra liberar espaço sem apagar o que importa: comece pelo Czkawka. Todos grátis; confira antes de apagar; WinDirStat é para Windows; dua-cli é de terminal (mais técnico).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

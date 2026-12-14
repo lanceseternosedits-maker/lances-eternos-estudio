@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "LIVRO",
+ "tese": "Não lê porque não tem tempo? Estes programas grátis leem com você.",
+ "conceito": "contagem 5→1: sem tempo pra ler? (livro, gancho 3); varanda com estante, mascote de cachecol, lendo na rede",
+ "brinde": "Links dos 5 + como montar sua estante no celular",
+ "fontes": [
+  "https://github.com/gotson/komga",
+  "https://github.com/Kareadita/Kavita",
+  "https://github.com/advplyr/audiobookshelf",
+  "https://github.com/kovidgoyal/calibre",
+  "https://github.com/koreader/koreader"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Komga 6.926, Kavita 12.297, Audiobookshelf 15.327, Calibre 26.722, KOReader 31.807; total 93.079.",
+ "obs": "Use com livros que são seus ou de domínio público; Audiobookshelf, Kavita e Komga pedem um computador servidor.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEM TEMPO PRA LER?",
+   "fala": "Não lê porque não tem tempo? Estes programas grátis leem com você.",
+   "legenda": "Não lê porque não tem tempo? Estes programas grátis leem com você.",
+   "visual": "SEM TEMPO PRA LER?: leitor de tela cinza ajustando letra",
+   "itens": "livro-c3",
+   "etiqueta": [
+    "SEM TEMPO PRA LER?",
+    "+93 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 LÊ EM QUALQUER TELA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Komga",
+   "fala": "Quinto: Komga. Organiza quadrinhos e mangás seus.",
+   "legenda": "Quinto: Komga. Organiza quadrinhos e mangás seus.",
+   "visual": "estante de gibis",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "gotson/komga",
+   "estrelas": 6926
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Kavita",
+   "fala": "Quarto: Kavita. Vira sua biblioteca particular no navegador.",
+   "legenda": "Quarto: Kavita. Vira sua biblioteca particular no navegador.",
+   "visual": "biblioteca na tela",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Kareadita/Kavita",
+   "estrelas": 12297
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Audiobookshelf",
+   "fala": "Terceiro: Audiobookshelf. Guarda audiolivro e lembra onde parou. Essa é legalzinha… comenta LIVRO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Audiobookshelf. Guarda audiolivro e lembra onde parou. Essa é legalzinha… comenta LIVRO, deixa o like e manda pra um amigo.",
+   "visual": "fones e marcador",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "advplyr/audiobookshelf",
+   "estrelas": 15327
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Calibre",
+   "fala": "Segundo: Calibre. Organiza e converte os seus ebooks.",
+   "legenda": "Segundo: Calibre. Organiza e converte os seus ebooks.",
+   "visual": "pilha de livros virando arquivos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "kovidgoyal/calibre",
+   "estrelas": 26722
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "KOReader",
+   "fala": "E o primeiro: KOReader. Deixa o leitor digital do seu jeito.",
+   "legenda": "E o primeiro: KOReader. Deixa o leitor digital do seu jeito.",
+   "visual": "leitor de tela cinza ajustando letra",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "koreader/koreader",
+   "estrelas": 31807
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta LIVRO e me segue. Onde você mais lê: no ônibus, na cama ou no trabalho?",
+   "legenda": "Comenta LIVRO e me segue. Onde você mais lê: no ônibus, na cama ou no trabalho?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "c) Fraunces",
+  "mascote": "de cachecol, lendo na rede",
+  "cenario": "varanda com estante"
+ },
+ "palavras": 83,
+ "duracao_estimada_s": 29.1
+}

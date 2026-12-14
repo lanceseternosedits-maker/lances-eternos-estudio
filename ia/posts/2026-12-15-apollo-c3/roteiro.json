@@ -1,0 +1,142 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "LUA",
+ "tese": "Guardaram isso por décadas. Hoje qualquer um lê, de graça.",
+ "conceito": "contagem 5→1: de segredo a grátis (apollo, gancho 3); sala de controle retrô, mascote de capacete de astronauta, pilotando",
+ "brinde": "Links dos 5 códigos + 1 curiosidade de cada",
+ "fontes": [
+  "https://github.com/jmechner/Prince-of-Persia-Apple-II",
+  "https://github.com/id-Software/DOOM",
+  "https://github.com/microsoft/calculator",
+  "https://github.com/microsoft/MS-DOS",
+  "https://github.com/chrislgarry/Apollo-11",
+  "https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/",
+  "https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Prince of Persia 6.932, Doom 20.045, Calculadora do Windows 31.099, MS-DOS 32.252, Apollo 11 77.448; total 167.776.",
+ "obs": "O código é aberto para ler e estudar; arte e fases dos jogos não vêm junto.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "DE SEGREDO A GRÁTIS",
+   "fala": "Guardaram isso por décadas. Hoje qualquer um lê, de graça.",
+   "legenda": "Guardaram isso por décadas. Hoje qualquer um lê, de graça.",
+   "visual": "DE SEGREDO A GRÁTIS: módulo lunar de blocos pousando",
+   "itens": "apollo-c3",
+   "etiqueta": [
+    "DE SEGREDO A GRÁTIS",
+    "+167 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 FOI PRA LUA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Prince of Persia",
+   "fala": "Quinto: Prince of Persia. O criador publicou o código em 2012.",
+   "legenda": "Quinto: Prince of Persia. O criador publicou o código em 2012.",
+   "visual": "disquete antigo sendo resgatado",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jmechner/Prince-of-Persia-Apple-II",
+   "estrelas": 6932
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Doom",
+   "fala": "Quarto: Doom. A própria criadora liberou o código.",
+   "legenda": "Quarto: Doom. A própria criadora liberou o código.",
+   "visual": "monitor antigo com corredor de blocos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "id-Software/DOOM",
+   "estrelas": 20045
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Calculadora do Windows",
+   "fala": "Terceiro: Calculadora do Windows. A Microsoft abriu o código dela. Essa é legalzinha… comenta LUA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Calculadora do Windows. A Microsoft abriu o código dela. Essa é legalzinha… comenta LUA, deixa o like e manda pra um amigo.",
+   "visual": "calculadora desmontada em peças",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/calculator",
+   "estrelas": 31099
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "MS-DOS",
+   "fala": "Segundo: MS-DOS. O avô do Windows está lá.",
+   "legenda": "Segundo: MS-DOS. O avô do Windows está lá.",
+   "visual": "tela preta com cursor",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/MS-DOS",
+   "estrelas": 32252
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Apollo 11",
+   "fala": "E o primeiro: Apollo 11. O programa que guiou a viagem à Lua.",
+   "legenda": "E o primeiro: Apollo 11. O programa que guiou a viagem à Lua.",
+   "visual": "módulo lunar de blocos pousando",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "chrislgarry/Apollo-11",
+   "estrelas": 77448
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar pra alguém. Comenta LUA e me segue. Qual foi o primeiro computador da sua casa: PC, notebook ou celular?",
+   "legenda": "Salva pra contar pra alguém. Comenta LUA e me segue. Qual foi o primeiro computador da sua casa: PC, notebook ou celular?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "e) letras caindo",
+  "contador": "f) termômetro",
+  "legenda": "e) tarja de TV",
+  "transicao": "f) zoom atravessando tela",
+  "camera": "f) plongée",
+  "fechamento": "d) tela CONTINUE",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de capacete de astronauta, pilotando",
+  "cenario": "sala de controle retrô"
+ },
+ "palavras": 95,
+ "duracao_estimada_s": 33.3
+}

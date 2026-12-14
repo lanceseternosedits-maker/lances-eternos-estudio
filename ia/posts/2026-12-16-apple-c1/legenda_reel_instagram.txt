@@ -1,0 +1,20 @@
+Comenta MACA que eu te mando os links. 💬
+
+O que a Apple não queria: cinco programas grátis que abrem o cercadinho.
+
+5º libimobiledevice: Faz o PC falar com o iPhone.
+4º UxPlay: Espelha a tela do iPhone no computador.
+3º KDE Connect: Liga celular e computador no mesmo Wi-Fi.
+2º OpenCore: Põe macOS novo em Mac aposentado.
+1º LocalSend: Manda arquivo pra qualquer aparelho, sem nuvem.
+
+⚠️ Projetos independentes, sem ligação com a Apple; OpenCore é para Mac antigo seu e tem risco: faça backup.
+
+💬 Comenta MACA e me segue. Deixa o like e manda pra um amigo.
+
+Seu celular conversa com que computador: Windows, Mac ou nenhum? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 14/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#apple #iphone #mac #gratis #tecnologia

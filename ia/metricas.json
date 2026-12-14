@@ -2047,5 +2047,120 @@
   "instagram_reels": {},
   "tiktok": {},
   "nota": "Metricool devolveu rows vazias para os 16 campos (IGRE e TKPO): nada publicado desde 19/11; os 15 vídeos agendados começam a sair hoje 10/12 06:00. Vale a leitura de 03/12."
+ },
+ "leitura_api_2026_12_14": {
+  "periodo": "30/11–14/12 (Instagram até 12/12 22:05)",
+  "instagram_reels": {
+   "DEVIA": {
+    "quando": "2026-12-12 22:05",
+    "views": 135,
+    "alcance": 95,
+    "curtidas": 2,
+    "comentarios": 3,
+    "salvos": 0,
+    "envios": 0,
+    "tempo_medio_s": 5.9,
+    "pct_3s": 24.3
+   },
+   "PLACA": {
+    "quando": "2026-12-12 16:09",
+    "views": 133,
+    "alcance": 115,
+    "curtidas": 6,
+    "comentarios": 3,
+    "salvos": 3,
+    "envios": 0,
+    "tempo_medio_s": 6.7,
+    "pct_3s": 44.5
+   },
+   "ANDROID": {
+    "quando": "2026-12-12 12:06",
+    "views": 279,
+    "alcance": 215,
+    "curtidas": 4,
+    "comentarios": 3,
+    "salvos": 6,
+    "envios": 2,
+    "tempo_medio_s": 7.9,
+    "pct_3s": 43.3
+   },
+   "KIT": {
+    "quando": "2026-12-11 22:31",
+    "views": 32,
+    "alcance": 28,
+    "curtidas": 1,
+    "comentarios": 1,
+    "salvos": 0,
+    "envios": 0,
+    "tempo_medio_s": 2.9,
+    "pct_3s": 35.5
+   },
+   "EDITAR": {
+    "quando": "2026-12-11 15:10",
+    "views": 107,
+    "alcance": 83,
+    "curtidas": 2,
+    "comentarios": 1,
+    "salvos": 2,
+    "envios": 0,
+    "tempo_medio_s": 5.0,
+    "pct_3s": 20.4
+   },
+   "SKILLS": {
+    "quando": "2026-12-11 09:09",
+    "views": 95,
+    "alcance": 83,
+    "curtidas": 1,
+    "comentarios": 1,
+    "salvos": 0,
+    "envios": 0,
+    "tempo_medio_s": 3.3,
+    "pct_3s": 28.9
+   },
+   "GTA": {
+    "quando": "2026-12-10 22:31",
+    "views": 147,
+    "alcance": 125,
+    "curtidas": 2,
+    "comentarios": 1,
+    "salvos": 1,
+    "envios": 1,
+    "tempo_medio_s": 5.5,
+    "pct_3s": 45.7
+   },
+   "GOOGLE": {
+    "quando": "2026-12-10 15:10",
+    "views": 198,
+    "alcance": 150,
+    "curtidas": 8,
+    "comentarios": 3,
+    "salvos": 4,
+    "envios": 2,
+    "tempo_medio_s": 7.3,
+    "pct_3s": 44.7
+   },
+   "WINDOWS": {
+    "quando": "2026-12-10 09:08",
+    "views": 731,
+    "alcance": 584,
+    "curtidas": 21,
+    "comentarios": 5,
+    "salvos": 20,
+    "envios": 8,
+    "tempo_medio_s": 10.4,
+    "pct_3s": 44.0
+   }
+  },
+  "tiktok_views": {
+   "12/12 22:03": 1,
+   "12/12 16:05": 14,
+   "12/12 12:02": 8,
+   "11/12 22:31": 0,
+   "11/12 15:07": 39,
+   "11/12 09:07": 26,
+   "10/12 22:31": 5,
+   "10/12 15:11": 8,
+   "10/12 09:07": 22
+  }
  }
 }

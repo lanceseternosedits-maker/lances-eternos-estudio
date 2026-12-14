@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. chiaki-ng: github.com/chiaki-ng/chiaki-ng
+2. Sunshine: github.com/SunshineStream/Sunshine
+3. Playnite: github.com/JosefNemec/Playnite
+4. Heroic: github.com/Heroic-Games-Launcher/HeroicGamesLauncher
+5. RetroArch: github.com/libretro/RetroArch
+
+Como configurar o jogo à distância no seu próprio console: comece pelo chiaki-ng. chiaki-ng não é oficial da Sony: use só com o seu console e sua conta; emuladores só com jogo que é seu; projetos independentes.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

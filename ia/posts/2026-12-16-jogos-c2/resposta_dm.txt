@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Doom: github.com/id-Software/DOOM
+2. Quake 3: github.com/id-Software/Quake-III-Arena
+3. Prince of Persia: github.com/jmechner/Prince-of-Persia-Apple-II
+4. Red Alert: github.com/electronicarts/CnC_Red_Alert
+5. Wolfenstein 3D: github.com/id-Software/wolf3d
+
+1 curiosidade de cada: comece pelo Doom. O código é aberto para estudar; arte, fases e som dos jogos continuam com os donos.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

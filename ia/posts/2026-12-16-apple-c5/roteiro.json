@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "MACA",
+ "tese": "A Apple não queria: cinco programas grátis fazem o iPhone conversar com o Windows.",
+ "conceito": "contagem 5→1: apple não queria: iphone no windows (apple, gancho 5); agência de correio branca, mascote de boné de carteiro, correndo com pacotes",
+ "brinde": "Links dos 5 + passo a passo pra passar arquivo entre iPhone e Windows",
+ "fontes": [
+  "https://github.com/libimobiledevice/libimobiledevice",
+  "https://github.com/FDH2/UxPlay",
+  "https://github.com/KDE/kdeconnect-kde",
+  "https://github.com/dortania/OpenCore-Legacy-Patcher",
+  "https://github.com/localsend/localsend"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): libimobiledevice 8.433, UxPlay 3.454, KDE Connect 4.263, OpenCore 19.266, LocalSend 103.784; total 139.200.",
+ "obs": "Projetos independentes, sem ligação com a Apple; OpenCore é para Mac antigo seu e tem risco: faça backup.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "APPLE NÃO QUERIA: IPHONE NO WINDOWS",
+   "fala": "A Apple não queria: cinco programas grátis fazem o iPhone conversar com o Windows.",
+   "legenda": "A Apple não queria: cinco programas grátis fazem o iPhone conversar com o Windows.",
+   "visual": "APPLE NÃO QUERIA: IPHONE NO WINDOWS: arquivo voando entre marcas diferentes",
+   "itens": "apple-c5",
+   "etiqueta": [
+    "APPLE NÃO QUERIA: IPHONE NO WINDOWS",
+    "+139 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 É O AIRDROP PRA TODOS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "libimobiledevice",
+   "fala": "Quinto: libimobiledevice. Faz o PC falar com o iPhone.",
+   "legenda": "Quinto: libimobiledevice. Faz o PC falar com o iPhone.",
+   "visual": "cabo ligando celular e PC",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "libimobiledevice/libimobiledevice",
+   "estrelas": 8433
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "UxPlay",
+   "fala": "Quarto: UxPlay. Espelha a tela do iPhone no computador.",
+   "legenda": "Quarto: UxPlay. Espelha a tela do iPhone no computador.",
+   "visual": "tela do celular no monitor",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "FDH2/UxPlay",
+   "estrelas": 3454
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "KDE Connect",
+   "fala": "Terceiro: KDE Connect. Liga celular e computador no mesmo Wi-Fi. Essa é legalzinha… comenta MACA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: KDE Connect. Liga celular e computador no mesmo Wi-Fi. Essa é legalzinha… comenta MACA, deixa o like e manda pra um amigo.",
+   "visual": "ponte entre aparelhos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "KDE/kdeconnect-kde",
+   "estrelas": 4263
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "OpenCore",
+   "fala": "Segundo: OpenCore. Põe macOS novo em Mac aposentado.",
+   "legenda": "Segundo: OpenCore. Põe macOS novo em Mac aposentado.",
+   "visual": "computador velho acendendo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "dortania/OpenCore-Legacy-Patcher",
+   "estrelas": 19266
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "LocalSend",
+   "fala": "E o primeiro: LocalSend. Manda arquivo pra qualquer aparelho, sem nuvem.",
+   "legenda": "E o primeiro: LocalSend. Manda arquivo pra qualquer aparelho, sem nuvem.",
+   "visual": "arquivo voando entre marcas diferentes",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "localsend/localsend",
+   "estrelas": 103784
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta MACA e me segue. Seu celular conversa com que computador: Windows, Mac ou nenhum?",
+   "legenda": "Comenta MACA e me segue. Seu celular conversa com que computador: Windows, Mac ou nenhum?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "d) virada de página",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) cartazes na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de boné de carteiro, correndo com pacotes",
+  "cenario": "agência de correio branca"
+ },
+ "palavras": 89,
+ "duracao_estimada_s": 31.2
+}

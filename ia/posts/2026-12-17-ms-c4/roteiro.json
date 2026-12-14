@@ -1,0 +1,141 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "historia",
+ "chave": "DOS",
+ "tese": "O que a Microsoft guardava do seu Windows agora é grátis.",
+ "conceito": "contagem 5→1: a microsoft liberou o windows antigo (ms, gancho 4); escavação com computadores antigos, mascote de arqueólogo, escavando",
+ "brinde": "Links dos 5 códigos oficiais da Microsoft + 1 curiosidade de cada",
+ "fontes": [
+  "https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+  "https://github.com/microsoft/winfile",
+  "https://github.com/microsoft/GW-BASIC",
+  "https://github.com/microsoft/BASIC-M6502",
+  "https://github.com/microsoft/MS-DOS",
+  "https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): 3D Movie Maker 3.836, o Gerenciador de Arquivos 7.063, GW-BASIC 3.515, o BASIC dos anos setenta 4.510, MS-DOS 32.252; total 51.176.",
+ "obs": "Códigos publicados pela própria Microsoft para consulta; são peças históricas, não programas pra usar no dia a dia.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A MICROSOFT LIBEROU O WINDOWS ANTIGO",
+   "fala": "O que a Microsoft guardava do seu Windows agora é grátis.",
+   "legenda": "O que a Microsoft guardava do seu Windows agora é grátis.",
+   "visual": "A MICROSOFT LIBEROU O WINDOWS ANTIGO: tela preta virando janelas",
+   "itens": "ms-c4",
+   "etiqueta": [
+    "A MICROSOFT LIBEROU O WINDOWS ANTIGO",
+    "+51 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 COMEÇOU TUDO"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "3D Movie Maker",
+   "fala": "Quinto: 3D Movie Maker. O estúdio de desenho dos anos noventa.",
+   "legenda": "Quinto: 3D Movie Maker. O estúdio de desenho dos anos noventa.",
+   "visual": "claquete e boneco de blocos",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/Microsoft-3D-Movie-Maker",
+   "estrelas": 3836
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "o Gerenciador de Arquivos",
+   "fala": "Quarto: o Gerenciador de Arquivos. O antigo, que abria suas pastas.",
+   "legenda": "Quarto: o Gerenciador de Arquivos. O antigo, que abria suas pastas.",
+   "visual": "gavetas de arquivo retrô",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/winfile",
+   "estrelas": 7063
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "GW-BASIC",
+   "fala": "Terceiro: GW-BASIC. Muita gente aprendeu a programar nele. Essa é legalzinha… comenta DOS, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: GW-BASIC. Muita gente aprendeu a programar nele. Essa é legalzinha… comenta DOS, deixa o like e manda pra um amigo.",
+   "visual": "tela verde digitando",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/GW-BASIC",
+   "estrelas": 3515
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "o BASIC dos anos setenta",
+   "fala": "Segundo: o BASIC dos anos setenta. Rodava nos computadores de casa da época.",
+   "legenda": "Segundo: o BASIC dos anos setenta. Rodava nos computadores de casa da época.",
+   "visual": "computador bege antigo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/BASIC-M6502",
+   "estrelas": 4510
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "MS-DOS",
+   "fala": "E o primeiro: MS-DOS. A tela preta que veio antes do Windows.",
+   "legenda": "E o primeiro: MS-DOS. A tela preta que veio antes do Windows.",
+   "visual": "tela preta virando janelas",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "microsoft/MS-DOS",
+   "estrelas": 32252
+  },
+  {
+   "cena": "cta",
+   "fala": "Salva pra contar pra alguém. Comenta DOS e me segue. Qual Windows você mais usou: o XP, o 7 ou o 10?",
+   "legenda": "Salva pra contar pra alguém. Comenta DOS e me segue. Qual Windows você mais usou: o XP, o 7 ou o 10?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "e) letras caindo",
+  "contador": "f) termômetro",
+  "legenda": "e) tarja de TV",
+  "transicao": "f) zoom atravessando tela",
+  "camera": "f) plongée",
+  "fechamento": "d) tela CONTINUE",
+  "tipografia": "f) Bebas Neue",
+  "mascote": "de arqueólogo, escavando",
+  "cenario": "escavação com computadores antigos"
+ },
+ "palavras": 101,
+ "duracao_estimada_s": 35.4
+}

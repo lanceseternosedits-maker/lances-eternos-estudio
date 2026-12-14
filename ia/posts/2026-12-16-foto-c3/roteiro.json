@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "RETRATO",
+ "tese": "Aquela foto antiga da família ficou ruim? A IA ajuda de graça.",
+ "conceito": "contagem 5→1: foto de família estragada? (foto, gancho 3); estúdio de fotografia claro, mascote de avental, revelando fotos",
+ "brinde": "Links dos 5 + qual usar em cada tipo de foto",
+ "fontes": [
+  "https://github.com/danielgatis/rembg",
+  "https://github.com/Sanster/IOPaint",
+  "https://github.com/TencentARC/GFPGAN",
+  "https://github.com/xinntao/Real-ESRGAN",
+  "https://github.com/upscayl/upscayl"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): rembg 26.155, IOPaint 23.282, GFPGAN 37.724, Real-ESRGAN 38.128, Upscayl 54.311; total 179.600.",
+ "obs": "Rodam no computador; a IA inventa detalhes e não recupera a foto original; alguns pedem instalação por comandos.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "FOTO DE FAMÍLIA ESTRAGADA?",
+   "fala": "Aquela foto antiga da família ficou ruim? A IA ajuda de graça.",
+   "legenda": "Aquela foto antiga da família ficou ruim? A IA ajuda de graça.",
+   "visual": "FOTO DE FAMÍLIA ESTRAGADA?: foto borrada virando nítida",
+   "itens": "foto-c3",
+   "etiqueta": [
+    "FOTO DE FAMÍLIA ESTRAGADA?",
+    "+179 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 DEIXA A FOTO NÍTIDA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "rembg",
+   "fala": "Quinto: rembg. Tira o fundo da foto sozinho.",
+   "legenda": "Quinto: rembg. Tira o fundo da foto sozinho.",
+   "visual": "fundo caindo atrás de um objeto",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "danielgatis/rembg",
+   "estrelas": 26155
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "IOPaint",
+   "fala": "Quarto: IOPaint. Apaga o que sobrou na foto.",
+   "legenda": "Quarto: IOPaint. Apaga o que sobrou na foto.",
+   "visual": "borracha apagando um poste",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Sanster/IOPaint",
+   "estrelas": 23282
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "GFPGAN",
+   "fala": "Terceiro: GFPGAN. Melhora rosto embaçado em foto velha. Essa é legalzinha… comenta RETRATO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: GFPGAN. Melhora rosto embaçado em foto velha. Essa é legalzinha… comenta RETRATO, deixa o like e manda pra um amigo.",
+   "visual": "porta-retrato ficando claro, rosto de boneco",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "TencentARC/GFPGAN",
+   "estrelas": 37724
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Real-ESRGAN",
+   "fala": "Segundo: Real-ESRGAN. Aumenta a imagem sem virar quadradinho.",
+   "legenda": "Segundo: Real-ESRGAN. Aumenta a imagem sem virar quadradinho.",
+   "visual": "lupa sobre pixels",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "xinntao/Real-ESRGAN",
+   "estrelas": 38128
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Upscayl",
+   "fala": "E o primeiro: Upscayl. Deixa a foto maior e mais nítida num clique.",
+   "legenda": "E o primeiro: Upscayl. Deixa a foto maior e mais nítida num clique.",
+   "visual": "foto borrada virando nítida",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "upscayl/upscayl",
+   "estrelas": 54311
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta RETRATO e me segue. Qual foto você salvaria: de família, de viagem ou de pet?",
+   "legenda": "Comenta RETRATO e me segue. Qual foto você salvaria: de família, de viagem ou de pet?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "c) Fraunces",
+  "mascote": "de avental, revelando fotos",
+  "cenario": "estúdio de fotografia claro"
+ },
+ "palavras": 86,
+ "duracao_estimada_s": 30.2
+}

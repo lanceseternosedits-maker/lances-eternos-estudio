@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. uBlock Origin: github.com/gorhill/uBlock
+2. Pi-hole: github.com/pi-hole/pi-hole
+3. AdGuard Home: github.com/AdguardTeam/AdGuardHome
+4. Brave: github.com/brave/brave-browser
+5. SponsorBlock: github.com/ajayyy/SponsorBlock
+
+Passo a passo pra bloquear anúncio no seu pc e wi-fi: comece pelo uBlock Origin. Bloquear anúncio no seu aparelho é permitido em muitos casos, mas pode violar os termos de alguns sites; nem todo anúncio some (ex.: os do próprio app de vídeo na TV).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-17",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "PC travando",
+  "temperatura",
+  "ventoinha",
+  "notebook",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/aristocratos/btop4win",
+  "https://github.com/henrypp/memreduct",
+  "https://github.com/winsiderss/systeminformer",
+  "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+  "https://github.com/Rem0o/FanControl.Releases"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): btop4win 2.128, Mem Reduct 11.593, System Informer 16.743, LibreHardwareMonitor 9.636, FanControl 21.750; total 61.850.",
+ "cta": "QUENTE",
+ "polemica": false,
+ "candidato": "calor-c2",
+ "primeiro_comentario": "💬 Comenta QUENTE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-17 12:00",
+  "tiktok": "2026-12-17 12:00"
+ },
+ "vaga": 10,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 34%, abaixo do corte"
+}

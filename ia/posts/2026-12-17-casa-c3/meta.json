@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-17",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "casa inteligente",
+  "automação",
+  "câmera",
+  "luz",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/Koenkk/zigbee2mqtt",
+  "https://github.com/node-red/node-red",
+  "https://github.com/blakeblackshear/frigate",
+  "https://github.com/home-assistant/core"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Zigbee2MQTT 15.926, Node-RED 23.975, Frigate 38.579, Home Assistant 92.850; total 171.330.",
+ "cta": "KIT",
+ "polemica": false,
+ "candidato": "casa-c3",
+ "primeiro_comentario": "💬 Comenta KIT que eu te mando o link",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-17 06:00",
+  "tiktok": "2026-12-17 06:00"
+ },
+ "vaga": 9,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 27%, abaixo do corte"
+}

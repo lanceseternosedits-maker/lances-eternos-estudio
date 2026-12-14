@@ -54,3 +54,6 @@ Toda sessão nova do painel lê este arquivo junto com o CLAUDE.md. Ele guarda o
 
 ## Filtro de chance (corte 56%, Vitor 13/11)
 Regra completa no CLAUDE.md. Em 13/11 o corte de 56% valeu também para os aprovados: 10 dos 12 roteiros (aprovados + aguardando) foram para "descartado" (status anterior em `status_antes_filtro`); ficaram `agencia-de-marketing-no-claude` e `estudio-de-games-no-claude` (62%). Só ~11% dos roteiros passam (2 de 19 em 12–13/11): por isso 3 candidatos por vaga. A nota sobe sobretudo por semelhança de palavras com os campeões (+25) e prova de +10 mil estrelas; notícia sem Reel parecido começa em ~25%.
+
+## Rodada 14/12
+- 70 candidatos, 0 acima de 56% (melhor: Apple 54, Lua 53, Apple 52, jogos 51, Lua 50). Grade vazia a partir de ter 15/12 06:00. Depende do Vitor: baixar o corte, abrir exceção ou recalibrar `painel/chance.py`.

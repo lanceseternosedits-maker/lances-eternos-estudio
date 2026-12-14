@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. FanControl: github.com/Rem0o/FanControl.Releases
+2. LibreHardwareMonitor: github.com/LibreHardwareMonitor/LibreHardwareMonitor
+3. System Informer: github.com/winsiderss/systeminformer
+4. Mem Reduct: github.com/henrypp/memreduct
+5. btop4win: github.com/aristocratos/btop4win
+
+Passo a passo pra descobrir por que esquenta: comece pelo FanControl. Ferramentas de monitoramento e ajuste, na maioria para Windows; limpeza física pode ser necessária; FanControl é grátis, com código fechado.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

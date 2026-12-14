@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-16",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "jogos clássicos",
+  "Doom",
+  "Quake",
+  "código aberto",
+  "história"
+ ],
+ "fontes": [
+  "https://github.com/id-Software/wolf3d",
+  "https://github.com/electronicarts/CnC_Red_Alert",
+  "https://github.com/jmechner/Prince-of-Persia-Apple-II",
+  "https://github.com/id-Software/Quake-III-Arena",
+  "https://github.com/id-Software/DOOM",
+  "https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Wolfenstein 3D 2.581, Red Alert 6.702, Prince of Persia 6.932, Quake 3 8.366, Doom 20.045; total 44.626.",
+ "cta": "DOOM",
+ "polemica": false,
+ "candidato": "jogos-c2",
+ "primeiro_comentario": "💬 Comenta DOOM que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "21:30",
+ "horarios": {
+  "instagram": "2026-12-16 21:30",
+  "tiktok": "2026-12-16 21:30"
+ },
+ "vaga": 8,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 51%, abaixo do corte"
+}

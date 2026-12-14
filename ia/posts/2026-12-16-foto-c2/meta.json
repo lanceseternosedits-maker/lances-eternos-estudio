@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-16",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "fotos",
+  "IA",
+  "foto borrada",
+  "celular",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/danielgatis/rembg",
+  "https://github.com/Sanster/IOPaint",
+  "https://github.com/TencentARC/GFPGAN",
+  "https://github.com/xinntao/Real-ESRGAN",
+  "https://github.com/upscayl/upscayl"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): rembg 26.155, IOPaint 23.282, GFPGAN 37.724, Real-ESRGAN 38.128, Upscayl 54.311; total 179.600.",
+ "cta": "RETRATO",
+ "polemica": false,
+ "candidato": "foto-c2",
+ "primeiro_comentario": "💬 Comenta RETRATO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-16 06:00",
+  "tiktok": "2026-12-16 06:00"
+ },
+ "vaga": 5,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 36%, abaixo do corte"
+}

@@ -5846,7 +5846,7 @@
    "tipo": "post",
    "label": "ia-no-pc-sem-placa-nvidia",
    "data": "2026-12-12",
-   "score": null
+   "score": 21.0
   },
   {
    "id": "fonte:https://github.com/janhq/jan",
@@ -7022,7 +7022,7 @@
    "tipo": "post",
    "label": "o-windows-esconde-5-programas-gratis",
    "data": "2026-12-12",
-   "score": null
+   "score": 8.0
   },
   {
    "id": "cta:DEVIA",
@@ -7056,7 +7056,7 @@
    "tipo": "post",
    "label": "5-coisas-que-a-ia-faz-por-voce-em-alta-no-github-cardapio",
    "data": "2026-12-11",
-   "score": null
+   "score": 3.0
   },
   {
    "id": "tema:computador",
@@ -7213,7 +7213,7 @@
    "tipo": "post",
    "label": "5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia",
    "data": "2026-12-11",
-   "score": null
+   "score": 3.0
   },
   {
    "id": "tema:cinco",
@@ -7327,7 +7327,7 @@
    "tipo": "post",
    "label": "a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows",
    "data": "2026-12-10",
-   "score": null
+   "score": 91.0
   },
   {
    "id": "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade",
@@ -7366,7 +7366,7 @@
    "tipo": "post",
    "label": "cinco-projetos-em-alta-no-github-pro-seu-celular-android",
    "data": "2026-12-12",
-   "score": null
+   "score": 28.0
   },
   {
    "id": "cta:ANDROID",
@@ -7410,7 +7410,7 @@
    "tipo": "post",
    "label": "editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github",
    "data": "2026-12-10",
-   "score": null
+   "score": 7.0
   },
   {
    "id": "2026-11-23-editar-video-do-gta-6-sozinho-cinco-programas-gratis-do-github",
@@ -7623,7 +7623,7 @@
    "tipo": "post",
    "label": "voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github",
    "data": "2026-12-11",
-   "score": null
+   "score": 10.0
   },
   {
    "id": "cta:EDITAR",
@@ -7976,7 +7976,7 @@
    "tipo": "post",
    "label": "5-projetos-gratis-que-substituem-apps-do-google",
    "data": "2026-12-10",
-   "score": null
+   "score": 26.0
   },
   {
    "id": "2026-11-26-5-tarefas-do-seu-negocio-que-a-ia-assume",
@@ -9519,6 +9519,911 @@
    "id": "fonte:https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/",
    "tipo": "fonte",
    "label": "https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/"
+  },
+  {
+   "id": "2026-12-15-apollo-c1",
+   "tipo": "post",
+   "label": "apollo-c1",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "cta:LUA",
+   "tipo": "cta",
+   "label": "LUA"
+  },
+  {
+   "id": "tema:história da computação",
+   "tipo": "tema",
+   "label": "história da computação"
+  },
+  {
+   "id": "tema:Apollo 11",
+   "tipo": "tema",
+   "label": "Apollo 11"
+  },
+  {
+   "id": "tema:Doom",
+   "tipo": "tema",
+   "label": "Doom"
+  },
+  {
+   "id": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "tipo": "fonte",
+   "label": "https://github.com/jmechner/Prince-of-Persia-Apple-II"
+  },
+  {
+   "id": "fonte:https://github.com/id-Software/DOOM",
+   "tipo": "fonte",
+   "label": "https://github.com/id-Software/DOOM"
+  },
+  {
+   "id": "fonte:https://github.com/microsoft/calculator",
+   "tipo": "fonte",
+   "label": "https://github.com/microsoft/calculator"
+  },
+  {
+   "id": "fonte:https://github.com/microsoft/MS-DOS",
+   "tipo": "fonte",
+   "label": "https://github.com/microsoft/MS-DOS"
+  },
+  {
+   "id": "fonte:https://github.com/chrislgarry/Apollo-11",
+   "tipo": "fonte",
+   "label": "https://github.com/chrislgarry/Apollo-11"
+  },
+  {
+   "id": "fonte:https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/",
+   "tipo": "fonte",
+   "label": "https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/"
+  },
+  {
+   "id": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "tipo": "fonte",
+   "label": "https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/"
+  },
+  {
+   "id": "2026-12-15-apollo-c2",
+   "tipo": "post",
+   "label": "apollo-c2",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-apollo-c3",
+   "tipo": "post",
+   "label": "apollo-c3",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-apollo-c4",
+   "tipo": "post",
+   "label": "apollo-c4",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-apollo-c5",
+   "tipo": "post",
+   "label": "apollo-c5",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-hd-c1",
+   "tipo": "post",
+   "label": "hd-c1",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "cta:DISCO",
+   "tipo": "cta",
+   "label": "DISCO"
+  },
+  {
+   "id": "2026-12-15-hd-c2",
+   "tipo": "post",
+   "label": "hd-c2",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-hd-c3",
+   "tipo": "post",
+   "label": "hd-c3",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-hd-c4",
+   "tipo": "post",
+   "label": "hd-c4",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-hd-c5",
+   "tipo": "post",
+   "label": "hd-c5",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-ps-c1",
+   "tipo": "post",
+   "label": "ps-c1",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "cta:SONY",
+   "tipo": "cta",
+   "label": "SONY"
+  },
+  {
+   "id": "tema:jogo remoto",
+   "tipo": "tema",
+   "label": "jogo remoto"
+  },
+  {
+   "id": "fonte:https://github.com/chiaki-ng/chiaki-ng",
+   "tipo": "fonte",
+   "label": "https://github.com/chiaki-ng/chiaki-ng"
+  },
+  {
+   "id": "2026-12-15-ps-c2",
+   "tipo": "post",
+   "label": "ps-c2",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-ps-c3",
+   "tipo": "post",
+   "label": "ps-c3",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-ps-c4",
+   "tipo": "post",
+   "label": "ps-c4",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-ps-c5",
+   "tipo": "post",
+   "label": "ps-c5",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-tv-c1",
+   "tipo": "post",
+   "label": "tv-c1",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "cta:SOFA",
+   "tipo": "cta",
+   "label": "SOFA"
+  },
+  {
+   "id": "tema:sala",
+   "tipo": "tema",
+   "label": "sala"
+  },
+  {
+   "id": "fonte:https://github.com/jellyfin/jellyfin-androidtv",
+   "tipo": "fonte",
+   "label": "https://github.com/jellyfin/jellyfin-androidtv"
+  },
+  {
+   "id": "fonte:https://github.com/LibreELEC/LibreELEC.tv",
+   "tipo": "fonte",
+   "label": "https://github.com/LibreELEC/LibreELEC.tv"
+  },
+  {
+   "id": "2026-12-15-tv-c2",
+   "tipo": "post",
+   "label": "tv-c2",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-tv-c3",
+   "tipo": "post",
+   "label": "tv-c3",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-tv-c4",
+   "tipo": "post",
+   "label": "tv-c4",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-15-tv-c5",
+   "tipo": "post",
+   "label": "tv-c5",
+   "data": "2026-12-15",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-apple-c1",
+   "tipo": "post",
+   "label": "apple-c1",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "cta:MACA",
+   "tipo": "cta",
+   "label": "MACA"
+  },
+  {
+   "id": "tema:AirDrop",
+   "tipo": "tema",
+   "label": "AirDrop"
+  },
+  {
+   "id": "tema:Mac antigo",
+   "tipo": "tema",
+   "label": "Mac antigo"
+  },
+  {
+   "id": "fonte:https://github.com/libimobiledevice/libimobiledevice",
+   "tipo": "fonte",
+   "label": "https://github.com/libimobiledevice/libimobiledevice"
+  },
+  {
+   "id": "fonte:https://github.com/FDH2/UxPlay",
+   "tipo": "fonte",
+   "label": "https://github.com/FDH2/UxPlay"
+  },
+  {
+   "id": "fonte:https://github.com/KDE/kdeconnect-kde",
+   "tipo": "fonte",
+   "label": "https://github.com/KDE/kdeconnect-kde"
+  },
+  {
+   "id": "fonte:https://github.com/dortania/OpenCore-Legacy-Patcher",
+   "tipo": "fonte",
+   "label": "https://github.com/dortania/OpenCore-Legacy-Patcher"
+  },
+  {
+   "id": "fonte:https://github.com/localsend/localsend",
+   "tipo": "fonte",
+   "label": "https://github.com/localsend/localsend"
+  },
+  {
+   "id": "2026-12-16-apple-c2",
+   "tipo": "post",
+   "label": "apple-c2",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-apple-c3",
+   "tipo": "post",
+   "label": "apple-c3",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-apple-c4",
+   "tipo": "post",
+   "label": "apple-c4",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-apple-c5",
+   "tipo": "post",
+   "label": "apple-c5",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-foto-c1",
+   "tipo": "post",
+   "label": "foto-c1",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "cta:RETRATO",
+   "tipo": "cta",
+   "label": "RETRATO"
+  },
+  {
+   "id": "tema:foto borrada",
+   "tipo": "tema",
+   "label": "foto borrada"
+  },
+  {
+   "id": "fonte:https://github.com/danielgatis/rembg",
+   "tipo": "fonte",
+   "label": "https://github.com/danielgatis/rembg"
+  },
+  {
+   "id": "fonte:https://github.com/Sanster/IOPaint",
+   "tipo": "fonte",
+   "label": "https://github.com/Sanster/IOPaint"
+  },
+  {
+   "id": "fonte:https://github.com/TencentARC/GFPGAN",
+   "tipo": "fonte",
+   "label": "https://github.com/TencentARC/GFPGAN"
+  },
+  {
+   "id": "fonte:https://github.com/xinntao/Real-ESRGAN",
+   "tipo": "fonte",
+   "label": "https://github.com/xinntao/Real-ESRGAN"
+  },
+  {
+   "id": "2026-12-16-foto-c2",
+   "tipo": "post",
+   "label": "foto-c2",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-foto-c3",
+   "tipo": "post",
+   "label": "foto-c3",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-foto-c4",
+   "tipo": "post",
+   "label": "foto-c4",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-foto-c5",
+   "tipo": "post",
+   "label": "foto-c5",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-jogos-c1",
+   "tipo": "post",
+   "label": "jogos-c1",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "cta:DOOM",
+   "tipo": "cta",
+   "label": "DOOM"
+  },
+  {
+   "id": "tema:jogos clássicos",
+   "tipo": "tema",
+   "label": "jogos clássicos"
+  },
+  {
+   "id": "tema:Quake",
+   "tipo": "tema",
+   "label": "Quake"
+  },
+  {
+   "id": "fonte:https://github.com/id-Software/wolf3d",
+   "tipo": "fonte",
+   "label": "https://github.com/id-Software/wolf3d"
+  },
+  {
+   "id": "fonte:https://github.com/electronicarts/CnC_Red_Alert",
+   "tipo": "fonte",
+   "label": "https://github.com/electronicarts/CnC_Red_Alert"
+  },
+  {
+   "id": "fonte:https://github.com/id-Software/Quake-III-Arena",
+   "tipo": "fonte",
+   "label": "https://github.com/id-Software/Quake-III-Arena"
+  },
+  {
+   "id": "2026-12-16-jogos-c2",
+   "tipo": "post",
+   "label": "jogos-c2",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-jogos-c3",
+   "tipo": "post",
+   "label": "jogos-c3",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-jogos-c4",
+   "tipo": "post",
+   "label": "jogos-c4",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-jogos-c5",
+   "tipo": "post",
+   "label": "jogos-c5",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-net-c1",
+   "tipo": "post",
+   "label": "net-c1",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "cta:WIFI",
+   "tipo": "cta",
+   "label": "WIFI"
+  },
+  {
+   "id": "tema:roteador",
+   "tipo": "tema",
+   "label": "roteador"
+  },
+  {
+   "id": "fonte:https://github.com/esnet/iperf",
+   "tipo": "fonte",
+   "label": "https://github.com/esnet/iperf"
+  },
+  {
+   "id": "fonte:https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "tipo": "fonte",
+   "label": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer"
+  },
+  {
+   "id": "fonte:https://github.com/openwrt/openwrt",
+   "tipo": "fonte",
+   "label": "https://github.com/openwrt/openwrt"
+  },
+  {
+   "id": "fonte:https://github.com/netalertx/NetAlertX",
+   "tipo": "fonte",
+   "label": "https://github.com/netalertx/NetAlertX"
+  },
+  {
+   "id": "2026-12-16-net-c2",
+   "tipo": "post",
+   "label": "net-c2",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-net-c3",
+   "tipo": "post",
+   "label": "net-c3",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-net-c4",
+   "tipo": "post",
+   "label": "net-c4",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-16-net-c5",
+   "tipo": "post",
+   "label": "net-c5",
+   "data": "2026-12-16",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ads-c1",
+   "tipo": "post",
+   "label": "ads-c1",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "cta:ANUNCIO",
+   "tipo": "cta",
+   "label": "ANUNCIO"
+  },
+  {
+   "id": "tema:bloqueador de anúncios",
+   "tipo": "tema",
+   "label": "bloqueador de anúncios"
+  },
+  {
+   "id": "fonte:https://github.com/brave/brave-browser",
+   "tipo": "fonte",
+   "label": "https://github.com/brave/brave-browser"
+  },
+  {
+   "id": "2026-12-17-ads-c2",
+   "tipo": "post",
+   "label": "ads-c2",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ads-c3",
+   "tipo": "post",
+   "label": "ads-c3",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ads-c4",
+   "tipo": "post",
+   "label": "ads-c4",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ads-c5",
+   "tipo": "post",
+   "label": "ads-c5",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-calor-c1",
+   "tipo": "post",
+   "label": "calor-c1",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "cta:QUENTE",
+   "tipo": "cta",
+   "label": "QUENTE"
+  },
+  {
+   "id": "tema:PC travando",
+   "tipo": "tema",
+   "label": "PC travando"
+  },
+  {
+   "id": "tema:ventoinha",
+   "tipo": "tema",
+   "label": "ventoinha"
+  },
+  {
+   "id": "tema:notebook",
+   "tipo": "tema",
+   "label": "notebook"
+  },
+  {
+   "id": "fonte:https://github.com/aristocratos/btop4win",
+   "tipo": "fonte",
+   "label": "https://github.com/aristocratos/btop4win"
+  },
+  {
+   "id": "fonte:https://github.com/henrypp/memreduct",
+   "tipo": "fonte",
+   "label": "https://github.com/henrypp/memreduct"
+  },
+  {
+   "id": "fonte:https://github.com/Rem0o/FanControl.Releases",
+   "tipo": "fonte",
+   "label": "https://github.com/Rem0o/FanControl.Releases"
+  },
+  {
+   "id": "2026-12-17-calor-c2",
+   "tipo": "post",
+   "label": "calor-c2",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-calor-c3",
+   "tipo": "post",
+   "label": "calor-c3",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-calor-c4",
+   "tipo": "post",
+   "label": "calor-c4",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-calor-c5",
+   "tipo": "post",
+   "label": "calor-c5",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-casa-c1",
+   "tipo": "post",
+   "label": "casa-c1",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "cta:LAR",
+   "tipo": "cta",
+   "label": "LAR"
+  },
+  {
+   "id": "tema:casa inteligente",
+   "tipo": "tema",
+   "label": "casa inteligente"
+  },
+  {
+   "id": "tema:câmera",
+   "tipo": "tema",
+   "label": "câmera"
+  },
+  {
+   "id": "tema:luz",
+   "tipo": "tema",
+   "label": "luz"
+  },
+  {
+   "id": "fonte:https://github.com/esphome/esphome",
+   "tipo": "fonte",
+   "label": "https://github.com/esphome/esphome"
+  },
+  {
+   "id": "fonte:https://github.com/Koenkk/zigbee2mqtt",
+   "tipo": "fonte",
+   "label": "https://github.com/Koenkk/zigbee2mqtt"
+  },
+  {
+   "id": "fonte:https://github.com/node-red/node-red",
+   "tipo": "fonte",
+   "label": "https://github.com/node-red/node-red"
+  },
+  {
+   "id": "fonte:https://github.com/blakeblackshear/frigate",
+   "tipo": "fonte",
+   "label": "https://github.com/blakeblackshear/frigate"
+  },
+  {
+   "id": "2026-12-17-casa-c2",
+   "tipo": "post",
+   "label": "casa-c2",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-casa-c3",
+   "tipo": "post",
+   "label": "casa-c3",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-casa-c4",
+   "tipo": "post",
+   "label": "casa-c4",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-casa-c5",
+   "tipo": "post",
+   "label": "casa-c5",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ms-c1",
+   "tipo": "post",
+   "label": "ms-c1",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "cta:DOS",
+   "tipo": "cta",
+   "label": "DOS"
+  },
+  {
+   "id": "tema:MS-DOS",
+   "tipo": "tema",
+   "label": "MS-DOS"
+  },
+  {
+   "id": "tema:Windows antigo",
+   "tipo": "tema",
+   "label": "Windows antigo"
+  },
+  {
+   "id": "fonte:https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+   "tipo": "fonte",
+   "label": "https://github.com/microsoft/Microsoft-3D-Movie-Maker"
+  },
+  {
+   "id": "fonte:https://github.com/microsoft/winfile",
+   "tipo": "fonte",
+   "label": "https://github.com/microsoft/winfile"
+  },
+  {
+   "id": "fonte:https://github.com/microsoft/GW-BASIC",
+   "tipo": "fonte",
+   "label": "https://github.com/microsoft/GW-BASIC"
+  },
+  {
+   "id": "fonte:https://github.com/microsoft/BASIC-M6502",
+   "tipo": "fonte",
+   "label": "https://github.com/microsoft/BASIC-M6502"
+  },
+  {
+   "id": "fonte:https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/",
+   "tipo": "fonte",
+   "label": "https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/"
+  },
+  {
+   "id": "2026-12-17-ms-c2",
+   "tipo": "post",
+   "label": "ms-c2",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ms-c3",
+   "tipo": "post",
+   "label": "ms-c3",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ms-c4",
+   "tipo": "post",
+   "label": "ms-c4",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-17-ms-c5",
+   "tipo": "post",
+   "label": "ms-c5",
+   "data": "2026-12-17",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-livro-c1",
+   "tipo": "post",
+   "label": "livro-c1",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "cta:LIVRO",
+   "tipo": "cta",
+   "label": "LIVRO"
+  },
+  {
+   "id": "tema:livros",
+   "tipo": "tema",
+   "label": "livros"
+  },
+  {
+   "id": "tema:leitura",
+   "tipo": "tema",
+   "label": "leitura"
+  },
+  {
+   "id": "tema:audiolivro",
+   "tipo": "tema",
+   "label": "audiolivro"
+  },
+  {
+   "id": "tema:Kindle",
+   "tipo": "tema",
+   "label": "Kindle"
+  },
+  {
+   "id": "fonte:https://github.com/gotson/komga",
+   "tipo": "fonte",
+   "label": "https://github.com/gotson/komga"
+  },
+  {
+   "id": "fonte:https://github.com/koreader/koreader",
+   "tipo": "fonte",
+   "label": "https://github.com/koreader/koreader"
+  },
+  {
+   "id": "2026-12-18-livro-c2",
+   "tipo": "post",
+   "label": "livro-c2",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-livro-c3",
+   "tipo": "post",
+   "label": "livro-c3",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-livro-c4",
+   "tipo": "post",
+   "label": "livro-c4",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-livro-c5",
+   "tipo": "post",
+   "label": "livro-c5",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-prova-c1",
+   "tipo": "post",
+   "label": "prova-c1",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "cta:PROVA",
+   "tipo": "cta",
+   "label": "PROVA"
+  },
+  {
+   "id": "tema:prova",
+   "tipo": "tema",
+   "label": "prova"
+  },
+  {
+   "id": "tema:repetição espaçada",
+   "tipo": "tema",
+   "label": "repetição espaçada"
+  },
+  {
+   "id": "fonte:https://github.com/excalidraw/excalidraw",
+   "tipo": "fonte",
+   "label": "https://github.com/excalidraw/excalidraw"
+  },
+  {
+   "id": "fonte:https://github.com/zotero/zotero",
+   "tipo": "fonte",
+   "label": "https://github.com/zotero/zotero"
+  },
+  {
+   "id": "2026-12-18-prova-c2",
+   "tipo": "post",
+   "label": "prova-c2",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-prova-c3",
+   "tipo": "post",
+   "label": "prova-c3",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-prova-c4",
+   "tipo": "post",
+   "label": "prova-c4",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-prova-c5",
+   "tipo": "post",
+   "label": "prova-c5",
+   "data": "2026-12-18",
+   "score": null
   }
  ],
  "links": [
@@ -11303,6 +12208,286 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "rede:instagram",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "rede:tiktok",
    "target": "2026-11-01-anthropic-ipo-p3"
   },
@@ -12781,6 +13966,286 @@
   {
    "source": "rede:tiktok",
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-prova-c5"
   },
   {
    "source": "rede:youtube",
@@ -14439,6 +15904,286 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "horario:20h",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "2026-11-01-github-agentes",
    "target": "tema:programação"
   },
@@ -15349,6 +17094,26 @@
   {
    "source": "tema:jogos",
    "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-15-tv-c5"
   },
   {
    "source": "2026-11-02-gemini-carbon",
@@ -17295,6 +19060,286 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "empresa:Anthropic (Claude)",
    "target": "2026-11-07-5-skills"
   },
@@ -19011,6 +21056,286 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "pilar:reel",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "formato:palco",
    "target": "2026-11-07-ia-erra-morango"
   },
@@ -20057,6 +22382,14 @@
   {
    "source": "cta:KIT",
    "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-17-casa-c3"
   },
   {
    "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
@@ -22051,6 +24384,26 @@
    "target": "2026-11-23-seu-celular-roda-jogo-de-pc-5-projetos-de-fas-rodando"
   },
   {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-android",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-android",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-android",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-android",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-android",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
    "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
    "target": "2026-11-20-5-programas-gratis-pro-seu-pc-gamer"
   },
@@ -22089,6 +24442,46 @@
   {
    "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "fonte:https://github.com/SunshineStream/Sunshine",
+   "target": "2026-12-15-tv-c5"
   },
   {
    "source": "2026-11-13-linux-em-todo-lugar",
@@ -22811,6 +25204,26 @@
    "target": "2026-12-07-senhas-c3"
   },
   {
+   "source": "tema:celular",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
    "source": "tema:console",
    "target": "2026-11-17-jogos-no-celular-e-no-mac"
   },
@@ -23145,6 +25558,26 @@
   {
    "source": "tema:PC",
    "target": "2026-12-07-windows-melhor-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "tema:PC",
+   "target": "2026-12-15-hd-c5"
   },
   {
    "source": "fonte:https://www.rockstargames.com/br/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026",
@@ -23495,6 +25928,46 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "tema:história",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "tema:história",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
    "source": "tema:GPU",
    "target": "2026-11-16-por-que-a-placa-de-video-roda-ia"
   },
@@ -23685,6 +26158,26 @@
   {
    "source": "tema:temperatura",
    "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "tema:temperatura",
+   "target": "2026-12-17-calor-c5"
   },
   {
    "source": "tema:IA",
@@ -23901,6 +26394,26 @@
   {
    "source": "tema:IA",
    "target": "2026-12-10-ia-venceu-os-campeoes-de-dota-2"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "tema:IA",
+   "target": "2026-12-16-foto-c5"
   },
   {
    "source": "2026-11-16-por-que-a-placa-de-video-roda-ia",
@@ -24179,6 +26692,26 @@
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
+   "source": "tema:TV",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
    "source": "tema:projetos",
    "target": "2026-11-17-ias-que-trabalham-por-voce"
   },
@@ -24245,6 +26778,46 @@
   {
    "source": "tema:propaganda",
    "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "tema:Android TV",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "tema:Android TV",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "tema:Android TV",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "tema:Android TV",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "tema:Android TV",
+   "target": "2026-12-15-tv-c5"
   },
   {
    "source": "2026-11-17-5-coisas-ia-golpe",
@@ -25339,6 +27912,286 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "tema:github",
    "target": "2026-11-18-ia-no-pc-sem-placa-nvidia"
   },
@@ -25891,6 +28744,26 @@
    "target": "2026-12-10-clippy-o-assistente-que-todo-mundo-odiava"
   },
   {
+   "source": "tema:Microsoft",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "tema:Microsoft",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
    "source": "fonte:https://en.wikipedia.org/wiki/Office_Assistant",
    "target": "2026-11-19-clipe-do-word-o-assistente-que-todo-mundo-odiou"
   },
@@ -25999,6 +28872,26 @@
    "target": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia"
   },
   {
+   "source": "tema:GTA 6",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "tema:GTA 6",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "tema:GTA 6",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "tema:GTA 6",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "tema:GTA 6",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
    "source": "tema:lançamento",
    "target": "2026-11-19-por-que-o-jogo-trava-no-lancamento"
   },
@@ -26075,6 +28968,26 @@
    "target": "2026-11-22-5-projetos-gratis-pra-ia-trabalhar-por-voce"
   },
   {
+   "source": "tema:automação",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "tema:automação",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "tema:automação",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "tema:automação",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "tema:automação",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
    "source": "fonte:https://github.com/FrigadeHQ/yogurt",
    "target": "2026-11-20-5-programas-gratis-novos-pro-seu-pc"
   },
@@ -26105,6 +29018,26 @@
   {
    "source": "tema:PlayStation",
    "target": "2026-12-10-playstation-nasceu-de-um-bolo-da-nintendo"
+  },
+  {
+   "source": "tema:PlayStation",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "tema:PlayStation",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "tema:PlayStation",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "tema:PlayStation",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "tema:PlayStation",
+   "target": "2026-12-15-ps-c5"
   },
   {
    "source": "2026-11-17-nvidia-nasceu-numa-mesa-de-lanchonete",
@@ -27059,6 +29992,26 @@
    "target": "fonte:https://github.com/artbyjazi/autoclip"
   },
   {
+   "source": "tema:PS5",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "tema:PS5",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "tema:PS5",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "tema:PS5",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "tema:PS5",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
    "source": "2026-11-19-quanta-memoria-de-video-pra-rodar-ia",
    "target": "tema:Ollama"
   },
@@ -27207,6 +30160,26 @@
    "target": "2026-11-22-5-celulares-que-mudaram-o-mundo"
   },
   {
+   "source": "tema:iPhone",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "tema:iPhone",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "tema:iPhone",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "tema:iPhone",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "tema:iPhone",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
    "source": "fonte:https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/",
    "target": "2026-11-21-5-assistentes-que-todo-mundo-conheceu"
   },
@@ -27339,6 +30312,26 @@
    "target": "2026-11-23-seu-pc-vira-console-de-sala-5-projetos-gratis-pra-jogar"
   },
   {
+   "source": "fonte:https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "fonte:https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
    "source": "fonte:https://github.com/libretro/RetroArch",
    "target": "2026-12-03-a-nvidia-desligou-o-gamestream-5-programas-gratis-jogam-o-pc-na-tv"
   },
@@ -27357,6 +30350,26 @@
   {
    "source": "fonte:https://github.com/libretro/RetroArch",
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "fonte:https://github.com/libretro/RetroArch",
+   "target": "2026-12-15-ps-c5"
   },
   {
    "source": "2026-11-20-5-projetos-gratis-pro-seu-celular-e-sua-tv",
@@ -27811,6 +30824,246 @@
    "target": "2026-12-07-windows-melhor-c3"
   },
   {
+   "source": "tema:grátis",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
    "target": "2026-12-07-internet-lenta-c1"
   },
@@ -27821,6 +31074,26 @@
   {
    "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
    "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
+   "target": "2026-12-17-ads-c5"
   },
   {
    "source": "fonte:https://github.com/syncthing/syncthing",
@@ -28363,6 +31636,26 @@
    "target": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular"
   },
   {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-15-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
    "source": "fonte:https://github.com/jellyfin/jellyfin",
    "target": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular"
   },
@@ -28491,6 +31784,26 @@
    "target": "2026-12-07-hd-cheio-c3"
   },
   {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "fonte:https://github.com/windirstat/windirstat",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
    "source": "fonte:https://github.com/bleachbit/bleachbit",
    "target": "2026-12-07-hd-cheio-c1"
   },
@@ -28501,6 +31814,26 @@
   {
    "source": "fonte:https://github.com/bleachbit/bleachbit",
    "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "fonte:https://github.com/bleachbit/bleachbit",
+   "target": "2026-12-15-hd-c5"
   },
   {
    "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
@@ -28535,6 +31868,26 @@
    "target": "2026-12-07-pc-trava-c3"
   },
   {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "fonte:https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
    "source": "fonte:https://github.com/winsiderss/systeminformer",
    "target": "2026-12-07-pc-trava-c1"
   },
@@ -28545,6 +31898,26 @@
   {
    "source": "fonte:https://github.com/winsiderss/systeminformer",
    "target": "2026-12-07-pc-trava-c3"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-17-calor-c1"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "fonte:https://github.com/winsiderss/systeminformer",
+   "target": "2026-12-17-calor-c5"
   },
   {
    "source": "fonte:https://github.com/microsoft/PowerToys",
@@ -28591,6 +31964,66 @@
    "target": "fonte:https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
   },
   {
+   "source": "tema:código aberto",
+   "target": "2026-12-15-apollo-c1"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "tema:código aberto",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
    "source": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular",
    "target": "fonte:https://github.com/home-assistant/core"
   },
@@ -28605,6 +32038,26 @@
   {
    "source": "fonte:https://github.com/home-assistant/core",
    "target": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-17-casa-c1"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-17-casa-c5"
   },
   {
    "source": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix",
@@ -28957,6 +32410,46 @@
   {
    "source": "tema:internet",
    "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "tema:internet",
+   "target": "2026-12-17-ads-c5"
   },
   {
    "source": "2026-11-22-5-programas-gratis-pra-nao-pagar-pdf",
@@ -29323,6 +32816,26 @@
    "target": "tema:memória"
   },
   {
+   "source": "tema:memória",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "tema:memória",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "tema:memória",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "tema:memória",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "tema:memória",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "2026-11-23-5-truques-pra-ia-parar-de-inventar",
    "target": "fonte:https://www.bloomberglaw.com/"
   },
@@ -29379,6 +32892,26 @@
    "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
   },
   {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "fonte:https://github.com/logseq/logseq",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "fonte:https://github.com/laurent22/joplin",
    "target": "2026-11-26-5-apps-gratis-pra-quando-o-wi-fi-cai"
   },
@@ -29409,6 +32942,26 @@
   {
    "source": "fonte:https://github.com/laurent22/joplin",
    "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-18-prova-c5"
   },
   {
    "source": "fonte:https://github.com/AppFlowy-IO/AppFlowy",
@@ -29583,6 +33136,26 @@
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-15-ps-c1"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "fonte:https://github.com/JosefNemec/Playnite",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
    "source": "fonte:https://github.com/brunodev85/winlator",
    "target": "2026-11-23-seu-celular-roda-jogo-de-pc-5-projetos-de-fas-rodando"
   },
@@ -29667,6 +33240,26 @@
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
   },
   {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
    "source": "fonte:https://github.com/FreeTubeApp/FreeTube",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
   },
@@ -29691,6 +33284,26 @@
    "target": "2026-12-07-internet-lenta-c3"
   },
   {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
    "source": "fonte:https://github.com/gorhill/uBlock",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
   },
@@ -29705,6 +33318,26 @@
   {
    "source": "fonte:https://github.com/gorhill/uBlock",
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-17-ads-c5"
   },
   {
    "source": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis",
@@ -29851,6 +33484,26 @@
    "target": "2026-11-26-sua-placa-nvidia-faz-mais-que-jogar-5-projetos-gratis-do-github"
   },
   {
+   "source": "fonte:https://github.com/upscayl/upscayl",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "fonte:https://github.com/upscayl/upscayl",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/upscayl/upscayl",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "fonte:https://github.com/upscayl/upscayl",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "fonte:https://github.com/upscayl/upscayl",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
    "source": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github",
    "target": "cta:EDITAR"
   },
@@ -29913,6 +33566,26 @@
   {
    "source": "tema:estudo",
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-18-prova-c5"
   },
   {
    "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
@@ -30175,6 +33848,26 @@
    "target": "2026-11-26-sem-internet-no-celular-ou-no-pc-5-programas-gratis"
   },
   {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-18-prova-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
    "source": "2026-11-26-5-classicos-do-pc-rodam-no-windows-de-hoje-de-graca",
    "target": "cta:CLASSICO"
   },
@@ -30405,6 +34098,26 @@
   {
    "source": "tema:fotos",
    "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-16-foto-c1"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "tema:fotos",
+   "target": "2026-12-16-foto-c5"
   },
   {
    "source": "tema:mapas",
@@ -30763,6 +34476,26 @@
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
    "source": "fonte:https://github.com/navidrome/navidrome",
    "target": "2026-11-26-a-netflix-e-o-spotify-nao-queriam-5-projetos-gratis"
   },
@@ -30793,6 +34526,26 @@
   {
    "source": "fonte:https://github.com/kovidgoyal/calibre",
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/kovidgoyal/calibre",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "fonte:https://github.com/kovidgoyal/calibre",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "fonte:https://github.com/kovidgoyal/calibre",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "fonte:https://github.com/kovidgoyal/calibre",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "fonte:https://github.com/kovidgoyal/calibre",
+   "target": "2026-12-18-livro-c5"
   },
   {
    "source": "2026-12-03-10-milhoes-de-videos-e-um-gato-a-virada-da-ia",
@@ -31571,6 +35324,26 @@
    "target": "2026-12-07-hd-cheio-c3"
   },
   {
+   "source": "tema:HD cheio",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "tema:HD cheio",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "tema:HD cheio",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "tema:HD cheio",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "tema:HD cheio",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
    "source": "tema:espaço",
    "target": "2026-12-07-hd-cheio-c2"
   },
@@ -31579,12 +35352,52 @@
    "target": "2026-12-07-hd-cheio-c3"
   },
   {
+   "source": "tema:espaço",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "tema:espaço",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "tema:espaço",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "tema:espaço",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "tema:espaço",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
    "source": "tema:limpeza",
    "target": "2026-12-07-hd-cheio-c2"
   },
   {
    "source": "tema:limpeza",
    "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "tema:limpeza",
+   "target": "2026-12-15-hd-c5"
   },
   {
    "source": "fonte:https://github.com/GoogleChromeLabs/squoosh",
@@ -31607,8 +35420,48 @@
    "target": "2026-12-07-hd-cheio-c3"
   },
   {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "fonte:https://github.com/qarmin/czkawka",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
    "source": "2026-12-07-hd-cheio-c2",
    "target": "fonte:https://github.com/Byron/dua-cli"
+  },
+  {
+   "source": "fonte:https://github.com/Byron/dua-cli",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "fonte:https://github.com/Byron/dua-cli",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Byron/dua-cli",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Byron/dua-cli",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Byron/dua-cli",
+   "target": "2026-12-15-hd-c5"
   },
   {
    "source": "2026-12-07-internet-lenta-c1",
@@ -31655,6 +35508,26 @@
    "target": "2026-12-07-internet-lenta-c3"
   },
   {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "tema:Wi-Fi",
+   "target": "2026-12-16-net-c5"
+  },
+  {
    "source": "tema:velocidade",
    "target": "2026-12-07-internet-lenta-c2"
   },
@@ -31691,6 +35564,46 @@
    "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
+   "source": "tema:casa",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-17-ads-c1"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
    "source": "fonte:https://github.com/alexjustesen/speedtest-tracker",
    "target": "2026-12-07-internet-lenta-c2"
   },
@@ -31705,6 +35618,26 @@
   {
    "source": "fonte:https://github.com/librespeed/speedtest",
    "target": "2026-12-07-internet-lenta-c3"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-16-net-c1"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "fonte:https://github.com/librespeed/speedtest",
+   "target": "2026-12-16-net-c5"
   },
   {
    "source": "fonte:https://github.com/louislam/uptime-kuma",
@@ -31979,6 +35912,26 @@
    "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-18-livro-c1"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Kareadita/Kavita",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
    "source": "2026-12-07-windows-melhor-c1",
    "target": "tema:pendrive"
   },
@@ -32215,6 +36168,26 @@
    "target": "fonte:https://macrumors.com/2026/10/14/apple-launched-iphone-4s-15-years-ago/"
   },
   {
+   "source": "tema:Apple",
+   "target": "2026-12-16-apple-c1"
+  },
+  {
+   "source": "tema:Apple",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "tema:Apple",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "tema:Apple",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "tema:Apple",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
    "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
    "target": "cta:TRAILER"
   },
@@ -32237,6 +36210,1770 @@
   {
    "source": "2026-12-10-trailer-do-gta-6-475-milhoes-em-um-dia",
    "target": "fonte:https://www.kitguru.net/gaming/matthew-wilson/rockstar-says-new-grand-theft-auto-6-trailer-amassed-475m-views-in-24-hours/"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "cta:LUA"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "tema:história da computação"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "tema:Apollo 11"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "tema:Doom"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://github.com/id-Software/DOOM"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://github.com/microsoft/calculator"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://github.com/microsoft/MS-DOS"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://github.com/chrislgarry/Apollo-11"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/"
+  },
+  {
+   "source": "2026-12-15-apollo-c1",
+   "target": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/"
+  },
+  {
+   "source": "cta:LUA",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "cta:LUA",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "cta:LUA",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "cta:LUA",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "tema:história da computação",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "tema:história da computação",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "tema:história da computação",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "tema:história da computação",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "tema:Apollo 11",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "tema:Apollo 11",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "tema:Apollo 11",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "tema:Apollo 11",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "tema:Doom",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "fonte:https://github.com/jmechner/Prince-of-Persia-Apple-II",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/DOOM",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-hd-c1"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/calculator",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-17-ms-c1"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/MS-DOS",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "fonte:https://github.com/chrislgarry/Apollo-11",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://github.com/chrislgarry/Apollo-11",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://github.com/chrislgarry/Apollo-11",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://github.com/chrislgarry/Apollo-11",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://www.govexec.com/management/2016/07/code-took-america-moon-was-just-published-github/129773/",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-15-apollo-c2"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-15-apollo-c3"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-15-apollo-c4"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-15-apollo-c5"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-16-jogos-c1"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "fonte:https://www.engadget.com/2012/04/17/original-source-code-for-prince-of-persia-posted-to-github/",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "2026-12-15-hd-c1",
+   "target": "cta:DISCO"
+  },
+  {
+   "source": "cta:DISCO",
+   "target": "2026-12-15-hd-c2"
+  },
+  {
+   "source": "cta:DISCO",
+   "target": "2026-12-15-hd-c3"
+  },
+  {
+   "source": "cta:DISCO",
+   "target": "2026-12-15-hd-c4"
+  },
+  {
+   "source": "cta:DISCO",
+   "target": "2026-12-15-hd-c5"
+  },
+  {
+   "source": "2026-12-15-ps-c1",
+   "target": "cta:SONY"
+  },
+  {
+   "source": "2026-12-15-ps-c1",
+   "target": "tema:jogo remoto"
+  },
+  {
+   "source": "2026-12-15-ps-c1",
+   "target": "fonte:https://github.com/chiaki-ng/chiaki-ng"
+  },
+  {
+   "source": "cta:SONY",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "cta:SONY",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "cta:SONY",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "cta:SONY",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "tema:jogo remoto",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "tema:jogo remoto",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "tema:jogo remoto",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "tema:jogo remoto",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "fonte:https://github.com/chiaki-ng/chiaki-ng",
+   "target": "2026-12-15-ps-c2"
+  },
+  {
+   "source": "fonte:https://github.com/chiaki-ng/chiaki-ng",
+   "target": "2026-12-15-ps-c3"
+  },
+  {
+   "source": "fonte:https://github.com/chiaki-ng/chiaki-ng",
+   "target": "2026-12-15-ps-c4"
+  },
+  {
+   "source": "fonte:https://github.com/chiaki-ng/chiaki-ng",
+   "target": "2026-12-15-ps-c5"
+  },
+  {
+   "source": "2026-12-15-tv-c1",
+   "target": "cta:SOFA"
+  },
+  {
+   "source": "2026-12-15-tv-c1",
+   "target": "tema:sala"
+  },
+  {
+   "source": "2026-12-15-tv-c1",
+   "target": "fonte:https://github.com/jellyfin/jellyfin-androidtv"
+  },
+  {
+   "source": "2026-12-15-tv-c1",
+   "target": "fonte:https://github.com/LibreELEC/LibreELEC.tv"
+  },
+  {
+   "source": "cta:SOFA",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "cta:SOFA",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "cta:SOFA",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "tema:sala",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "tema:sala",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "tema:sala",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "tema:sala",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin-androidtv",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin-androidtv",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin-androidtv",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "fonte:https://github.com/LibreELEC/LibreELEC.tv",
+   "target": "2026-12-15-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/LibreELEC/LibreELEC.tv",
+   "target": "2026-12-15-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/LibreELEC/LibreELEC.tv",
+   "target": "2026-12-15-tv-c4"
+  },
+  {
+   "source": "fonte:https://github.com/LibreELEC/LibreELEC.tv",
+   "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "cta:MACA"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "tema:AirDrop"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "tema:Mac antigo"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "fonte:https://github.com/libimobiledevice/libimobiledevice"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "fonte:https://github.com/FDH2/UxPlay"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "fonte:https://github.com/KDE/kdeconnect-kde"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "fonte:https://github.com/dortania/OpenCore-Legacy-Patcher"
+  },
+  {
+   "source": "2026-12-16-apple-c1",
+   "target": "fonte:https://github.com/localsend/localsend"
+  },
+  {
+   "source": "cta:MACA",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "cta:MACA",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "cta:MACA",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "cta:MACA",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "tema:AirDrop",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "tema:AirDrop",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "tema:AirDrop",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "tema:AirDrop",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "tema:Mac antigo",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "tema:Mac antigo",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "tema:Mac antigo",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "tema:Mac antigo",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "fonte:https://github.com/libimobiledevice/libimobiledevice",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "fonte:https://github.com/libimobiledevice/libimobiledevice",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "fonte:https://github.com/libimobiledevice/libimobiledevice",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "fonte:https://github.com/libimobiledevice/libimobiledevice",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "fonte:https://github.com/FDH2/UxPlay",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "fonte:https://github.com/FDH2/UxPlay",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "fonte:https://github.com/FDH2/UxPlay",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "fonte:https://github.com/FDH2/UxPlay",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/kdeconnect-kde",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/kdeconnect-kde",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/kdeconnect-kde",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/kdeconnect-kde",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "fonte:https://github.com/dortania/OpenCore-Legacy-Patcher",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "fonte:https://github.com/dortania/OpenCore-Legacy-Patcher",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "fonte:https://github.com/dortania/OpenCore-Legacy-Patcher",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "fonte:https://github.com/dortania/OpenCore-Legacy-Patcher",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-16-apple-c2"
+  },
+  {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-16-apple-c3"
+  },
+  {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-16-apple-c4"
+  },
+  {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-16-apple-c5"
+  },
+  {
+   "source": "2026-12-16-foto-c1",
+   "target": "cta:RETRATO"
+  },
+  {
+   "source": "2026-12-16-foto-c1",
+   "target": "tema:foto borrada"
+  },
+  {
+   "source": "2026-12-16-foto-c1",
+   "target": "fonte:https://github.com/danielgatis/rembg"
+  },
+  {
+   "source": "2026-12-16-foto-c1",
+   "target": "fonte:https://github.com/Sanster/IOPaint"
+  },
+  {
+   "source": "2026-12-16-foto-c1",
+   "target": "fonte:https://github.com/TencentARC/GFPGAN"
+  },
+  {
+   "source": "2026-12-16-foto-c1",
+   "target": "fonte:https://github.com/xinntao/Real-ESRGAN"
+  },
+  {
+   "source": "cta:RETRATO",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "cta:RETRATO",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "cta:RETRATO",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "cta:RETRATO",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "tema:foto borrada",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "tema:foto borrada",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "tema:foto borrada",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "tema:foto borrada",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "fonte:https://github.com/Sanster/IOPaint",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Sanster/IOPaint",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Sanster/IOPaint",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Sanster/IOPaint",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "fonte:https://github.com/TencentARC/GFPGAN",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/TencentARC/GFPGAN",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "fonte:https://github.com/TencentARC/GFPGAN",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "fonte:https://github.com/TencentARC/GFPGAN",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "fonte:https://github.com/xinntao/Real-ESRGAN",
+   "target": "2026-12-16-foto-c2"
+  },
+  {
+   "source": "fonte:https://github.com/xinntao/Real-ESRGAN",
+   "target": "2026-12-16-foto-c3"
+  },
+  {
+   "source": "fonte:https://github.com/xinntao/Real-ESRGAN",
+   "target": "2026-12-16-foto-c4"
+  },
+  {
+   "source": "fonte:https://github.com/xinntao/Real-ESRGAN",
+   "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "2026-12-16-jogos-c1",
+   "target": "cta:DOOM"
+  },
+  {
+   "source": "2026-12-16-jogos-c1",
+   "target": "tema:jogos clássicos"
+  },
+  {
+   "source": "2026-12-16-jogos-c1",
+   "target": "tema:Quake"
+  },
+  {
+   "source": "2026-12-16-jogos-c1",
+   "target": "fonte:https://github.com/id-Software/wolf3d"
+  },
+  {
+   "source": "2026-12-16-jogos-c1",
+   "target": "fonte:https://github.com/electronicarts/CnC_Red_Alert"
+  },
+  {
+   "source": "2026-12-16-jogos-c1",
+   "target": "fonte:https://github.com/id-Software/Quake-III-Arena"
+  },
+  {
+   "source": "cta:DOOM",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "cta:DOOM",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "cta:DOOM",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "cta:DOOM",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "tema:jogos clássicos",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "tema:jogos clássicos",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "tema:jogos clássicos",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "tema:jogos clássicos",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "tema:Quake",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "tema:Quake",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "tema:Quake",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "tema:Quake",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/wolf3d",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/wolf3d",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/wolf3d",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/wolf3d",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "fonte:https://github.com/electronicarts/CnC_Red_Alert",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "fonte:https://github.com/electronicarts/CnC_Red_Alert",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "fonte:https://github.com/electronicarts/CnC_Red_Alert",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "fonte:https://github.com/electronicarts/CnC_Red_Alert",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/Quake-III-Arena",
+   "target": "2026-12-16-jogos-c2"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/Quake-III-Arena",
+   "target": "2026-12-16-jogos-c3"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/Quake-III-Arena",
+   "target": "2026-12-16-jogos-c4"
+  },
+  {
+   "source": "fonte:https://github.com/id-Software/Quake-III-Arena",
+   "target": "2026-12-16-jogos-c5"
+  },
+  {
+   "source": "2026-12-16-net-c1",
+   "target": "cta:WIFI"
+  },
+  {
+   "source": "2026-12-16-net-c1",
+   "target": "tema:roteador"
+  },
+  {
+   "source": "2026-12-16-net-c1",
+   "target": "fonte:https://github.com/esnet/iperf"
+  },
+  {
+   "source": "2026-12-16-net-c1",
+   "target": "fonte:https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer"
+  },
+  {
+   "source": "2026-12-16-net-c1",
+   "target": "fonte:https://github.com/openwrt/openwrt"
+  },
+  {
+   "source": "2026-12-16-net-c1",
+   "target": "fonte:https://github.com/netalertx/NetAlertX"
+  },
+  {
+   "source": "cta:WIFI",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "cta:WIFI",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "cta:WIFI",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "cta:WIFI",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "tema:roteador",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "tema:roteador",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "tema:roteador",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "tema:roteador",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "fonte:https://github.com/esnet/iperf",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "fonte:https://github.com/esnet/iperf",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "fonte:https://github.com/esnet/iperf",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "fonte:https://github.com/esnet/iperf",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "fonte:https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "fonte:https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "fonte:https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "fonte:https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "fonte:https://github.com/openwrt/openwrt",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "fonte:https://github.com/openwrt/openwrt",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "fonte:https://github.com/openwrt/openwrt",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "fonte:https://github.com/openwrt/openwrt",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "fonte:https://github.com/netalertx/NetAlertX",
+   "target": "2026-12-16-net-c2"
+  },
+  {
+   "source": "fonte:https://github.com/netalertx/NetAlertX",
+   "target": "2026-12-16-net-c3"
+  },
+  {
+   "source": "fonte:https://github.com/netalertx/NetAlertX",
+   "target": "2026-12-16-net-c4"
+  },
+  {
+   "source": "fonte:https://github.com/netalertx/NetAlertX",
+   "target": "2026-12-16-net-c5"
+  },
+  {
+   "source": "2026-12-17-ads-c1",
+   "target": "cta:ANUNCIO"
+  },
+  {
+   "source": "2026-12-17-ads-c1",
+   "target": "tema:bloqueador de anúncios"
+  },
+  {
+   "source": "2026-12-17-ads-c1",
+   "target": "fonte:https://github.com/brave/brave-browser"
+  },
+  {
+   "source": "cta:ANUNCIO",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "cta:ANUNCIO",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "cta:ANUNCIO",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "cta:ANUNCIO",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "tema:bloqueador de anúncios",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "tema:bloqueador de anúncios",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "tema:bloqueador de anúncios",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "tema:bloqueador de anúncios",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-17-ads-c2"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-17-ads-c3"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-17-ads-c4"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "cta:QUENTE"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "tema:PC travando"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "tema:ventoinha"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "tema:notebook"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "fonte:https://github.com/aristocratos/btop4win"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "fonte:https://github.com/henrypp/memreduct"
+  },
+  {
+   "source": "2026-12-17-calor-c1",
+   "target": "fonte:https://github.com/Rem0o/FanControl.Releases"
+  },
+  {
+   "source": "cta:QUENTE",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "cta:QUENTE",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "cta:QUENTE",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "cta:QUENTE",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "tema:PC travando",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "tema:PC travando",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "tema:PC travando",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "tema:PC travando",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "tema:ventoinha",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "tema:ventoinha",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "tema:ventoinha",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "tema:ventoinha",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "tema:notebook",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "tema:notebook",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "tema:notebook",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "tema:notebook",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "fonte:https://github.com/aristocratos/btop4win",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/aristocratos/btop4win",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "fonte:https://github.com/aristocratos/btop4win",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "fonte:https://github.com/aristocratos/btop4win",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "fonte:https://github.com/henrypp/memreduct",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/henrypp/memreduct",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "fonte:https://github.com/henrypp/memreduct",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "fonte:https://github.com/henrypp/memreduct",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "fonte:https://github.com/Rem0o/FanControl.Releases",
+   "target": "2026-12-17-calor-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Rem0o/FanControl.Releases",
+   "target": "2026-12-17-calor-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Rem0o/FanControl.Releases",
+   "target": "2026-12-17-calor-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Rem0o/FanControl.Releases",
+   "target": "2026-12-17-calor-c5"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "cta:LAR"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "tema:casa inteligente"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "tema:câmera"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "tema:luz"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "fonte:https://github.com/esphome/esphome"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "fonte:https://github.com/Koenkk/zigbee2mqtt"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "fonte:https://github.com/node-red/node-red"
+  },
+  {
+   "source": "2026-12-17-casa-c1",
+   "target": "fonte:https://github.com/blakeblackshear/frigate"
+  },
+  {
+   "source": "cta:LAR",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "cta:LAR",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "cta:LAR",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "tema:casa inteligente",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "tema:casa inteligente",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "tema:casa inteligente",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "tema:casa inteligente",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "tema:câmera",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "tema:câmera",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "tema:câmera",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "tema:câmera",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "tema:luz",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "tema:luz",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "tema:luz",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "tema:luz",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/esphome/esphome",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/esphome/esphome",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/esphome/esphome",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/Koenkk/zigbee2mqtt",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Koenkk/zigbee2mqtt",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/Koenkk/zigbee2mqtt",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/Koenkk/zigbee2mqtt",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/node-red/node-red",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/node-red/node-red",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/node-red/node-red",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/node-red/node-red",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/blakeblackshear/frigate",
+   "target": "2026-12-17-casa-c2"
+  },
+  {
+   "source": "fonte:https://github.com/blakeblackshear/frigate",
+   "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "fonte:https://github.com/blakeblackshear/frigate",
+   "target": "2026-12-17-casa-c4"
+  },
+  {
+   "source": "fonte:https://github.com/blakeblackshear/frigate",
+   "target": "2026-12-17-casa-c5"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "cta:DOS"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "tema:MS-DOS"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "tema:Windows antigo"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "fonte:https://github.com/microsoft/Microsoft-3D-Movie-Maker"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "fonte:https://github.com/microsoft/winfile"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "fonte:https://github.com/microsoft/GW-BASIC"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "fonte:https://github.com/microsoft/BASIC-M6502"
+  },
+  {
+   "source": "2026-12-17-ms-c1",
+   "target": "fonte:https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/"
+  },
+  {
+   "source": "cta:DOS",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "cta:DOS",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "cta:DOS",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "cta:DOS",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "tema:MS-DOS",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "tema:MS-DOS",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "tema:MS-DOS",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "tema:MS-DOS",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "tema:Windows antigo",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "tema:Windows antigo",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "tema:Windows antigo",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "tema:Windows antigo",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/winfile",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/winfile",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/winfile",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/winfile",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/GW-BASIC",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/GW-BASIC",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/GW-BASIC",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/GW-BASIC",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/BASIC-M6502",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/BASIC-M6502",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/BASIC-M6502",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "fonte:https://github.com/microsoft/BASIC-M6502",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "fonte:https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/",
+   "target": "2026-12-17-ms-c2"
+  },
+  {
+   "source": "fonte:https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/",
+   "target": "2026-12-17-ms-c3"
+  },
+  {
+   "source": "fonte:https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/",
+   "target": "2026-12-17-ms-c4"
+  },
+  {
+   "source": "fonte:https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/",
+   "target": "2026-12-17-ms-c5"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "cta:LIVRO"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "tema:livros"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "tema:leitura"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "tema:audiolivro"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "tema:Kindle"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "fonte:https://github.com/gotson/komga"
+  },
+  {
+   "source": "2026-12-18-livro-c1",
+   "target": "fonte:https://github.com/koreader/koreader"
+  },
+  {
+   "source": "cta:LIVRO",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "cta:LIVRO",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "cta:LIVRO",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "cta:LIVRO",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "tema:livros",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "tema:livros",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "tema:livros",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "tema:livros",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "tema:leitura",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "tema:leitura",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "tema:leitura",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "tema:leitura",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "tema:audiolivro",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "tema:audiolivro",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "tema:audiolivro",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "tema:audiolivro",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "tema:Kindle",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "tema:Kindle",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "tema:Kindle",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "tema:Kindle",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "fonte:https://github.com/gotson/komga",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "fonte:https://github.com/gotson/komga",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "fonte:https://github.com/gotson/komga",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "fonte:https://github.com/gotson/komga",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "fonte:https://github.com/koreader/koreader",
+   "target": "2026-12-18-livro-c2"
+  },
+  {
+   "source": "fonte:https://github.com/koreader/koreader",
+   "target": "2026-12-18-livro-c3"
+  },
+  {
+   "source": "fonte:https://github.com/koreader/koreader",
+   "target": "2026-12-18-livro-c4"
+  },
+  {
+   "source": "fonte:https://github.com/koreader/koreader",
+   "target": "2026-12-18-livro-c5"
+  },
+  {
+   "source": "2026-12-18-prova-c1",
+   "target": "cta:PROVA"
+  },
+  {
+   "source": "2026-12-18-prova-c1",
+   "target": "tema:prova"
+  },
+  {
+   "source": "2026-12-18-prova-c1",
+   "target": "tema:repetição espaçada"
+  },
+  {
+   "source": "2026-12-18-prova-c1",
+   "target": "fonte:https://github.com/excalidraw/excalidraw"
+  },
+  {
+   "source": "2026-12-18-prova-c1",
+   "target": "fonte:https://github.com/zotero/zotero"
+  },
+  {
+   "source": "cta:PROVA",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "cta:PROVA",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "cta:PROVA",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "cta:PROVA",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "tema:prova",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "tema:prova",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "tema:prova",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "tema:prova",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "tema:repetição espaçada",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "tema:repetição espaçada",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "tema:repetição espaçada",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "tema:repetição espaçada",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "fonte:https://github.com/zotero/zotero",
+   "target": "2026-12-18-prova-c2"
+  },
+  {
+   "source": "fonte:https://github.com/zotero/zotero",
+   "target": "2026-12-18-prova-c3"
+  },
+  {
+   "source": "fonte:https://github.com/zotero/zotero",
+   "target": "2026-12-18-prova-c4"
+  },
+  {
+   "source": "fonte:https://github.com/zotero/zotero",
+   "target": "2026-12-18-prova-c5"
   }
  ]
 }

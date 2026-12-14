@@ -1,0 +1,25 @@
+Comenta LUA que eu te mando os links. 💬
+
+Cinco programas que mudaram o mundo, e a Microsoft liberou alguns.
+
+5º Prince of Persia: O criador publicou o código em 2012.
+4º Doom: A própria criadora liberou o código.
+3º Calculadora do Windows: A Microsoft abriu o código dela.
+2º MS-DOS: O avô do Windows está lá.
+1º Apollo 11: O programa que guiou a viagem à Lua.
+
+3 fatos:
+• O código do computador da Apollo 11 foi publicado no GitHub em 2016.
+• Jordan Mechner fez o Prince of Persia no Apple II entre 1985 e 1989.
+• O código dele foi recuperado de disquetes e publicado em 2012.
+
+⚠️ O código é aberto para ler e estudar; arte e fases dos jogos não vêm junto.
+
+💬 Comenta LUA e me segue. Salva pra contar pra alguém.
+
+Qual foi o primeiro computador da sua casa: PC, notebook ou celular? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 14/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#historia #tecnologia #apollo11 #programacao #curiosidades

@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. LocalSend: github.com/localsend/localsend
+2. OpenCore: github.com/dortania/OpenCore-Legacy-Patcher
+3. KDE Connect: github.com/KDE/kdeconnect-kde
+4. UxPlay: github.com/FDH2/UxPlay
+5. libimobiledevice: github.com/libimobiledevice/libimobiledevice
+
+Passo a passo pra passar arquivo entre iphone e windows: comece pelo LocalSend. Projetos independentes, sem ligação com a Apple; OpenCore é para Mac antigo seu e tem risco: faça backup.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

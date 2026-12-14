@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-17",
+ "categoria": "historia",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Microsoft",
+  "MS-DOS",
+  "Windows antigo",
+  "história",
+  "código aberto"
+ ],
+ "fontes": [
+  "https://github.com/microsoft/Microsoft-3D-Movie-Maker",
+  "https://github.com/microsoft/winfile",
+  "https://github.com/microsoft/GW-BASIC",
+  "https://github.com/microsoft/BASIC-M6502",
+  "https://github.com/microsoft/MS-DOS",
+  "https://opensource.microsoft.com/blog/2024/04/25/open-sourcing-ms-dos-4-0/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): 3D Movie Maker 3.836, o Gerenciador de Arquivos 7.063, GW-BASIC 3.515, o BASIC dos anos setenta 4.510, MS-DOS 32.252; total 51.176.",
+ "cta": "DOS",
+ "polemica": false,
+ "candidato": "ms-c1",
+ "primeiro_comentario": "💬 Comenta DOS que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "21:30",
+ "horarios": {
+  "instagram": "2026-12-17 21:30",
+  "tiktok": "2026-12-17 21:30"
+ },
+ "vaga": 12,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 37%, abaixo do corte"
+}

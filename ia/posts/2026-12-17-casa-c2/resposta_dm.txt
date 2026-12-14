@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Home Assistant: github.com/home-assistant/core
+2. Frigate: github.com/blakeblackshear/frigate
+3. Node-RED: github.com/node-red/node-red
+4. Zigbee2MQTT: github.com/Koenkk/zigbee2mqtt
+5. ESPHome: github.com/esphome/esphome
+
+Por onde começar sem comprar aparelho caro: comece pelo Home Assistant. Programas grátis; aparelhos (lâmpada, sensor, câmera) são à parte; pedem um computador ligado em casa.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. KOReader: github.com/koreader/koreader
+2. Calibre: github.com/kovidgoyal/calibre
+3. Audiobookshelf: github.com/advplyr/audiobookshelf
+4. Kavita: github.com/Kareadita/Kavita
+5. Komga: github.com/gotson/komga
+
+Como montar sua estante no celular: comece pelo KOReader. Use com livros que são seus ou de domínio público; Audiobookshelf, Kavita e Komga pedem um computador servidor.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

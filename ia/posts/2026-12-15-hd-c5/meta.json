@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-15",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "HD cheio",
+  "espaço",
+  "PC",
+  "limpeza",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/windirstat/windirstat",
+  "https://github.com/Byron/dua-cli",
+  "https://github.com/bleachbit/bleachbit",
+  "https://github.com/microsoft/calculator",
+  "https://github.com/qarmin/czkawka"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): WinDirStat 4.788, dua-cli 6.665, BleachBit 7.773, Calculadora do Windows 31.099, Czkawka 36.145; total 86.470.",
+ "cta": "DISCO",
+ "polemica": false,
+ "candidato": "hd-c5",
+ "primeiro_comentario": "💬 Comenta DISCO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-15 12:00",
+  "tiktok": "2026-12-15 12:00"
+ },
+ "vaga": 2,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 39%, abaixo do corte"
+}

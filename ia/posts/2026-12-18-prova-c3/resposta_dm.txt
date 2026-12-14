@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Anki: github.com/ankitects/anki
+2. Joplin: github.com/laurent22/joplin
+3. Logseq: github.com/logseq/logseq
+4. Zotero: github.com/zotero/zotero
+5. Excalidraw: github.com/excalidraw/excalidraw
+
+O passo a passo da repetição espaçada: comece pelo Anki. Nenhum app garante nota; o Anki é grátis no computador e no Android, pago no iPhone.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. MS-DOS: github.com/microsoft/MS-DOS
+2. o BASIC dos anos setenta: github.com/microsoft/BASIC-M6502
+3. GW-BASIC: github.com/microsoft/GW-BASIC
+4. o Gerenciador de Arquivos: github.com/microsoft/winfile
+5. 3D Movie Maker: github.com/microsoft/Microsoft-3D-Movie-Maker
+
+1 curiosidade de cada: comece pelo MS-DOS. Códigos publicados pela própria Microsoft para consulta; são peças históricas, não programas pra usar no dia a dia.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

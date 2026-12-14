@@ -1,0 +1,137 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Sua semana vive uma bagunça? Cinco coisas que se organizam sozinhas.",
+ "conceito": "contagem 5→1: semana bagunçada? (casa, gancho 3); casa em corte à noite clara, mascote de pijama, apagando luzes",
+ "brinde": "DM do kit (checkout)",
+ "fontes": [
+  "https://github.com/Koenkk/zigbee2mqtt",
+  "https://github.com/node-red/node-red",
+  "https://github.com/blakeblackshear/frigate",
+  "https://github.com/home-assistant/core"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Zigbee2MQTT 15.926, Node-RED 23.975, Frigate 38.579, Home Assistant 92.850; total 171.330.",
+ "obs": "Programas grátis; aparelhos (lâmpada, sensor, câmera) são à parte; pedem um computador ligado em casa. A nº 1 é do Super Assistente de IA (pago, R$ 17).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEMANA BAGUNÇADA?",
+   "fala": "Sua semana vive uma bagunça? Cinco coisas que se organizam sozinhas.",
+   "legenda": "Sua semana vive uma bagunça? Cinco coisas que se organizam sozinhas.",
+   "visual": "SEMANA BAGUNÇADA?: planta da casa com luzes acendendo",
+   "itens": "casa-c3",
+   "etiqueta": [
+    "SEMANA BAGUNÇADA?",
+    "+171 MIL ESTRELAS SOMADAS",
+    "E A Nº 1 É DO KIT"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Zigbee2MQTT",
+   "fala": "Quinto: Zigbee2MQTT. Junta aparelhos de marcas diferentes.",
+   "legenda": "Quinto: Zigbee2MQTT. Junta aparelhos de marcas diferentes.",
+   "visual": "lâmpadas de várias marcas num só fio",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Koenkk/zigbee2mqtt",
+   "estrelas": 15926
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Node-RED",
+   "fala": "Quarto: Node-RED. Monta regras ligando blocos na tela.",
+   "legenda": "Quarto: Node-RED. Monta regras ligando blocos na tela.",
+   "visual": "blocos encaixando",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "node-red/node-red",
+   "estrelas": 23975
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Frigate",
+   "fala": "Terceiro: Frigate. A câmera reconhece pessoa na hora. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Frigate. A câmera reconhece pessoa na hora. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "visual": "câmera marcando um boneco no portão",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "blakeblackshear/frigate",
+   "estrelas": 38579
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Home Assistant",
+   "fala": "Segundo: Home Assistant. Controla a casa toda num painel.",
+   "legenda": "Segundo: Home Assistant. Controla a casa toda num painel.",
+   "visual": "planta da casa com luzes acendendo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "home-assistant/core",
+   "estrelas": 92850
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Organizador da semana",
+   "fala": "E o primeiro: Organizador da semana. Monta sua semana em blocos, sem esquecimento.",
+   "legenda": "E o primeiro: Organizador da semana. Monta sua semana em blocos, sem esquecimento.",
+   "visual": "assistente do kit montando a lista",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. O que você esquece ligado: luz, ventilador ou televisão?",
+   "legenda": "Comenta KIT e me segue. O que você esquece ligado: luz, ventilador ou televisão?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "c) Fraunces",
+  "mascote": "de pijama, apagando luzes",
+  "cenario": "casa em corte à noite clara"
+ },
+ "palavras": 83,
+ "duracao_estimada_s": 29.1
+}

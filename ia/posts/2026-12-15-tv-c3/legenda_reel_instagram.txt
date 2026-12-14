@@ -1,0 +1,20 @@
+Comenta KIT que eu te mando os links. 💬
+
+Boleto venceu de novo? Cinco coisas que a IA e a casa fazem.
+
+5º LibreELEC: Transforma um Raspberry Pi em central de mídia.
+4º Moonlight: Leva o jogo do PC pra TV.
+3º Kodi: Organiza filme, música e foto na sala.
+2º Sunshine: É o que faz seu PC transmitir pra TV.
+1º Assistente de contas da casa: Organiza boletos e avisa o que vence.
+
+⚠️ Projetos independentes; LibreELEC instala um sistema em aparelho próprio (PC pequeno ou Raspberry Pi), não na TV em si; Moonlight precisa do Sunshine no PC; Jellyfin usa seus próprios vídeos. A nº 1 é do Super Assistente de IA (pago, R$ 17).
+
+💬 Comenta KIT e me segue. Deixa o like e manda pra um amigo.
+
+O que passa na sua TV no jantar: série, jogo ou notícia? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 14/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#tv #androidtv #games #gratis #tecnologia

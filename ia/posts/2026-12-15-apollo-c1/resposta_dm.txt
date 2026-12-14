@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Apollo 11: github.com/chrislgarry/Apollo-11
+2. MS-DOS: github.com/microsoft/MS-DOS
+3. Calculadora do Windows: github.com/microsoft/calculator
+4. Doom: github.com/id-Software/DOOM
+5. Prince of Persia: github.com/jmechner/Prince-of-Persia-Apple-II
+
+1 curiosidade de cada: comece pelo Apollo 11. O código é aberto para ler e estudar; arte e fases dos jogos não vêm junto.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

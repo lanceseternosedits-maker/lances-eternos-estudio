@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-16",
+ "categoria": "como_funciona",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "internet",
+  "Wi-Fi",
+  "roteador",
+  "casa",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/esnet/iperf",
+  "https://github.com/librespeed/speedtest",
+  "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+  "https://github.com/openwrt/openwrt",
+  "https://github.com/netalertx/NetAlertX"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): iperf 8.946, LibreSpeed 15.375, WiFiAnalyzer 5.172, OpenWrt 29.648, NetAlertX 7.521; total 66.662.",
+ "cta": "WIFI",
+ "polemica": false,
+ "candidato": "net-c2",
+ "primeiro_comentario": "💬 Comenta WIFI que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "12:00",
+ "horarios": {
+  "instagram": "2026-12-16 12:00",
+  "tiktok": "2026-12-16 12:00"
+ },
+ "vaga": 6,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 32%, abaixo do corte"
+}

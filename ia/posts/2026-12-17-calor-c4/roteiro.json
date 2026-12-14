@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "QUENTE",
+ "tese": "Cinco programas grátis pro seu computador que quase ninguém conhece esfriam a dor de cabeça.",
+ "conceito": "contagem 5→1: pc quente? poucos conhecem (calor, gancho 4); oficina de informática, mascote de bombeiro, abanando o PC",
+ "brinde": "Links dos 5 + passo a passo pra descobrir por que esquenta",
+ "fontes": [
+  "https://github.com/aristocratos/btop4win",
+  "https://github.com/henrypp/memreduct",
+  "https://github.com/winsiderss/systeminformer",
+  "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+  "https://github.com/Rem0o/FanControl.Releases"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): btop4win 2.128, Mem Reduct 11.593, System Informer 16.743, LibreHardwareMonitor 9.636, FanControl 21.750; total 61.850.",
+ "obs": "Ferramentas de monitoramento e ajuste, na maioria para Windows; limpeza física pode ser necessária; FanControl é grátis, com código fechado.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "PC QUENTE? POUCOS CONHECEM",
+   "fala": "Cinco programas grátis pro seu computador que quase ninguém conhece esfriam a dor de cabeça.",
+   "legenda": "Cinco programas grátis pro seu computador que quase ninguém conhece esfriam a dor de cabeça.",
+   "visual": "PC QUENTE? POUCOS CONHECEM: ventoinha com botão de volume",
+   "itens": "calor-c4",
+   "etiqueta": [
+    "PC QUENTE? POUCOS CONHECEM",
+    "+61 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 CONTROLA AS VENTOINHAS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "btop4win",
+   "fala": "Quinto: btop4win. Mostra o processador em tempo real.",
+   "legenda": "Quinto: btop4win. Mostra o processador em tempo real.",
+   "visual": "gráficos pulsando",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "aristocratos/btop4win",
+   "estrelas": 2128
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Mem Reduct",
+   "fala": "Quarto: Mem Reduct. Limpa a memória com um clique.",
+   "legenda": "Quarto: Mem Reduct. Limpa a memória com um clique.",
+   "visual": "esponja na memória",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "henrypp/memreduct",
+   "estrelas": 11593
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "System Informer",
+   "fala": "Terceiro: System Informer. Mostra qual programa pesa no PC. Essa é legalzinha… comenta QUENTE, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: System Informer. Mostra qual programa pesa no PC. Essa é legalzinha… comenta QUENTE, deixa o like e manda pra um amigo.",
+   "visual": "lupa achando o programa culpado",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "winsiderss/systeminformer",
+   "estrelas": 16743
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "LibreHardwareMonitor",
+   "fala": "Segundo: LibreHardwareMonitor. Mostra a temperatura das peças.",
+   "legenda": "Segundo: LibreHardwareMonitor. Mostra a temperatura das peças.",
+   "visual": "termômetro no computador",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "LibreHardwareMonitor/LibreHardwareMonitor",
+   "estrelas": 9636
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "FanControl",
+   "fala": "E o primeiro: FanControl. Você decide quando a ventoinha acelera.",
+   "legenda": "E o primeiro: FanControl. Você decide quando a ventoinha acelera.",
+   "visual": "ventoinha com botão de volume",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Rem0o/FanControl.Releases",
+   "estrelas": 21750
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta QUENTE e me segue. Quando seu computador trava: em jogo, em vídeo ou sempre?",
+   "legenda": "Comenta QUENTE e me segue. Quando seu computador trava: em jogo, em vídeo ou sempre?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua",
+  "nome": "b) carimbo batendo",
+  "contador": "c) medidor circular",
+  "legenda": "b) palavra gigante com pop",
+  "transicao": "c) íris circular",
+  "camera": "d) órbita",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de bombeiro, abanando o PC",
+  "cenario": "oficina de informática"
+ },
+ "palavras": 86,
+ "duracao_estimada_s": 30.2
+}

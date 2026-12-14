@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "como_funciona",
+ "chave": "WIFI",
+ "tese": "Seu Wi-Fi morre no quarto e você culpa a operadora? Veja isso.",
+ "conceito": "contagem 5→1: a culpa é da operadora? (net, gancho 1); planta de casa em corte, mascote de capa de detetive, rastreando o sinal",
+ "brinde": "Links dos 5 + passo a passo pra achar o ponto fraco do sinal",
+ "fontes": [
+  "https://github.com/esnet/iperf",
+  "https://github.com/librespeed/speedtest",
+  "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+  "https://github.com/openwrt/openwrt",
+  "https://github.com/netalertx/NetAlertX"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): iperf 8.946, LibreSpeed 15.375, WiFiAnalyzer 5.172, OpenWrt 29.648, NetAlertX 7.521; total 66.662.",
+ "obs": "Use só na sua própria rede; OpenWrt troca o sistema do roteador e só serve em modelos compatíveis (pode inutilizar o aparelho).",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A CULPA É DA OPERADORA?",
+   "fala": "Seu Wi-Fi morre no quarto e você culpa a operadora? Veja isso.",
+   "legenda": "Seu Wi-Fi morre no quarto e você culpa a operadora? Veja isso.",
+   "visual": "A CULPA É DA OPERADORA?: porta com alarme no Wi-Fi",
+   "itens": "net-c1",
+   "etiqueta": [
+    "A CULPA É DA OPERADORA?",
+    "+66 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 MOSTRA QUEM ESTÁ NA REDE"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "iperf",
+   "fala": "Quinto: iperf. Mede a velocidade entre dois aparelhos seus.",
+   "legenda": "Quinto: iperf. Mede a velocidade entre dois aparelhos seus.",
+   "visual": "dois computadores ligados por um cano",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "esnet/iperf",
+   "estrelas": 8946
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "LibreSpeed",
+   "fala": "Quarto: LibreSpeed. Faz seu próprio teste de velocidade.",
+   "legenda": "Quarto: LibreSpeed. Faz seu próprio teste de velocidade.",
+   "visual": "velocímetro",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "librespeed/speedtest",
+   "estrelas": 15375
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "WiFiAnalyzer",
+   "fala": "Terceiro: WiFiAnalyzer. Mostra qual canal está lotado. Essa é legalzinha… comenta WIFI, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: WiFiAnalyzer. Mostra qual canal está lotado. Essa é legalzinha… comenta WIFI, deixa o like e manda pra um amigo.",
+   "visual": "engarrafamento de ondas",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "VREMSoftwareDevelopment/WiFiAnalyzer",
+   "estrelas": 5172
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "OpenWrt",
+   "fala": "Segundo: OpenWrt. Dá um sistema novo a roteador compatível.",
+   "legenda": "Segundo: OpenWrt. Dá um sistema novo a roteador compatível.",
+   "visual": "roteador ganhando cérebro novo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "openwrt/openwrt",
+   "estrelas": 29648
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "NetAlertX",
+   "fala": "E o primeiro: NetAlertX. Avisa quando um aparelho desconhecido entra.",
+   "legenda": "E o primeiro: NetAlertX. Avisa quando um aparelho desconhecido entra.",
+   "visual": "porta com alarme no Wi-Fi",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "netalertx/NetAlertX",
+   "estrelas": 7521
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta WIFI e me segue. Onde o Wi-Fi morre na sua casa: quarto, banheiro ou cozinha?",
+   "legenda": "Comenta WIFI e me segue. Onde o Wi-Fi morre na sua casa: quarto, banheiro ou cozinha?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "g) placa de rua",
+  "nome": "b) carimbo batendo",
+  "contador": "c) medidor circular",
+  "legenda": "b) palavra gigante com pop",
+  "transicao": "c) íris circular",
+  "camera": "d) órbita",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "b) Archivo Black",
+  "mascote": "de capa de detetive, rastreando o sinal",
+  "cenario": "planta de casa em corte"
+ },
+ "palavras": 84,
+ "duracao_estimada_s": 29.5
+}

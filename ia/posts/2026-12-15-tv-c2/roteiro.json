@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "SOFA",
+ "tese": "Seu PC gamer está preso no quarto? Cinco programas grátis levam pra TV.",
+ "conceito": "contagem 5→1: seu pc preso no quarto? (tv, gancho 2); sala de domingo com cortina amarela, mascote de roupão, carregando um sofá",
+ "brinde": "Links dos 5 + qual instalar primeiro na sua TV",
+ "fontes": [
+  "https://github.com/jellyfin/jellyfin-androidtv",
+  "https://github.com/LibreELEC/LibreELEC.tv",
+  "https://github.com/moonlight-stream/moonlight-android",
+  "https://github.com/xbmc/xbmc",
+  "https://github.com/SunshineStream/Sunshine"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): Jellyfin 4.813, LibreELEC 2.902, Moonlight 7.797, Kodi 21.621, Sunshine 44.845; total 81.978.",
+ "obs": "Projetos independentes; LibreELEC instala um sistema em aparelho próprio (PC pequeno ou Raspberry Pi), não na TV em si; Moonlight precisa do Sunshine no PC; Jellyfin usa seus próprios vídeos.",
+ "polemica": false,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEU PC PRESO NO QUARTO?",
+   "fala": "Seu PC gamer está preso no quarto? Cinco programas grátis levam pra TV.",
+   "legenda": "Seu PC gamer está preso no quarto? Cinco programas grátis levam pra TV.",
+   "visual": "SEU PC PRESO NO QUARTO?: PC na mesa enviando um feixe de luz à TV",
+   "itens": "tv-c2",
+   "etiqueta": [
+    "SEU PC PRESO NO QUARTO?",
+    "+81 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 MANDA SEU PC PRA SALA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Jellyfin",
+   "fala": "Quinto: Jellyfin. Passa na TV os seus próprios vídeos.",
+   "legenda": "Quinto: Jellyfin. Passa na TV os seus próprios vídeos.",
+   "visual": "TV mostrando a estante de filmes caseiros",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jellyfin/jellyfin-androidtv",
+   "estrelas": 4813
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "LibreELEC",
+   "fala": "Quarto: LibreELEC. Transforma um Raspberry Pi em central de mídia.",
+   "legenda": "Quarto: LibreELEC. Transforma um Raspberry Pi em central de mídia.",
+   "visual": "plaquinha virando aparelho de TV",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "LibreELEC/LibreELEC.tv",
+   "estrelas": 2902
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Moonlight",
+   "fala": "Terceiro: Moonlight. Leva o jogo do PC pra TV. Essa é legalzinha… comenta SOFA, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Moonlight. Leva o jogo do PC pra TV. Essa é legalzinha… comenta SOFA, deixa o like e manda pra um amigo.",
+   "visual": "jogo saindo do PC e entrando na TV",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "moonlight-stream/moonlight-android",
+   "estrelas": 7797
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Kodi",
+   "fala": "Segundo: Kodi. Organiza filme, música e foto na sala.",
+   "legenda": "Segundo: Kodi. Organiza filme, música e foto na sala.",
+   "visual": "menu de cinema na sala",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "xbmc/xbmc",
+   "estrelas": 21621
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Sunshine",
+   "fala": "E o primeiro: Sunshine. É o que faz seu PC transmitir pra TV.",
+   "legenda": "E o primeiro: Sunshine. É o que faz seu PC transmitir pra TV.",
+   "visual": "PC na mesa enviando um feixe de luz à TV",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "SunshineStream/Sunshine",
+   "estrelas": 44845
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta SOFA e me segue. O que passa na sua TV no jantar: série, jogo ou notícia?",
+   "legenda": "Comenta SOFA e me segue. O que passa na sua TV no jantar: série, jogo ou notícia?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita",
+  "nome": "d) split-flap",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "c) karaokê marca-texto",
+  "transicao": "b) chicote de câmera",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "c) Fraunces",
+  "mascote": "de roupão, carregando um sofá",
+  "cenario": "sala de domingo com cortina amarela"
+ },
+ "palavras": 93,
+ "duracao_estimada_s": 32.6
+}

@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-17",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "propaganda",
+  "bloqueador de anúncios",
+  "internet",
+  "casa",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/brave/brave-browser",
+  "https://github.com/AdguardTeam/AdGuardHome",
+  "https://github.com/pi-hole/pi-hole",
+  "https://github.com/gorhill/uBlock"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): SponsorBlock 14.351, Brave 24.468, AdGuard Home 39.295, Pi-hole 62.731, uBlock Origin 70.223; total 211.068.",
+ "cta": "ANUNCIO",
+ "polemica": true,
+ "candidato": "ads-c3",
+ "primeiro_comentario": "💬 Comenta ANUNCIO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de segunda 14/12 (14 vagas: ter 15 a sex 18/12 12:00)",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-17 19:30",
+  "tiktok": "2026-12-17 19:30"
+ },
+ "vaga": 11,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 40%, abaixo do corte"
+}

@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "SONY",
+ "tese": "O que a Sony não queria: cinco programas grátis pra quem tem PlayStation.",
+ "conceito": "contagem 5→1: o que a sony não queria (ps, gancho 4); quarto azul com pôsteres abstratos, mascote de headset, escondido atrás do sofá",
+ "brinde": "Links dos 5 + como configurar o jogo à distância no seu próprio console",
+ "fontes": [
+  "https://github.com/libretro/RetroArch",
+  "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+  "https://github.com/JosefNemec/Playnite",
+  "https://github.com/SunshineStream/Sunshine",
+  "https://github.com/chiaki-ng/chiaki-ng"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 14/12/2026): RetroArch 14.840, Heroic 12.900, Playnite 14.739, Sunshine 44.845, chiaki-ng 3.546; total 90.870.",
+ "obs": "chiaki-ng não é oficial da Sony: use só com o seu console e sua conta; emuladores só com jogo que é seu; projetos independentes.",
+ "polemica": true,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE A SONY NÃO QUERIA",
+   "fala": "O que a Sony não queria: cinco programas grátis pra quem tem PlayStation.",
+   "legenda": "O que a Sony não queria: cinco programas grátis pra quem tem PlayStation.",
+   "visual": "O QUE A SONY NÃO QUERIA: PS5 aparecendo no celular",
+   "itens": "ps-c4",
+   "etiqueta": [
+    "O QUE A SONY NÃO QUERIA",
+    "+90 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 LEVA O PS5 PRO CELULAR"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "RetroArch",
+   "fala": "Quinto: RetroArch. Roda os clássicos que são seus.",
+   "legenda": "Quinto: RetroArch. Roda os clássicos que são seus.",
+   "visual": "fliperama de sala",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "libretro/RetroArch",
+   "estrelas": 14840
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Heroic",
+   "fala": "Quarto: Heroic. Junta seus jogos da Epic e GOG.",
+   "legenda": "Quarto: Heroic. Junta seus jogos da Epic e GOG.",
+   "visual": "estante juntando capas genéricas",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Heroic-Games-Launcher/HeroicGamesLauncher",
+   "estrelas": 12900
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Playnite",
+   "fala": "Terceiro: Playnite. Põe todas as bibliotecas numa tela só. Essa é legalzinha… comenta SONY, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Playnite. Põe todas as bibliotecas numa tela só. Essa é legalzinha… comenta SONY, deixa o like e manda pra um amigo.",
+   "visual": "várias prateleiras virando uma",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "JosefNemec/Playnite",
+   "estrelas": 14739
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Sunshine",
+   "fala": "Segundo: Sunshine. Transmite o jogo do seu PC.",
+   "legenda": "Segundo: Sunshine. Transmite o jogo do seu PC.",
+   "visual": "PC enviando o jogo",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "SunshineStream/Sunshine",
+   "estrelas": 44845
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "chiaki-ng",
+   "fala": "E o primeiro: chiaki-ng. Joga o seu PS5 no celular ou notebook.",
+   "legenda": "E o primeiro: chiaki-ng. Joga o seu PS5 no celular ou notebook.",
+   "visual": "PS5 aparecendo no celular",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "chiaki-ng/chiaki-ng",
+   "estrelas": 3546
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta SONY e me segue. Quem mais disputa a TV na sua casa: pai, irmão ou par?",
+   "legenda": "Comenta SONY e me segue. Quem mais disputa a TV na sua casa: pai, irmão ou par?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ],
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "d) virada de página",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) cartazes na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de headset, escondido atrás do sofá",
+  "cenario": "quarto azul com pôsteres abstratos"
+ },
+ "palavras": 89,
+ "duracao_estimada_s": 31.2
+}
