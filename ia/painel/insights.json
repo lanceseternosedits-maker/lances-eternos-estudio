@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-14 07:50",
+ "em": "2026-12-14 19:45",
  "leitura": "metricool_2026-12-14.json",
- "resumo": "O Metricool atualizou: entraram os 3 Reels de 13/12 e o melhor foi COMPUTADOR (282 views em ~19 h, 43,9% nos 3 s, 8 salvos), tema novo; CLIPE (GTA de novo, 3 dias depois do GTA) fez 113 e 37,1% nos 3 s, 4ª prova de que tema repetido não rende. Horário: os 4 Reels das 06h–09h têm mediana 334 views contra ~130 dos 8 das 12h–19h, mas o tema pesa junto; SEGUNDA (06:08 de hoje) ainda sem dado.",
+ "resumo": "Os números do Instagram não mudaram nada desde a leitura das 07:45 (os 13 Reels idênticos, SEGUNDA ainda com 0 views 13 h depois de publicado): o Metricool não atualizou o Instagram hoje, então as conclusões de tema, gancho e horário seguem as da manhã. O que mudou foi o TikTok: entraram 4 vídeos e CLIPE (GTA 6) fez 90 views, o melhor da quinzena lá, contra mediana de 8.",
  "itens": [
   {
    "tipo": "alerta",
    "titulo": "Tema repetido não rende (4 provas)",
    "evidencia": "CLIPE (GTA 6 de novo, 3 dias depois do GTA 148) fez 113 views e 0 salvos, 37,1% nos 3 s; antes DEVIA 143, SKILLS 95, EDITAR 107. Temas novos de dezembro: WINDOWS 734, ANDROID 386, COMPUTADOR 282, GOOGLE 198.",
-   "acao": "Nenhum tema, jogo ou marca repetido em 14 dias, nem com outro título. Atenção: SEGUNDA (hoje 06h) repete PowerToys/Flow Launcher/Files do DEVIA e a placa Nvidia das 19:30 repete o PLACA de 12/12 — vale ler como teste de repetição."
+   "acao": "Nenhum tema, jogo ou marca repetido em 14 dias, nem com outro título. SEGUNDA (repete PowerToys/Flow Launcher/Files do DEVIA) ainda sem dado no Instagram; reler amanhã como teste de repetição."
   },
   {
    "tipo": "fazer_mais",
@@ -36,9 +36,9 @@
   },
   {
    "tipo": "alerta",
-   "titulo": "Retenção curta e TikTok parado",
-   "evidencia": "Tempo médio 2,9–10,4 s (quem fica vê ~17% do vídeo); só WINDOWS passa de 10 s. TikTok: mediana 8 views em 9 vídeos (EDITAR 39, SKILLS 26, WINDOWS 22); os 3 de 13/12 ainda não entraram.",
-   "acao": "Nº 5 da contagem já com o nome e o benefício em até 6 s; no TikTok nada muda até haver 1 semana com dados."
+   "titulo": "Instagram sem atualizar; TikTok: GTA foi o melhor",
+   "evidencia": "Instagram: 13 Reels com os mesmos números da leitura das 07:45; SEGUNDA (06:08) com 0 views e 0 alcance. TikTok: 13 vídeos, mediana 8 views; CLIPE (GTA 6) 90, EDITAR 39, SKILLS 26, WINDOWS 22; SEGUNDA 3, KIT contas 1, DEVIA 1. Tempo médio no Instagram segue 2,9–10,4 s (~17% do vídeo).",
+   "acao": "Conferir no app do Instagram se SEGUNDA está mesmo parado em 0 (pode ser só o Metricool travado). No TikTok, games/edição de vídeo puxam mais: testar 1 tema de jogo por semana lá; nº 5 com nome e benefício em até 6 s."
   }
  ],
  "semanas": [
