@@ -39,7 +39,7 @@ def com_ps(palavra, dm):
     return dm if palavra == "KIT" or PS_KIT in dm else dm + "\n\n" + PS_KIT
 for d in sorted((IA / "posts").iterdir()):
     mr = ler(d / "meta.json")
-    if d.is_dir() and mr.get("cta") and (d / "resposta_dm.txt").exists() and mr.get("status") != "negado":
+    if d.is_dir() and mr.get("cta") and (d / "resposta_dm.txt").exists() and mr.get("status") not in ("negado", "descartado", "reprovado na revisão"):
         hq = (mr.get("horarios") or {}).get("instagram") or ""
         import re as _re
         mq = _re.match(r"(\d{2})/(\d{2})\s+(\d{2}:\d{2})", hq)
