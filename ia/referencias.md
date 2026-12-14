@@ -1,93 +1,96 @@
 # Referências em alta (atualizado pelo agente de referências)
 
-Última atualização: **2026-12-13, ~04:10 (Brasília)** (janela: 06/12 a 13/12). **15 achados** (9 🆕, 3 ⚙️, 3 📜). **Foco do Vitor (13/11): Nvidia e GTA 6.**
+Última atualização: **2026-12-14, ~04:10 (Brasília)** (janela: 07/12 a 14/12). **15 achados** (9 🆕, 3 ⚙️, 3 📜). **Foco do Vitor (13/11): Nvidia e GTA 6.**
 
-**Novo desde 12/12:** (1) Nvidia anunciou que vai continuar **dona** dos sistemas que entrega a provedores de nuvem, para evitar desvio de chips à China (2 textos lidos); (2) GTA 6 ganhou Jogo do Ano no The Game Awards (10/12; 2 textos lidos); (3) entraram ACE Music (música inteira no seu PC), Claude Duet e sleepytoken.
+**Novo desde 13/12:** (1) a ação da Nvidia bateu a mínima do ano e o Senado volta ao caso na quinta, 17/12; (2) GTA 6: álbum da rádio CircoLoco anunciado para março/2027; (3) Gemini ganhou modelo novo de transcrição; (4) o script que pede a exclusão dos seus dados subiu cerca de 900★ em um dia.
 
-> **Números:** estrelas, datas e licenças dos repositórios vêm da **API de busca do GitHub, lida em 13/12**. READMEs não foram abertos: instalação e qualidade **não testadas**. Sem números de views. Conferir antes de escrever "grátis" ou "bombou" no post.
+> **Números:** estrelas, datas e licenças dos repositórios vêm da **API de busca do GitHub, lida em 14/12**. READMEs não foram abertos (acesso negado nesta rotina): instalação, custo e qualidade **não testados**. Sem números de views.
 
 ## Viralizando lá fora
 Ordem = prioridade sugerida.
 
 ### 🆕 Novidades (9)
 
-1. **[🆕] Nvidia vai continuar dona dos chips que vende para a nuvem**
-   - **O que é:** em vez de vender chips a provedores de nuvem regionais, a Nvidia vai entregar sistemas completos que seguem sendo dela, com inspeções e identificação dos usuários (anúncio de Huang em audiência fechada de 10/12 na Câmara).
-   - **Prova:** [Al Jazeera, 11/12](https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china) e [OPB/NPR, 10/12](https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/) (lidos). Huang disse que devia ter sido mais cuidadoso. Justiça dos EUA denunciou um empresário chinês (Shuwei Shao) por desviar servidores; a Megaspeed nega irregularidade. **Lutnick depõe no Comitê Bancário do Senado em 17/12.**
-   - **Cuidados:** só "segundo a reportagem"; denúncia não é condenação; sem vida pessoal, sem mercado, sem nomes de terceiros no post.
-   - **Brinde:** linha do tempo de 1 página (23/11 volta ao cargo, 1º/12 Câmara, 10/12 nova regra, 17/12 Senado).
+1. **[🆕] Nvidia: mínima do ano na bolsa e o caso volta ao Senado na quinta (17/12)**
+   - **O que é:** o secretário de Comércio dos EUA, Lutnick, fala ao Comitê Bancário do Senado sobre chips da Nvidia que teriam chegado à China.
+   - **Prova:** [Yahoo Finance, 13/12](https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html): queda de 8% na semana, mínima de 2026, 32% no ano. [Reuters Morning Bid, 13/12](https://wncy.com/2026/12/13/morning-bid-fistful-of-central-banks-shoot-it-out-with-nvidia/): quase metade do valor desde o pico de outubro. [CBS](https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/): audiência em 17/12 (lidos).
+   - **Cuidados:** a CBS diz que será fechada; há título falando em pública: não afirmar o formato. Suspeita não é condenação (Nvidia e Megaspeed negam). Nada de dica de investimento.
+   - **Brinde:** linha do tempo de 1 página (11/11 saída, 23/11 volta, 10/12 nova regra, 17/12 Senado).
 
-2. **[🆕] GTA 6 levou Jogo do Ano e mais 7 prêmios no The Game Awards**
-   - **O que é:** concorreu em 9 categorias e perdeu só uma (direção de arte).
-   - **Prova:** [GamesRadar, 11/12](https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/) e [NME](https://www.nme.com/news/gaming-news/game-awards-2026-winners-grand-theft-auto-6-legend-zelda-3978558) (lidos; cerimônia de 10/12). Sem anúncio de PC ou online nesses textos.
-   - **Extra (1 fonte, conferir na Rockstar):** a trilha original da dupla Justice saiu em 11/12, 30 faixas ([Game Rant](https://gamerant.com/gta-6-original-score-release-december-11-2026/)).
-   - **Brinde:** lista dos 8 prêmios + pedido pronto de cortes (só gameplay próprio ou trailer oficial, sem prometer renda).
+2. **[🆕] GTA 6: a rádio CircoLoco vira álbum em março de 2027**
+   - **O que é:** "Vice City Dreamin'", com faixas que tocam no jogo.
+   - **Prova:** [Collider, 13/12](https://collider.com/grand-theft-auto-6-new-album-release-march-2027/) (lido) e [post da CircoLoco no X](https://x.com/CircolocoRecs/status/2128866921428726064) (só o texto na busca). Sem dia exato.
+   - **Brinde:** pedido pronto para criar capa e legenda de playlist própria no clima neon (sem usar arte nem marca do jogo).
 
-3. **[🆕] ACE Music (escreve uma música inteira no seu computador, de graça)**
-   - **O que faz:** transforma um texto em música de até ~10 min, com ou sem letra.
-   - **Prova:** **1.448★**, criado em 11/12, código Apache-2.0 ([repo](https://github.com/ACE-Music/ACE-Music-V1-Flash)); [explainx](https://explainx.ai/blog/ace-music-v1-flash-open-weight-local-music-8gb-vram-december-2026) (lido): 30 idiomas, teste no navegador em acemusic.ai.
-   - **Cuidados:** precisa de placa com ~8 GB de vídeo (ou Mac com chip Apple) e ~13 GB de disco; **os pesos têm licença própria, mais restrita: ler antes de falar em uso comercial**; português e qualidade não testados. O site acemusic.ai não foi aberto: preço não verificado.
-   - **Brinde:** link + 3 pedidos prontos (vinheta de loja, parabéns, trilha de vídeo).
+3. **[🆕] GTA 6: a atualização de 8/12 corrige missões travadas e salvamento automático**
+   - **Prova:** [Sortiraparis](https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360988-gta-6-update-what-the-december-8-patch-fixes-and-the-bugs-that-remain) (lido): versão 1.003.001 no PS5 e 1.0.3.1 no Xbox; sem conteúdo novo. Ainda há relatos de céu sem chuva e roupas da edição Ultimate sumindo.
+   - **Brinde:** lista do que foi corrigido + o que ainda está quebrado.
 
-4. **[🆕] Claude Duet abriu sem fila: um Claude que começa as tarefas sozinho**
-   - **O que faz:** acompanha ferramentas conectadas (e-mail, agenda), adianta tarefas na nuvem e pede confirmação em ações sensíveis.
-   - **Prova:** [9to5Mac, 10/12](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries) (lido) e [Releasebot](https://releasebot.io/updates/anthropic/claude) (lido): Pro, Max, Ultra e Team, mais de 150 países.
-   - **Cuidados:** **é pago, não dizer grátis**; Brasil não é citado nos textos (conferir no app).
-   - **Brinde:** 5 tarefas prontas para delegar + como pedir confirmação antes de agir.
+4. **[🆕] ACE Music (música inteira no seu computador, de graça)**
+   - **O que faz:** transforma texto em música.
+   - **Prova:** **2.121★** (eram 1.448 em 13/12), criado em 11/12, código Apache-2.0 ([repo](https://github.com/ACE-Music/ACE-Music-V1-Flash)); [explainx](https://explainx.ai/blog/ace-music-v1-flash-open-weight-local-music-8gb-vram-december-2026) (lido em 13/12): até ~10 min, 30 idiomas.
+   - **Cuidados:** pede ~8 GB de vídeo ou Mac com chip Apple; **os pesos têm licença mais restrita**; português não testado.
+   - **Brinde:** link + 3 pedidos prontos (vinheta de loja, parabéns, trilha).
 
-5. **[🆕] sleepytoken (usa o limite de IA que sobraria para tocar suas ideias enquanto você dorme)**
-   - **O que faz:** skill que transforma ideias das suas notas em projetos com os tokens que sobrariam.
-   - **Prova:** **1.101★**, criado em 08/12, MIT ([repo](https://github.com/erkamyaman/sleepytoken)); [SkillsLLM](https://skillsllm.com/skill/sleepytoken) (lido; varredura automática sem alerta, não é auditoria).
-   - **Cuidados:** exige assistente de programação (em geral pago); roda sozinho no seu PC: testar antes.
-   - **Brinde:** skill + como anotar uma ideia para a IA.
-
-6. **[🆕] OpenGame (crie um jogo pedindo para um agente de IA)**
-   - **Prova:** **6.787★**, criado em 25/11, Apache-2.0 ([nexu-io/opengame](https://github.com/nexu-io/opengame)). Custo e qualidade não testados. Não repetir promessa de dinheiro da descrição.
-   - **Brinde:** 3 ideias de jogo + pedido pronto.
-
-7. **[🆕] 100x-engineer-skill (skill grátis para o Claude Code entregar código mais conferido)**
-   - **Prova:** **6.609★**, criado em 23/11, MIT ([repo](https://github.com/DeadInternetStudios/100x-engineer-skill)). "Verificado" e "ex-Cursor" são da descrição: não repetir como fato.
-   - **Brinde:** skill + passo a passo.
-
-8. **[🆕] f-ck_data_brokers (script que pede a exclusão dos seus dados de empresas que os vendem)**
-   - **Prova:** **5.492★**, criado em 26/11, MIT ([repo](https://github.com/gary23w/f-ck_data_brokers)). **Só postar depois de confirmar se serve para brasileiro** e ler o código. Dizer "esse script".
+5. **[🆕] f-ck_data_brokers (script que pede a exclusão dos seus dados de quem os vende)**
+   - **Prova:** **6.403★** (eram 5.492 em 13/12), criado em 26/11, MIT ([repo](https://github.com/gary23w/f-ck_data_brokers)). O repositório é de antes da janela; o que é novo é o salto.
+   - **Cuidados:** **só postar depois de confirmar se serve para brasileiro** e ler o código.
    - **Brinde:** passo a passo.
 
-9. **[🆕] zapflow (WhatsApp vira CRM grátis, em português)**
-   - **Prova:** **534★**, criado em 02/12, MIT ([repo](https://github.com/matheusmongarde/zapflow)). Instalação, custo das chaves de IA e risco de bloqueio do número não testados.
-   - **Brinde:** link + 5 respostas prontas para cliente.
+6. **[🆕] Gemini ganhou um novo jeito de passar fala para texto**
+   - **O que é:** Gemini Transcribe 1; chega ao app Gemini, à API e às legendas automáticas do YouTube (inclusive Shorts).
+   - **Prova:** [TestingCatalog, 10/12](https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/) e [communeify, 11/12](https://www.communeify.com/en/blog/ai-daily-2026-12-11/) (lidos): 93 idiomas.
+   - **Cuidados:** **não confirmado se é grátis no app**; português e Brasil não citados nos textos: testar antes.
+   - **Brinde:** pedido pronto "transforme este áudio em tópicos e próximos passos".
 
-**Reservas (só descrição):** pixelcore 2.725★ (pixel art), neonclipping 3.558★ (cortes; sem envio desde 06/12), icon-design 683★ (ícones), [kaomei/explainer-video](https://github.com/kaomei/explainer-video) 329★ (skill de vídeo explicativo, MIT; **imita estilo de canais conhecidos: conferir direitos**), GTA Online sem DLC em dezembro (PCQuest, 10/12), Qwen-SVG 2.984★ (sem descrição), iDroid 10.512★ (zona cinzenta de direitos).
-**Fora:** uncensored AI, listas de trading, simbox (direitos), "API de IA grátis" sem conferência, forks "-Enhanced" criados em 10/12 (padrão de isca), "GTA 6 PC port" (vazamento/malware), CapCut no ChatGPT (só EUA).
+7. **[🆕] Uma foto parada vira vídeo com profundidade (banana3-25d-parallax)**
+   - **O que faz:** skill que separa a foto em camadas e gera um reel 2.5D.
+   - **Prova:** **1.110★**, criado em 09/12, MIT ([repo](https://github.com/maobao-ai/banana3-25d-parallax)). "60 fps sem deformação" é da descrição.
+   - **Cuidados:** a descrição cita Antigravity e Nano Banana 3; custo não verificado.
+   - **Brinde:** skill + 3 tipos de foto para testar (produto, pet, viagem).
+
+8. **[🆕] 630 estilos de animação abertos para copiar (cpp-3d-styles)**
+   - **O que faz:** galeria de visuais e 15 filmes curtos para adaptar a novas cenas.
+   - **Prova:** **1.389★**, criado em 11/12, MIT ([repo](https://github.com/petergpt/cpp-3d-styles)).
+   - **Cuidados:** é código C++: precisa de um assistente de IA para adaptar; risco de parecer nicho (Gosto do Vitor).
+   - **Brinde:** link + pedido pronto para adaptar um estilo.
+
+9. **[🆕] Claude Duet abriu sem fila: ele começa tarefas sozinho**
+   - **Prova:** [notas oficiais da Anthropic](https://claude.com/changelog/also-shipped-december-7-2026) (10/12; lido): Pro, Max, Ultra e Team. [communeify](https://www.communeify.com/en/blog/ai-daily-2026-12-11/): mais de 150 países.
+   - **Cuidados:** **é pago**; Brasil não citado.
+   - **Brinde:** 5 tarefas prontas para delegar.
+
+**Reservas:** sleepytoken 1.262★ (usa o limite de IA que sobra; MIT), OpenGame 6.860★, 100x-engineer-skill 6.886★, zapflow 540★ (WhatsApp/CRM em português), explainer-video 478★ (**imita estilo de canais: conferir direitos**), Google Fotos cria vídeo a partir de um texto ([9to5Google](https://9to5google.com/2026/12/01/google-photos-video-maker-upgrades/), 01/12: fora da janela; Brasil não verificado).
+**Fora:** uncensored AI, listas de trading, simbox (direitos), "APIs de IA grátis" sem conferência, repositórios "GTA 6 Vice City PC" criados em 12/12 (ver item 12).
 
 ### ⚙️ Como funciona (3)
 
-10. **[⚙️] Por que um chip de videogame virou o cérebro da IA.** Metáfora: 1 chef rápido contra 1.000 cozinheiros, cada um fazendo um pedacinho ao mesmo tempo. Brinde: o que olhar na memória de vídeo para rodar IA local (liga com o ACE Music, item 3). Conceito amplamente documentado; sem números.
+10. **[⚙️] Por que um chip de videogame virou o cérebro da IA.** Metáfora: 1 chef rápido contra 1.000 cozinheiros. Brinde: o que olhar na memória de vídeo para rodar IA local (liga com o item 4). Conceito amplamente documentado; sem números.
 
-11. **[⚙️] Como a IA acha o melhor momento de um vídeo.** Metáfora: fiscal de estádio que anota onde a torcida gritou e o que o narrador falou (método geral; cada ferramenta varia). Brinde: "me dê 5 trechos de 20 s com gancho na primeira frase". **Regra da Rockstar (lida em 08/12):** só não comercial, sem spoiler, sem cutscene isolada, sem material vazado.
+11. **[⚙️] Como a IA transforma fala em texto.** Metáfora: taquígrafo que ouve o som em pedacinhos e usa o resto da frase para decidir a palavra duvidosa. Brinde: 3 hábitos para errar menos (perto do microfone, um falando por vez, dizer os nomes próprios antes). Conceito geral; liga com o item 6.
 
-12. **[⚙️] Como saber se um "GTA 6 pra PC" é golpe.** Metáfora: conferir a nota fiscal. Base: Take-Two derrubou milhares de repositórios em 1º/12 ([GamesRadar](https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/), lido em 03/12). Brinde: 3 sinais antes de baixar.
+12. **[⚙️] Como saber se um "GTA 6 pra PC" é golpe.** Metáfora: conferir a nota fiscal. A busca de 14/12 mostrou 4 repositórios "Vice City PC/Desktop Research", todos de 12/12 e com 216–217★ (padrão suspeito; não foram abertos, não citar nomes). Base: [GamesRadar](https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/) (lido em 03/12): Take-Two derrubou milhares. Brinde: 3 sinais antes de baixar.
 
 ### 📜 Histórias (3)
 
-13. **[📜] A Nvidia nasceu numa mesa de Denny's em 1993** (rende pela crise do item 1). Fontes: [NBC/CNBC](https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554), [Yahoo/Fortune](https://finance.yahoo.com/news/nvidia-born-booth-bullet-ridden-160412270.html) (só títulos: conferir).
+13. **[📜] GTA 6: US$ 3,79 bilhões no primeiro dia.** [Comunicado da Take-Two, 20/11](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records) (lido): estimativa da empresa até o fim de 19/11 e 32,5 milhões de unidades vendidas antes do lançamento. Rende pelo Jogo do Ano. Brinde: linha do tempo do trailer de 2023 ao lançamento.
 
-14. **[📜] GTA V: cerca de US$ 800 milhões em 24 horas, em 2013** (rende pelos prêmios do GTA 6). Fontes: [Engadget](https://www.engadget.com/2013-09-20-grand-theft-auto-5-sales-surpass-1-billion.html), [Guinness](https://www.guinnessworldrecords.com/news/2013/10/confirmed-grand-theft--auto-breaks-six-sales-world-records-51900) (conferir números).
+14. **[📜] O chefe da Nvidia saiu e voltou em menos de duas semanas.** Saiu em 11/11 e voltou em 23/11 ([24/7 Wall St.](https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback), [CBS](https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/), lidos). **Cuidados:** o motivo envolve vida pessoal e suspeita de espionagem que ele nega; contar só saída, volta e investigação, sem nomear terceiros. Brinde: a mesma linha do tempo do item 1 (não postar os dois juntos).
 
-15. **[📜] 1997: o campeão de xadrez perdeu para uma máquina e acusou trapaça.** Fonte: [IEEE Spectrum](https://spectrum.ieee.org/how-ibms-deep-blue-beat-world-champion-chess-player-garry-kasparov). **Reserva:** já usada em 09/11, só com ângulo novo.
+15. **[📜] A Nvidia nasceu numa mesa de Denny's em 1993.** Fontes: [NBC/CNBC](https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554), [Yahoo/Fortune](https://finance.yahoo.com/news/nvidia-born-booth-bullet-ridden-160412270.html) (só títulos: ler antes de roteirizar).
 
 ## Ganchos sugeridos
 Intercalar categorias (nunca 2 novidades seguidas) e não repetir tema dos últimos 14 dias (`estado.json` não lido nesta rodada).
-- **"A Nvidia não larga mais"** (item 1; postar até 16/12). DM: "Comenta NVIDIA".
-- **"GTA 6 levou quase tudo"** (item 2). DM: "Comenta GTA".
-- **"Sua música, sem pagar"** (item 3; avisar que pede computador bom). DM: "Comenta MUSICA".
-- **"Claude começa sem você"** (item 4; dizer que é pago). DM: "Comenta DUET".
-- **"IA trabalha enquanto você dorme"** (item 5). DM: "Comenta SONO".
-- **"Faça seu jogo com IA"** (item 6). DM: "Comenta JOGO".
-- **"Claude erra menos assim"** (item 7; só após teste). DM: "Comenta SKILL".
-- **"Apague seus dados"** (item 8; só após confirmar para o Brasil). DM: "Comenta APAGAR".
-- **"WhatsApp vira CRM grátis"** (item 9). DM: "Comenta ZAP".
-- ⚙️ **"Chip de jogo virou cérebro"** · **"Como a IA corta"** · **"Esse GTA é golpe"**. 📜 **"Nasceu numa lanchonete"** · **"US$ 800 milhões num dia"** · **"O campeão acusou a máquina"**.
+- **"Nvidia volta ao banco"** (item 1; postar até 16/12). DM: "Comenta NVIDIA".
+- **"GTA 6 virou disco"** (item 2). DM: "Comenta GTA".
+- **"GTA travou? Atualize isso"** (item 3). DM: "Comenta PATCH".
+- **"Sua música, sem pagar"** (item 4; pede computador bom). DM: "Comenta MUSICA".
+- **"Apague seus dados"** (item 5; só após confirmar para o Brasil). DM: "Comenta APAGAR".
+- **"Seu áudio vira texto"** (item 6; testar antes). DM: "Comenta AUDIO".
+- **"Sua foto ganha profundidade"** (item 7; só após teste). DM: "Comenta FOTO".
+- **"630 animações pra copiar"** (item 8). DM: "Comenta ANIMA".
+- **"Claude começa sem você"** (item 9; dizer que é pago). DM: "Comenta DUET".
+- ⚙️ **"Chip de jogo virou cérebro"** · **"Como a IA te ouve"** · **"Esse GTA é golpe"**. 📜 **"Bilhões num só dia"** · **"Saiu e voltou rápido"** · **"Nasceu numa lanchonete"**.
 
 ## Ganchos que estão rendendo (rodada anterior, 04/11)
 Adaptados da ideia dos posts acima, nunca traduzidos.
@@ -140,3 +143,5 @@ Adaptados da ideia dos posts acima, nunca traduzidos.
 - **05/12:** rodada com 6 buscas na web (3 padrão, 2 estendidas, 1 sem resultado útil: Anthropic/OpenAI/Google, só matérias antigas, **nada novo confirmado**), 3 leituras de página (CBS, transcrição da Nvidia; GamingBible, atualização do PS5; GameGPU, data do patch) e 10 consultas na API de busca do GitHub. **Só títulos, não li os artigos:** NPR ("138 vezes", página bloqueada), Washington Post, CNBC, Reuters. Itens 3 a 7, 9 a 15 e músicas não foram relidos; estrelas só atualizadas onde a API devolveu hoje.
 - **07/12:** rodada com 9 buscas na web (Nvidia/Congresso x2, GTA 6 patch x2, GTA 6 PC, GTA 6 clipes, Anthropic x2 incl. 1 estendida; nada novo e confirmado em Anthropic/OpenAI/Google), 2 leituras de página (IBTimes UK, previsão de PC no 1º tri/2027, sem confirmação; Instant Gaming, o patch 01.003.000 é o de 30/11) e consultas na API de busca do GitHub (abrir `repos/...` direto segue negado; estrelas lidas pela busca). **Só títulos, não li os artigos:** Al Jazeera, Boston Globe, ADN, Guru3D, SCMP e outros sobre Huang na Câmara (nada novo desde 1º a 5/12; títulos sobre vida pessoal não usados). Itens 10 a 15 e músicas não foram relidos.
 - **10/12:** rodada com 6 buscas na web (Nvidia x2, GTA 6 x2, Anthropic x1, mais 1 leitura de página: Business Standard de 07/12, texto lido) e consultas na API de busca do GitHub (consulta direta a repositório negada: "acesso não habilitado"; ramo midia-ia obtido por `git fetch`, o clone inicial travou). **Novo:** audiência fechada de Huang na Câmara em 10/12 (3 fontes). GTA 6 e Anthropic sem fato novo confirmado. Estrelas atualizadas; nada testado; nada publicado.
+
+- **14/12:** rodada com 12 buscas na web, leituras de página e consultas na API de busca do GitHub (abrir README de repositório: negado nesta rotina; o ramo foi obtido por `git fetch`). O blog do Google sobre o Gemini Transcribe não pôde ser aberto (pedido de permissão sem resposta). Gemini Tasks grátis (02/12): fora da janela e com fontes em conflito sobre o Brasil; não entrou. Itens 10 e 15 não foram relidos; músicas não atualizadas.
