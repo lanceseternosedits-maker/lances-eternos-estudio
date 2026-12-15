@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-15 07:45",
+ "em": "2026-12-15 19:45",
  "leitura": "metricool_2026-12-15.json",
- "resumo": "O Instagram voltou a atualizar: 15 Reels de dezembro, mediana 143 views, e COMPUTADOR subiu de 282 para 389 (12 salvos), empatando com ANDROID como 2º melhor atrás de WINDOWS 734. SEGUNDA, que repetiu programas do DEVIA, teve o melhor gancho do mês (48,8% nos 3 s) mas parou em 131 views e 1 salvo: 5ª prova de que tema repetido não rende.",
+ "resumo": "Nada mudou no Instagram desde a leitura das 07:40: os 15 Reels de dezembro têm exatamente os mesmos números (mediana 143; WINDOWS 734, COMPUTADOR 389, ANDROID 388), sinal de que o Metricool não atualizou o Instagram hoje, e nenhum Reel saiu em 15/12. A única novidade é o TikTok, onde PLACA (14/12) e ESTUDIO apareceram com 10 e 2 views; as conclusões da manhã seguem valendo.",
  "itens": [
   {
    "tipo": "alerta",
    "titulo": "Tema repetido não rende (5 provas)",
    "evidencia": "SEGUNDA (PowerToys/Flow Launcher/Files de novo, 2 dias depois do DEVIA) 131 views e 1 salvo, mesmo com 48,8% nos 3 s; antes CLIPE 130 (0 salvos), DEVIA 144, EDITAR 107, SKILLS 95. Temas novos: WINDOWS 734, COMPUTADOR 389, ANDROID 388, GOOGLE 199.",
-   "acao": "Nenhum programa, tema, jogo ou marca repetido em 14 dias, nem com outro título. PLACA de 14/12 (Ollama/llama.cpp repetidos do PLACA de 12/12) já tem 152 em ~9 h: reler amanhã antes de concluir."
+   "acao": "Nenhum programa, tema, jogo ou marca repetido em 14 dias, nem com outro título. PLACA de 14/12 (Ollama/llama.cpp repetidos do PLACA de 12/12) segue em 152 e 3 salvos, mas o Instagram não atualizou desde 07:40: confirmar na próxima leitura."
   },
   {
    "tipo": "fazer_mais",
@@ -29,16 +29,16 @@
    "acao": "Abrir sempre com pergunta de incômodo (\"Você perde tempo toda segunda?\", \"Você paga mensalidade de IA?\"); nunca com data ou elogio. Julgar gancho só depois de 24 h."
   },
   {
-   "tipo": "testar",
-   "titulo": "Kit: contas melhor que cardápio, mas fraco",
-   "evidencia": "KIT contas (13/12) 137 views, 3 salvos, 3 comentários; KIT cardápio (11/12) 32 views. Os dois abaixo da mediana de 143.",
-   "acao": "Kit só com dor de dinheiro/obrigação (conta, boleto, prazo), no máximo 1 por semana e nunca no horário da manhã."
+   "tipo": "alerta",
+   "titulo": "Feed parado: nenhum Reel em 15/12 e nada agendado para 16/12",
+   "evidencia": "Último Reel no ar: PLACA, 14/12 19:31. A rodada de 14/12 deixou as 14 vagas de 15 a 18/12 livres (0 de 70 candidatos passaram no corte de 56%). Em novembro, 20–26/11 sem post não derrubou nem levantou o platô de ~300 views.",
+   "acao": "Na próxima rodada de roteiros, preencher ao menos a vaga das 06h de cada dia com tema novo de marca grande + incômodo (o tipo que fez WINDOWS 734, COMPUTADOR 389, ANDROID 388), mesmo que o corte de 56% precise de revisão pelo Vitor."
   },
   {
    "tipo": "alerta",
-   "titulo": "TikTok parado; leitura não trouxe vídeo novo lá",
-   "evidencia": "13 vídeos, mediana 8 views (contra 143 no Instagram); CLIPE (GTA 6) 90 segue o único acima de 40; SEGUNDA 3. ESTUDIO e PLACA de 14/12 ainda não aparecem no TikTok do Metricool. Tempo médio no Instagram 2,9–10,4 s (~20% do vídeo).",
-   "acao": "No TikTok, games e edição de vídeo puxam mais: testar 1 tema de jogo novo por semana lá. Conferir no app se ESTUDIO e PLACA saíram no TikTok."
+   "titulo": "TikTok parado: PLACA e ESTUDIO já aparecem, com 10 e 2 views",
+   "evidencia": "15 vídeos, mediana 8 views (contra 143 no Instagram); CLIPE (GTA 6) 90 e EDITAR 39 são os únicos acima de 25; PLACA 14/12 10, ESTUDIO 2, SEGUNDA 3. Nenhum comentário ou envio em 15 vídeos.",
+   "acao": "No TikTok, jogo e edição de vídeo puxam mais (CLIPE 90, EDITAR 39): testar 1 tema de jogo novo por semana lá, com gancho de jogo no 1º quadro."
   }
  ],
  "semanas": [
