@@ -1,19 +1,19 @@
 {
- "gerado_em": "2026-12-14 19:38",
- "leitura": "metricool_2026-12-14.json",
- "lido_em": "2026-12-14 19:38",
+ "gerado_em": "2026-12-15 07:38",
+ "leitura": "metricool_2026-12-15.json",
+ "lido_em": "2026-12-15 07:40",
  "periodo": [
-  "2026-11-30",
-  "2026-12-14"
+  "2026-12-01",
+  "2026-12-15"
  ],
  "totais": {
-  "reels_medidos": 13,
-  "views_ig": 2509,
-  "alcance_ig": 2003,
-  "salvamentos": 50,
-  "envios": 19,
-  "comentarios": 29,
-  "mediana_views_ig": 141,
+  "reels_medidos": 15,
+  "views_ig": 2975,
+  "alcance_ig": 2455,
+  "salvamentos": 60,
+  "envios": 23,
+  "comentarios": 34,
+  "mediana_views_ig": 143,
   "views_tiktok_video": 227,
   "mediana_tiktok_video": 8,
   "mediana_tiktok_fotos": null
@@ -41,31 +41,7 @@
    "enviar_pct": 1.4,
    "comentar_pct": 0.9,
    "tiktok_views": 22,
-   "vs_mediana": 5.2
-  },
-  {
-   "pasta": "2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android",
-   "titulo": "5 projetos grátis pro Android",
-   "url": "https://www.instagram.com/reel/Dg2Qtvqy_3o/",
-   "quando": "2026-12-12 09:06",
-   "faixa": "manhã (6–11h)",
-   "categoria": "novidade",
-   "formato": "contagem (formato 3)",
-   "views": 386,
-   "alcance": 314,
-   "curtidas": 6,
-   "comentarios": 3,
-   "salvamentos": 8,
-   "envios": 3,
-   "tempo_medio_s": 8.095,
-   "duracao_s": 34.0,
-   "assistido_pct": 23.8,
-   "passou_3s_pct": 43.7,
-   "salvar_pct": 2.5,
-   "enviar_pct": 1.0,
-   "comentar_pct": 1.0,
-   "tiktok_views": 8,
-   "vs_mediana": 2.7
+   "vs_mediana": 5.1
   },
   {
    "pasta": "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade",
@@ -75,21 +51,45 @@
    "faixa": "manhã (6–11h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 282,
-   "alcance": 227,
-   "curtidas": 5,
+   "views": 389,
+   "alcance": 336,
+   "curtidas": 9,
+   "comentarios": 6,
+   "salvamentos": 12,
+   "envios": 5,
+   "tempo_medio_s": 8.933,
+   "duracao_s": 33.9,
+   "assistido_pct": 26.4,
+   "passou_3s_pct": 43.1,
+   "salvar_pct": 3.6,
+   "enviar_pct": 1.5,
+   "comentar_pct": 1.8,
+   "tiktok_views": 9,
+   "vs_mediana": 2.7
+  },
+  {
+   "pasta": "2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android",
+   "titulo": "5 projetos grátis pro Android",
+   "url": "https://www.instagram.com/reel/Dg2Qtvqy_3o/",
+   "quando": "2026-12-12 09:06",
+   "faixa": "manhã (6–11h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 388,
+   "alcance": 316,
+   "curtidas": 7,
    "comentarios": 3,
    "salvamentos": 8,
-   "envios": 4,
-   "tempo_medio_s": 8.86,
-   "duracao_s": 33.9,
-   "assistido_pct": 26.1,
-   "passou_3s_pct": 43.9,
-   "salvar_pct": 3.5,
-   "enviar_pct": 1.8,
-   "comentar_pct": 1.3,
-   "tiktok_views": 9,
-   "vs_mediana": 2.0
+   "envios": 3,
+   "tempo_medio_s": 8.039,
+   "duracao_s": 34.0,
+   "assistido_pct": 23.6,
+   "passou_3s_pct": 43.7,
+   "salvar_pct": 2.5,
+   "enviar_pct": 0.9,
+   "comentar_pct": 0.9,
+   "tiktok_views": 8,
+   "vs_mediana": 2.7
   },
   {
    "pasta": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google",
@@ -99,21 +99,45 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 198,
-   "alcance": 150,
+   "views": 199,
+   "alcance": 151,
    "curtidas": 8,
    "comentarios": 3,
    "salvamentos": 4,
    "envios": 2,
-   "tempo_medio_s": 7.293,
+   "tempo_medio_s": 7.262,
    "duracao_s": 33.4,
-   "assistido_pct": 21.8,
-   "passou_3s_pct": 44.7,
-   "salvar_pct": 2.7,
+   "assistido_pct": 21.7,
+   "passou_3s_pct": 44.4,
+   "salvar_pct": 2.6,
    "enviar_pct": 1.3,
    "comentar_pct": 2.0,
    "tiktok_views": 8,
    "vs_mediana": 1.4
+  },
+  {
+   "pasta": "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia",
+   "titulo": "5 projetos grátis de IA na placa Nvidia",
+   "url": "https://www.instagram.com/reel/Dg8h_XFRa7l/",
+   "quando": "2026-12-14 19:31",
+   "faixa": "noite (18h+)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 152,
+   "alcance": 130,
+   "curtidas": 4,
+   "comentarios": 1,
+   "salvamentos": 3,
+   "envios": 3,
+   "tempo_medio_s": 6.783,
+   "duracao_s": 33.1,
+   "assistido_pct": 20.5,
+   "passou_3s_pct": 45.9,
+   "salvar_pct": 2.3,
+   "enviar_pct": 2.3,
+   "comentar_pct": 0.8,
+   "tiktok_views": null,
+   "vs_mediana": 1.1
   },
   {
    "pasta": "2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github",
@@ -147,16 +171,16 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 143,
-   "alcance": 103,
+   "views": 144,
+   "alcance": 104,
    "curtidas": 2,
    "comentarios": 3,
    "salvamentos": 1,
    "envios": 0,
-   "tempo_medio_s": 6.557,
+   "tempo_medio_s": 6.548,
    "duracao_s": 32.7,
-   "assistido_pct": 20.1,
-   "passou_3s_pct": 27.0,
+   "assistido_pct": 20.0,
+   "passou_3s_pct": 27.6,
    "salvar_pct": 1.0,
    "enviar_pct": 0.0,
    "comentar_pct": 2.9,
@@ -171,19 +195,19 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 141,
-   "alcance": 122,
-   "curtidas": 6,
+   "views": 143,
+   "alcance": 124,
+   "curtidas": 7,
    "comentarios": 3,
    "salvamentos": 3,
    "envios": 0,
-   "tempo_medio_s": 6.741,
+   "tempo_medio_s": 6.687,
    "duracao_s": 32.8,
-   "assistido_pct": 20.6,
-   "passou_3s_pct": 43.2,
-   "salvar_pct": 2.5,
+   "assistido_pct": 20.4,
+   "passou_3s_pct": 42.5,
+   "salvar_pct": 2.4,
    "enviar_pct": 0.0,
-   "comentar_pct": 2.5,
+   "comentar_pct": 2.4,
    "tiktok_views": 14,
    "vs_mediana": 1.0
   },
@@ -195,20 +219,44 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 130,
-   "alcance": 96,
+   "views": 137,
+   "alcance": 120,
    "curtidas": 2,
    "comentarios": 3,
    "salvamentos": 3,
    "envios": 1,
-   "tempo_medio_s": 4.776,
+   "tempo_medio_s": 4.97,
    "duracao_s": 33.8,
-   "assistido_pct": 14.1,
-   "passou_3s_pct": 43.7,
-   "salvar_pct": 3.1,
-   "enviar_pct": 1.0,
-   "comentar_pct": 3.1,
+   "assistido_pct": 14.7,
+   "passou_3s_pct": 30.2,
+   "salvar_pct": 2.5,
+   "enviar_pct": 0.8,
+   "comentar_pct": 2.5,
    "tiktok_views": 1,
+   "vs_mediana": 1.0
+  },
+  {
+   "pasta": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido",
+   "titulo": "5 grátis pra começar a segunda",
+   "url": "https://www.instagram.com/reel/Dg7F9J7sZn3/",
+   "quando": "2026-12-14 06:08",
+   "faixa": "manhã (6–11h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 131,
+   "alcance": 118,
+   "curtidas": 3,
+   "comentarios": 1,
+   "salvamentos": 1,
+   "envios": 0,
+   "tempo_medio_s": 7.634,
+   "duracao_s": 33.9,
+   "assistido_pct": 22.5,
+   "passou_3s_pct": 48.8,
+   "salvar_pct": 0.8,
+   "enviar_pct": 0.0,
+   "comentar_pct": 0.8,
+   "tiktok_views": 3,
    "vs_mediana": 0.9
   },
   {
@@ -219,21 +267,21 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 113,
-   "alcance": 86,
+   "views": 130,
+   "alcance": 112,
    "curtidas": 0,
    "comentarios": 1,
    "salvamentos": 0,
    "envios": 0,
-   "tempo_medio_s": 4.232,
+   "tempo_medio_s": 3.923,
    "duracao_s": 30.8,
-   "assistido_pct": 13.7,
-   "passou_3s_pct": 37.1,
+   "assistido_pct": 12.7,
+   "passou_3s_pct": 28.1,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
-   "comentar_pct": 1.2,
+   "comentar_pct": 0.9,
    "tiktok_views": 90,
-   "vs_mediana": 0.8
+   "vs_mediana": 0.9
   },
   {
    "pasta": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github",
@@ -257,7 +305,7 @@
    "enviar_pct": 0.0,
    "comentar_pct": 1.2,
    "tiktok_views": 39,
-   "vs_mediana": 0.8
+   "vs_mediana": 0.7
   },
   {
    "pasta": "2026-11-23-5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia",
@@ -284,6 +332,30 @@
    "vs_mediana": 0.7
   },
   {
+   "pasta": "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta",
+   "titulo": "Estúdio de voz grátis no PC",
+   "url": "https://www.instagram.com/reel/Dg7vNPTqw3y/",
+   "quando": "2026-12-14 12:10",
+   "faixa": "tarde (12–17h)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 46,
+   "alcance": 39,
+   "curtidas": 2,
+   "comentarios": 1,
+   "salvamentos": 2,
+   "envios": 0,
+   "tempo_medio_s": 6.881,
+   "duracao_s": 32.7,
+   "assistido_pct": 21.0,
+   "passou_3s_pct": 35.9,
+   "salvar_pct": 5.1,
+   "enviar_pct": 0.0,
+   "comentar_pct": 2.6,
+   "tiktok_views": null,
+   "vs_mediana": 0.3
+  },
+  {
    "pasta": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-em-alta-no-github-cardapio",
    "titulo": "4 grátis e um assistente de cardápio",
    "url": "https://www.instagram.com/reel/Dg0zmu9tWYV/",
@@ -306,79 +378,55 @@
    "comentar_pct": 3.6,
    "tiktok_views": 1,
    "vs_mediana": 0.2
-  },
-  {
-   "pasta": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido",
-   "titulo": "5 grátis pra começar a segunda",
-   "url": "https://www.instagram.com/reel/Dg7F9J7sZn3/",
-   "quando": "2026-12-14 06:08",
-   "faixa": "manhã (6–11h)",
-   "categoria": "novidade",
-   "formato": "contagem (formato 3)",
-   "views": 0,
-   "alcance": 0,
-   "curtidas": 0,
-   "comentarios": 1,
-   "salvamentos": 0,
-   "envios": 0,
-   "tempo_medio_s": 0.0,
-   "duracao_s": 33.9,
-   "assistido_pct": 0.0,
-   "passou_3s_pct": null,
-   "salvar_pct": null,
-   "enviar_pct": null,
-   "comentar_pct": null,
-   "tiktok_views": 3,
-   "vs_mediana": 0.0
   }
  ],
  "por_formato": [
   {
    "nome": "contagem (formato 3)",
-   "n": 13,
-   "mediana_views": 141,
-   "salvar_pct": 2.45,
-   "passou_3s_pct": 43.45
+   "n": 15,
+   "mediana_views": 143,
+   "salvar_pct": 2.4,
+   "passou_3s_pct": 42.5
   }
  ],
  "por_categoria": [
   {
    "nome": "novidade",
-   "n": 13,
-   "mediana_views": 141,
-   "salvar_pct": 2.45,
-   "passou_3s_pct": 43.45
+   "n": 15,
+   "mediana_views": 143,
+   "salvar_pct": 2.4,
+   "passou_3s_pct": 42.5
   }
  ],
  "por_faixa": [
   {
    "nome": "manhã (6–11h)",
    "n": 5,
-   "mediana_views": 282,
-   "salvar_pct": 2.95,
-   "passou_3s_pct": 43.8
-  },
-  {
-   "nome": "tarde (12–17h)",
-   "n": 4,
-   "mediana_views": 136,
-   "salvar_pct": 2.6,
-   "passou_3s_pct": 43.45
+   "mediana_views": 388,
+   "salvar_pct": 2.5,
+   "passou_3s_pct": 43.7
   },
   {
    "nome": "noite (18h+)",
-   "n": 4,
-   "mediana_views": 128,
-   "salvar_pct": 0.4,
-   "passou_3s_pct": 36.3
+   "n": 5,
+   "mediana_views": 144,
+   "salvar_pct": 0.8,
+   "passou_3s_pct": 35.5
+  },
+  {
+   "nome": "tarde (12–17h)",
+   "n": 5,
+   "mediana_views": 137,
+   "salvar_pct": 2.5,
+   "passou_3s_pct": 35.9
   }
  ],
  "insights_auto": [
-  "Melhor Reel: 5 programas pro Windows limpo com 734 views (5,2× a mediana); salvamento 3,4% e envio 1,4% do alcance.",
-  "Gancho: só 43,45% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
-  "Retenção: quem fica assiste em média 17% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
-  "O público salva (2,45% do alcance) mais do que comenta (1,25%). Conteúdo útil funciona; o comentário ainda é o ponto fraco.",
-  "TikTok travado: mediana de 8 views por vídeo contra 141 no Instagram."
+  "Melhor Reel: 5 programas pro Windows limpo com 734 views (5,1× a mediana); salvamento 3,4% e envio 1,4% do alcance.",
+  "Gancho: só 42,5% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
+  "Retenção: quem fica assiste em média 20% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
+  "O público salva (2,4% do alcance) mais do que comenta (1,2%). Conteúdo útil funciona; o comentário ainda é o ponto fraco.",
+  "TikTok travado: mediana de 8 views por vídeo contra 143 no Instagram."
  ],
  "semana_x_semana": {
   "semanas": [
@@ -405,7 +453,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 38.7,
+    "idade_mediana_dias": 39.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -457,7 +505,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 34.4,
+    "idade_mediana_dias": 34.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -513,7 +561,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 26.8,
+    "idade_mediana_dias": 27.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -544,42 +592,42 @@
     "de": "08/12",
     "ate": "14/12",
     "ate_nominal": "14/12",
-    "completa": false,
+    "completa": true,
     "dias": 7,
-    "reels": 13,
-    "reels_por_dia": 1.9,
-    "views": 2509,
-    "views_por_dia": 358,
-    "mediana_views": 141,
-    "media_views": 193,
+    "reels": 15,
+    "reels_por_dia": 2.1,
+    "views": 2975,
+    "views_por_dia": 425,
+    "mediana_views": 143,
+    "media_views": 198,
     "acima_1000": 0,
-    "alcance": 2003,
-    "salvamentos": 50,
-    "envios": 19,
-    "comentarios": 29,
-    "salvar_pct": 2.5,
+    "alcance": 2455,
+    "salvamentos": 60,
+    "envios": 23,
+    "comentarios": 34,
+    "salvar_pct": 2.4,
     "enviar_pct": 0.9,
     "comentar_pct": 1.4,
-    "passou_3s_pct": 43.45,
-    "idade_mediana_dias": 2.4,
+    "passou_3s_pct": 42.5,
+    "idade_mediana_dias": 2.8,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
       "views": 734
      },
      {
-      "titulo": "5 projetos grátis pro Android",
-      "views": 386
+      "titulo": "5 grátis pro computador",
+      "views": 389
      },
      {
-      "titulo": "5 grátis pro computador",
-      "views": 282
+      "titulo": "5 projetos grátis pro Android",
+      "views": 388
      }
     ],
     "por_categoria": {
      "novidade": {
-      "n": 13,
-      "mediana_views": 141
+      "n": 15,
+      "mediana_views": 143
      }
     },
     "tiktok_videos": 13,
@@ -687,8 +735,8 @@
    {
     "data": "2026-12-10",
     "reels": 3,
-    "views": 1080,
-    "mediana": 198
+    "views": 1081,
+    "mediana": 199
    },
    {
     "data": "2026-12-11",
@@ -699,20 +747,20 @@
    {
     "data": "2026-12-12",
     "reels": 3,
-    "views": 670,
-    "mediana": 143
+    "views": 675,
+    "mediana": 144
    },
    {
     "data": "2026-12-13",
     "reels": 3,
-    "views": 525,
-    "mediana": 130
+    "views": 656,
+    "mediana": 137
    },
    {
     "data": "2026-12-14",
-    "reels": 1,
-    "views": 0,
-    "mediana": 0
+    "reels": 3,
+    "views": 329,
+    "mediana": 131
    }
   ]
  },

@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-14 19:45",
- "leitura": "metricool_2026-12-14.json",
- "resumo": "Os números do Instagram não mudaram nada desde a leitura das 07:45 (os 13 Reels idênticos, SEGUNDA ainda com 0 views 13 h depois de publicado): o Metricool não atualizou o Instagram hoje, então as conclusões de tema, gancho e horário seguem as da manhã. O que mudou foi o TikTok: entraram 4 vídeos e CLIPE (GTA 6) fez 90 views, o melhor da quinzena lá, contra mediana de 8.",
+ "em": "2026-12-15 07:45",
+ "leitura": "metricool_2026-12-15.json",
+ "resumo": "O Instagram voltou a atualizar: 15 Reels de dezembro, mediana 143 views, e COMPUTADOR subiu de 282 para 389 (12 salvos), empatando com ANDROID como 2º melhor atrás de WINDOWS 734. SEGUNDA, que repetiu programas do DEVIA, teve o melhor gancho do mês (48,8% nos 3 s) mas parou em 131 views e 1 salvo: 5ª prova de que tema repetido não rende.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Tema repetido não rende (4 provas)",
-   "evidencia": "CLIPE (GTA 6 de novo, 3 dias depois do GTA 148) fez 113 views e 0 salvos, 37,1% nos 3 s; antes DEVIA 143, SKILLS 95, EDITAR 107. Temas novos de dezembro: WINDOWS 734, ANDROID 386, COMPUTADOR 282, GOOGLE 198.",
-   "acao": "Nenhum tema, jogo ou marca repetido em 14 dias, nem com outro título. SEGUNDA (repete PowerToys/Flow Launcher/Files do DEVIA) ainda sem dado no Instagram; reler amanhã como teste de repetição."
+   "titulo": "Tema repetido não rende (5 provas)",
+   "evidencia": "SEGUNDA (PowerToys/Flow Launcher/Files de novo, 2 dias depois do DEVIA) 131 views e 1 salvo, mesmo com 48,8% nos 3 s; antes CLIPE 130 (0 salvos), DEVIA 144, EDITAR 107, SKILLS 95. Temas novos: WINDOWS 734, COMPUTADOR 389, ANDROID 388, GOOGLE 199.",
+   "acao": "Nenhum programa, tema, jogo ou marca repetido em 14 dias, nem com outro título. PLACA de 14/12 (Ollama/llama.cpp repetidos do PLACA de 12/12) já tem 152 em ~9 h: reler amanhã antes de concluir."
   },
   {
    "tipo": "fazer_mais",
    "titulo": "Marca grande ou objeto de casa + incômodo concreto",
-   "evidencia": "WINDOWS (propaganda no Windows) 734, 20 salvos/8 envios; ANDROID (YouTube sem anúncio) subiu de 279 para 386; COMPUTADOR (\"Você ainda paga por programa?\", Notion grátis) 282 em ~19 h, 8 salvos/4 envios.",
-   "acao": "Na próxima rodada: tema novo com marca grande (Microsoft, Google, YouTube, Notion) e um incômodo do dia a dia na 1ª frase (propaganda, mensalidade, anúncio)."
+   "evidencia": "WINDOWS (propaganda no Windows) 734, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 282 → 389, 12 salvos/5 envios/6 comentários; ANDROID (YouTube sem anúncio) 388. ESTUDIO (\"Você paga locutor?\", dor de nicho) só 46 em ~19 h, 35,9% nos 3 s.",
+   "acao": "Próxima rodada: 1ª frase com incômodo que todo mundo tem (propaganda, mensalidade, anúncio, programa pago), não dor de nicho como locutor; marca grande no 1º quadro."
   },
   {
    "tipo": "testar",
-   "titulo": "Manhã (06h–09h) parece render mais",
-   "evidencia": "Reels das 06h–09h: WINDOWS 734, ANDROID 386, COMPUTADOR 282, SKILLS 95 (mediana 334). 12h–13h: GOOGLE 198, PLACA 141, KIT 130, EDITAR 107 (mediana ~136). 19h: GTA 148, DEVIA 143, CLIPE 113, KIT 32 (mediana ~128). Só 4 na manhã e com temas melhores: ainda não é firme.",
-   "acao": "Na próxima rodada, pôr o tema mais forte do dia no horário das 06h–09h e o mais fraco à noite; confirmar com mais 1 semana antes de mudar a grade."
+   "titulo": "Manhã (06h–09h) segue na frente",
+   "evidencia": "5 Reels das 06h–09h: mediana 388 views (WINDOWS 734, COMPUTADOR 389, ANDROID 388, SEGUNDA 131, SKILLS 95) contra 137 à tarde (5) e 144 à noite (5). Os 2 fracos da manhã são temas repetidos; ainda há mistura de tema e horário.",
+   "acao": "Pôr sempre o tema mais forte do dia às 06h–09h e o mais fraco à noite; mais 1 semana para separar horário de tema antes de mudar a grade."
   },
   {
    "tipo": "corrigir",
-   "titulo": "Gancho sem conflito segue derrubando os 3 s",
-   "evidencia": "Passa dos 3 s: EDITAR 20,4%, DEVIA 27,0%, SKILLS 28,9%, CLIPE 37,1% contra 43,2–45,4% de quem abre com pergunta/conflito (GTA, GOOGLE, WINDOWS, ANDROID, COMPUTADOR, PLACA). Mediana dos 12: 43,45%.",
-   "acao": "1ª frase com conflito ou pergunta de incômodo + marca no 1º quadro; nada de abrir com elogio genérico nem com data (\"GTA 6 saiu em 19/11…\")."
+   "titulo": "Gancho: % dos 3 s cai quando o vídeo amadurece",
+   "evidencia": "Em 1 dia, CLIPE caiu de 37,1% para 28,1% e KIT contas de 43,7% para 30,2% nos 3 s. Mediana do mês 42,5%. Melhores agora: SEGUNDA 48,8%, PLACA 45,9%, GTA 45,4% (todos abrem com pergunta); piores EDITAR 20,4%, DEVIA 27,6%, CLIPE 28,1%.",
+   "acao": "Abrir sempre com pergunta de incômodo (\"Você perde tempo toda segunda?\", \"Você paga mensalidade de IA?\"); nunca com data ou elogio. Julgar gancho só depois de 24 h."
   },
   {
    "tipo": "testar",
-   "titulo": "Kit: o de contas foi bem melhor que o de cardápio",
-   "evidencia": "KIT contas (13/12, \"Você esquece conta vencendo?\") 130 views, 43,7% nos 3 s, 3 salvos; KIT cardápio (11/12) 32 views, 35,5%. Os dois ainda abaixo da mediana de 141.",
-   "acao": "Kit só com dor de dinheiro/obrigação (conta, boleto, prazo), nunca cardápio; no máximo 1 por semana até passar da mediana."
+   "titulo": "Kit: contas melhor que cardápio, mas fraco",
+   "evidencia": "KIT contas (13/12) 137 views, 3 salvos, 3 comentários; KIT cardápio (11/12) 32 views. Os dois abaixo da mediana de 143.",
+   "acao": "Kit só com dor de dinheiro/obrigação (conta, boleto, prazo), no máximo 1 por semana e nunca no horário da manhã."
   },
   {
    "tipo": "alerta",
-   "titulo": "Instagram sem atualizar; TikTok: GTA foi o melhor",
-   "evidencia": "Instagram: 13 Reels com os mesmos números da leitura das 07:45; SEGUNDA (06:08) com 0 views e 0 alcance. TikTok: 13 vídeos, mediana 8 views; CLIPE (GTA 6) 90, EDITAR 39, SKILLS 26, WINDOWS 22; SEGUNDA 3, KIT contas 1, DEVIA 1. Tempo médio no Instagram segue 2,9–10,4 s (~17% do vídeo).",
-   "acao": "Conferir no app do Instagram se SEGUNDA está mesmo parado em 0 (pode ser só o Metricool travado). No TikTok, games/edição de vídeo puxam mais: testar 1 tema de jogo por semana lá; nº 5 com nome e benefício em até 6 s."
+   "titulo": "TikTok parado; leitura não trouxe vídeo novo lá",
+   "evidencia": "13 vídeos, mediana 8 views (contra 143 no Instagram); CLIPE (GTA 6) 90 segue o único acima de 40; SEGUNDA 3. ESTUDIO e PLACA de 14/12 ainda não aparecem no TikTok do Metricool. Tempo médio no Instagram 2,9–10,4 s (~20% do vídeo).",
+   "acao": "No TikTok, games e edição de vídeo puxam mais: testar 1 tema de jogo novo por semana lá. Conferir no app se ESTUDIO e PLACA saíram no TikTok."
   }
  ],
  "semanas": [
