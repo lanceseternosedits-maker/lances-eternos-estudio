@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-16 07:45",
+ "em": "2026-12-16 19:38",
  "leitura": "metricool_2026-12-16.json",
- "resumo": "O Instagram voltou a atualizar: PLACA de 14/12 dobrou (152 → 306 views, 6 salvos, 5 envios) e virou o 4º melhor de dezembro, enquanto o resto ficou parado (mediana 143). Faz quase 2 dias sem Reel novo (último em 14/12 19h31, nada em 15/12 nem no horário das 06h de hoje) e o TikTok segue travado em 1–14 views.",
+ "resumo": "Nada mudou desde a leitura das 07:45: os 15 Reels de 10–14/12 têm exatamente os mesmos números (WINDOWS 734, COMPUTADOR 389, ANDROID 388, PLACA 306; mediana 143) e não há Reel novo há ~48 h, nem agendamento depois de 14/12 19h30. Sem post novo não há dado novo: as conclusões da manhã seguem valendo e o gargalo agora é a fila de publicação.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~36 h",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; nenhum em 15/12 e nenhum no horário das 06h de 16/12. Os 15 Reels do período são de 10 a 14/12.",
-   "acao": "Conferir a fila de publicação/agendamento antes da próxima rodada: sem post novo a conta perde o ritmo de 4 Reels por dia."
+   "titulo": "Sem Reel novo há ~48 h e fila vazia",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; nada em 15/12 nem em 16/12 (06h, 12h e 19h30 vazios). Em painel/publicacoes.json o último agendamento é 14/12 19h45 (story). Os números do Instagram não se mexeram entre 07:45 e 19:38.",
+   "acao": "Antes da próxima rodada, encher a fila: as rodadas de 14/12 deixaram 14 vagas livres (0 roteiros no corte de 56%). Sem post a conta esfria e o analista não tem o que medir."
   },
   {
    "tipo": "fazer_mais",
@@ -37,8 +37,8 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90 views; só CLIPE passou de 40) contra 143 no Instagram; 1 curtida no total.",
-   "acao": "Sem mudança desde ontem: segue o diagnóstico anterior (conta não distribui). Não gastar roteiro exclusivo para o TikTok até destravar."
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 143 no Instagram; 2 curtidas no total. Desde a manhã só PLACA 14/12 andou (10 → 12 views).",
+   "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
   }
  ],
  "semanas": [
