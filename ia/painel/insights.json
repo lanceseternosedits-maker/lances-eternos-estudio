@@ -1,52 +1,53 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-15 19:45",
- "leitura": "metricool_2026-12-15.json",
- "resumo": "Nada mudou no Instagram desde a leitura das 07:40: os 15 Reels de dezembro têm exatamente os mesmos números (mediana 143; WINDOWS 734, COMPUTADOR 389, ANDROID 388), sinal de que o Metricool não atualizou o Instagram hoje, e nenhum Reel saiu em 15/12. A única novidade é o TikTok, onde PLACA (14/12) e ESTUDIO apareceram com 10 e 2 views; as conclusões da manhã seguem valendo.",
+ "em": "2026-12-16 07:45",
+ "leitura": "metricool_2026-12-16.json",
+ "resumo": "O Instagram voltou a atualizar: PLACA de 14/12 dobrou (152 → 306 views, 6 salvos, 5 envios) e virou o 4º melhor de dezembro, enquanto o resto ficou parado (mediana 143). Faz quase 2 dias sem Reel novo (último em 14/12 19h31, nada em 15/12 nem no horário das 06h de hoje) e o TikTok segue travado em 1–14 views.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Tema repetido não rende (5 provas)",
-   "evidencia": "SEGUNDA (PowerToys/Flow Launcher/Files de novo, 2 dias depois do DEVIA) 131 views e 1 salvo, mesmo com 48,8% nos 3 s; antes CLIPE 130 (0 salvos), DEVIA 144, EDITAR 107, SKILLS 95. Temas novos: WINDOWS 734, COMPUTADOR 389, ANDROID 388, GOOGLE 199.",
-   "acao": "Nenhum programa, tema, jogo ou marca repetido em 14 dias, nem com outro título. PLACA de 14/12 (Ollama/llama.cpp repetidos do PLACA de 12/12) segue em 152 e 3 salvos, mas o Instagram não atualizou desde 07:40: confirmar na próxima leitura."
+   "titulo": "Sem Reel novo há ~36 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; nenhum em 15/12 e nenhum no horário das 06h de 16/12. Os 15 Reels do período são de 10 a 14/12.",
+   "acao": "Conferir a fila de publicação/agendamento antes da próxima rodada: sem post novo a conta perde o ritmo de 4 Reels por dia."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Marca grande ou objeto de casa + incômodo concreto",
-   "evidencia": "WINDOWS (propaganda no Windows) 734, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 282 → 389, 12 salvos/5 envios/6 comentários; ANDROID (YouTube sem anúncio) 388. ESTUDIO (\"Você paga locutor?\", dor de nicho) só 46 em ~19 h, 35,9% nos 3 s.",
-   "acao": "Próxima rodada: 1ª frase com incômodo que todo mundo tem (propaganda, mensalidade, anúncio, programa pago), não dor de nicho como locutor; marca grande no 1º quadro."
+   "titulo": "Dor de massa + marca grande no gancho",
+   "evidencia": "WINDOWS (propaganda no Windows) 734 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 389, 12 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 306, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 65, SKILLS 95.",
+   "acao": "1ª frase com incômodo que todo mundo tem (mensalidade, propaganda, programa pago) e marca grande no 1º quadro; evitar dor de nicho."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "Repetição: PLACA relativiza, mas a regra fica",
+   "evidencia": "PLACA 14/12 repetiu Ollama/llama.cpp do PLACA de 12/12 e mesmo assim fez 306 (o de 12/12 fez 143). Já SEGUNDA (programas do DEVIA) 132 e 1 salvo, CLIPE 130 e 0 salvos, EDITAR 108.",
+   "acao": "Manter: nada de programa repetido em 14 dias. Exceção possível a testar: mesmo tema com gancho bem melhor (PLACA ganhou pelo gancho \"mensalidade\")."
   },
   {
    "tipo": "testar",
    "titulo": "Manhã (06h–09h) segue na frente",
-   "evidencia": "5 Reels das 06h–09h: mediana 388 views (WINDOWS 734, COMPUTADOR 389, ANDROID 388, SEGUNDA 131, SKILLS 95) contra 137 à tarde (5) e 144 à noite (5). Os 2 fracos da manhã são temas repetidos; ainda há mistura de tema e horário.",
-   "acao": "Pôr sempre o tema mais forte do dia às 06h–09h e o mais fraco à noite; mais 1 semana para separar horário de tema antes de mudar a grade."
+   "evidencia": "Mediana de views por faixa: manhã 388 (WINDOWS 734, COMPUTADOR 389, ANDROID 388, SEGUNDA 132, SKILLS 95), tarde 139 (GOOGLE 199, PLACA 143, KIT 139, EDITAR 108, ESTUDIO 65), noite 144 (PLACA 306, GTA 148, DEVIA 144, CLIPE 130, KIT 32).",
+   "acao": "Tema mais forte do dia às 06h–09h; ainda há mistura de tema e horário, então mais 1 semana antes de mudar a grade."
   },
   {
    "tipo": "corrigir",
-   "titulo": "Gancho: % dos 3 s cai quando o vídeo amadurece",
-   "evidencia": "Em 1 dia, CLIPE caiu de 37,1% para 28,1% e KIT contas de 43,7% para 30,2% nos 3 s. Mediana do mês 42,5%. Melhores agora: SEGUNDA 48,8%, PLACA 45,9%, GTA 45,4% (todos abrem com pergunta); piores EDITAR 20,4%, DEVIA 27,6%, CLIPE 28,1%.",
-   "acao": "Abrir sempre com pergunta de incômodo (\"Você perde tempo toda segunda?\", \"Você paga mensalidade de IA?\"); nunca com data ou elogio. Julgar gancho só depois de 24 h."
+   "titulo": "Gancho e retenção ainda baixos",
+   "evidencia": "Mediana de 42,5% passa dos 3 s; piores: EDITAR 21,3%, DEVIA 27,6%, CLIPE 28,1%, SKILLS 28,9%. Quem fica vê ~20% do vídeo; os 3 melhores têm tempo médio de 8,9 a 10,4 s contra 2,9–3,9 s dos piores.",
+   "acao": "Mostrar o resultado (Windows limpo, YouTube sem anúncio) no 1º segundo e trazer o item nº 1 mais cedo; CTA na nº 3."
   },
   {
    "tipo": "alerta",
-   "titulo": "Feed parado: nenhum Reel em 15/12 e nada agendado para 16/12",
-   "evidencia": "Último Reel no ar: PLACA, 14/12 19:31. A rodada de 14/12 deixou as 14 vagas de 15 a 18/12 livres (0 de 70 candidatos passaram no corte de 56%). Em novembro, 20–26/11 sem post não derrubou nem levantou o platô de ~300 views.",
-   "acao": "Na próxima rodada de roteiros, preencher ao menos a vaga das 06h de cada dia com tema novo de marca grande + incômodo (o tipo que fez WINDOWS 734, COMPUTADOR 389, ANDROID 388), mesmo que o corte de 56% precise de revisão pelo Vitor."
-  },
-  {
-   "tipo": "alerta",
-   "titulo": "TikTok parado: PLACA e ESTUDIO já aparecem, com 10 e 2 views",
-   "evidencia": "15 vídeos, mediana 8 views (contra 143 no Instagram); CLIPE (GTA 6) 90 e EDITAR 39 são os únicos acima de 25; PLACA 14/12 10, ESTUDIO 2, SEGUNDA 3. Nenhum comentário ou envio em 15 vídeos.",
-   "acao": "No TikTok, jogo e edição de vídeo puxam mais (CLIPE 90, EDITAR 39): testar 1 tema de jogo novo por semana lá, com gancho de jogo no 1º quadro."
+   "titulo": "TikTok travado",
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90 views; só CLIPE passou de 40) contra 143 no Instagram; 1 curtida no total.",
+   "acao": "Sem mudança desde ontem: segue o diagnóstico anterior (conta não distribui). Não gastar roteiro exclusivo para o TikTok até destravar."
   }
  ],
  "semanas": [
-  "Comparando 15–19/11 (S3 nov) com 08–11/12 (S2 dez, a volta): 6 Reels em cada.",
-  "Views somadas quase iguais (1.278 → 1.264), mas a mediana caiu de 285 para 117: um Reel (WINDOWS 729) carrega a semana.",
-  "Acima de 1.000 views: 0 nas duas.",
-  "Salvar subiu de 0,7% para 2,5% e enviar de 0,0% para 1,1% (listas úteis voltaram); comentar quase igual (1,3% → 1,2%).",
-  "Gancho piorou: 44,3% → 39,5% passam dos 3 s, puxado pelos 3 de 11/12 (19,7–35%).",
-  "TikTok caiu de mediana 29,5 para 14,5 views."
+  "Comparando 15–19/11 (S3 nov, 6 Reels) com 08–14/12 (S2 dez, 15 Reels, todos postados de 10 a 14/12).",
+  "Views somadas subiram de 1.278 para 3.152 (256 → 450 por dia), mas a mediana caiu de 285 para 143: WINDOWS (734) e 3 Reels perto de 300–390 carregam a semana.",
+  "Acima de 1.000 views: 0 nas duas; em S1 nov eram 7.",
+  "Salvar subiu de 0,7% para 2,5% e enviar de 0,0% para 1,0%; comentar igual (1,3%).",
+  "Gancho quase igual: 44,3% → 42,5% passam dos 3 s.",
+  "TikTok caiu de mediana 29,5 para 8 views (239 views em 15 vídeos).",
+  "S3 dez (15–21/12) ainda sem nenhum Reel publicado."
  ]
 }

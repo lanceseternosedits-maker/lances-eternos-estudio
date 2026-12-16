@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-15 19:39",
- "leitura": "metricool_2026-12-15.json",
- "lido_em": "2026-12-15 19:40",
+ "gerado_em": "2026-12-16 07:38",
+ "leitura": "metricool_2026-12-16.json",
+ "lido_em": "2026-12-16 07:45",
  "periodo": [
-  "2026-12-01",
-  "2026-12-15"
+  "2026-12-02",
+  "2026-12-16"
  ],
  "totais": {
   "reels_medidos": 15,
-  "views_ig": 2975,
-  "alcance_ig": 2455,
-  "salvamentos": 60,
-  "envios": 23,
+  "views_ig": 3152,
+  "alcance_ig": 2604,
+  "salvamentos": 64,
+  "envios": 25,
   "comentarios": 34,
   "mediana_views_ig": 143,
   "views_tiktok_video": 239,
@@ -92,6 +92,30 @@
    "vs_mediana": 2.7
   },
   {
+   "pasta": "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia",
+   "titulo": "5 projetos grátis de IA na placa Nvidia",
+   "url": "https://www.instagram.com/reel/Dg8h_XFRa7l/",
+   "quando": "2026-12-14 19:31",
+   "faixa": "noite (18h+)",
+   "categoria": "novidade",
+   "formato": "contagem (formato 3)",
+   "views": 306,
+   "alcance": 264,
+   "curtidas": 7,
+   "comentarios": 1,
+   "salvamentos": 6,
+   "envios": 5,
+   "tempo_medio_s": 6.999,
+   "duracao_s": 33.1,
+   "assistido_pct": 21.1,
+   "passou_3s_pct": 43.3,
+   "salvar_pct": 2.3,
+   "enviar_pct": 1.9,
+   "comentar_pct": 0.4,
+   "tiktok_views": 10,
+   "vs_mediana": 2.1
+  },
+  {
    "pasta": "2026-11-26-5-projetos-gratis-que-substituem-apps-do-google",
    "titulo": "O que o Google não queria",
    "url": "https://www.instagram.com/reel/DgxcTZKBNTM/",
@@ -114,30 +138,6 @@
    "comentar_pct": 2.0,
    "tiktok_views": 8,
    "vs_mediana": 1.4
-  },
-  {
-   "pasta": "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia",
-   "titulo": "5 projetos grátis de IA na placa Nvidia",
-   "url": "https://www.instagram.com/reel/Dg8h_XFRa7l/",
-   "quando": "2026-12-14 19:31",
-   "faixa": "noite (18h+)",
-   "categoria": "novidade",
-   "formato": "contagem (formato 3)",
-   "views": 152,
-   "alcance": 130,
-   "curtidas": 4,
-   "comentarios": 1,
-   "salvamentos": 3,
-   "envios": 3,
-   "tempo_medio_s": 6.783,
-   "duracao_s": 33.1,
-   "assistido_pct": 20.5,
-   "passou_3s_pct": 45.9,
-   "salvar_pct": 2.3,
-   "enviar_pct": 2.3,
-   "comentar_pct": 0.8,
-   "tiktok_views": 10,
-   "vs_mediana": 1.1
   },
   {
    "pasta": "2026-11-23-editar-video-do-gta-6-sozinho-5-programas-gratis-em-alta-no-github",
@@ -219,16 +219,16 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 137,
+   "views": 139,
    "alcance": 120,
    "curtidas": 2,
    "comentarios": 3,
    "salvamentos": 3,
    "envios": 1,
-   "tempo_medio_s": 4.97,
+   "tempo_medio_s": 4.956,
    "duracao_s": 33.8,
    "assistido_pct": 14.7,
-   "passou_3s_pct": 30.2,
+   "passou_3s_pct": 30.7,
    "salvar_pct": 2.5,
    "enviar_pct": 0.8,
    "comentar_pct": 2.5,
@@ -243,16 +243,16 @@
    "faixa": "manhã (6–11h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 131,
-   "alcance": 118,
+   "views": 132,
+   "alcance": 119,
    "curtidas": 3,
    "comentarios": 1,
    "salvamentos": 1,
    "envios": 0,
-   "tempo_medio_s": 7.634,
+   "tempo_medio_s": 7.64,
    "duracao_s": 33.9,
    "assistido_pct": 22.5,
-   "passou_3s_pct": 48.8,
+   "passou_3s_pct": 49.2,
    "salvar_pct": 0.8,
    "enviar_pct": 0.0,
    "comentar_pct": 0.8,
@@ -291,21 +291,21 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 107,
+   "views": 108,
    "alcance": 84,
    "curtidas": 2,
    "comentarios": 1,
    "salvamentos": 2,
    "envios": 0,
-   "tempo_medio_s": 5.019,
+   "tempo_medio_s": 5.012,
    "duracao_s": 34.0,
-   "assistido_pct": 14.8,
-   "passou_3s_pct": 20.4,
+   "assistido_pct": 14.7,
+   "passou_3s_pct": 21.3,
    "salvar_pct": 2.4,
    "enviar_pct": 0.0,
    "comentar_pct": 1.2,
    "tiktok_views": 39,
-   "vs_mediana": 0.7
+   "vs_mediana": 0.8
   },
   {
    "pasta": "2026-11-23-5-skills-gratis-do-claude-code-que-fazem-trabalho-de-agencia",
@@ -339,21 +339,21 @@
    "faixa": "tarde (12–17h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 46,
-   "alcance": 39,
+   "views": 65,
+   "alcance": 53,
    "curtidas": 2,
    "comentarios": 1,
-   "salvamentos": 2,
+   "salvamentos": 3,
    "envios": 0,
-   "tempo_medio_s": 6.881,
+   "tempo_medio_s": 12.906,
    "duracao_s": 32.7,
-   "assistido_pct": 21.0,
-   "passou_3s_pct": 35.9,
-   "salvar_pct": 5.1,
+   "assistido_pct": 39.5,
+   "passou_3s_pct": 31.5,
+   "salvar_pct": 5.7,
    "enviar_pct": 0.0,
-   "comentar_pct": 2.6,
+   "comentar_pct": 1.9,
    "tiktok_views": 2,
-   "vs_mediana": 0.3
+   "vs_mediana": 0.5
   },
   {
    "pasta": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-em-alta-no-github-cardapio",
@@ -416,9 +416,9 @@
   {
    "nome": "tarde (12–17h)",
    "n": 5,
-   "mediana_views": 137,
+   "mediana_views": 139,
    "salvar_pct": 2.5,
-   "passou_3s_pct": 35.9
+   "passou_3s_pct": 31.5
   }
  ],
  "insights_auto": [
@@ -453,7 +453,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 39.7,
+    "idade_mediana_dias": 40.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -505,7 +505,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 35.4,
+    "idade_mediana_dias": 35.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -561,7 +561,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 27.8,
+    "idade_mediana_dias": 28.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -596,20 +596,20 @@
     "dias": 7,
     "reels": 15,
     "reels_por_dia": 2.1,
-    "views": 2975,
-    "views_por_dia": 425,
+    "views": 3152,
+    "views_por_dia": 450,
     "mediana_views": 143,
-    "media_views": 198,
+    "media_views": 210,
     "acima_1000": 0,
-    "alcance": 2455,
-    "salvamentos": 60,
-    "envios": 23,
+    "alcance": 2604,
+    "salvamentos": 64,
+    "envios": 25,
     "comentarios": 34,
-    "salvar_pct": 2.4,
-    "enviar_pct": 0.9,
-    "comentar_pct": 1.4,
+    "salvar_pct": 2.5,
+    "enviar_pct": 1.0,
+    "comentar_pct": 1.3,
     "passou_3s_pct": 42.5,
-    "idade_mediana_dias": 3.3,
+    "idade_mediana_dias": 3.8,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
@@ -741,7 +741,7 @@
    {
     "data": "2026-12-11",
     "reels": 3,
-    "views": 234,
+    "views": 235,
     "mediana": 95
    },
    {
@@ -753,14 +753,14 @@
    {
     "data": "2026-12-13",
     "reels": 3,
-    "views": 656,
-    "mediana": 137
+    "views": 658,
+    "mediana": 139
    },
    {
     "data": "2026-12-14",
     "reels": 3,
-    "views": 329,
-    "mediana": 131
+    "views": 503,
+    "mediana": 132
    }
   ]
  },
