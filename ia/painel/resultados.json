@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-16 19:38",
- "leitura": "metricool_2026-12-16.json",
- "lido_em": "2026-12-16 19:38",
+ "gerado_em": "2026-12-17 07:39",
+ "leitura": "metricool_2026-12-17.json",
+ "lido_em": "2026-12-17 07:40",
  "periodo": [
-  "2026-12-02",
-  "2026-12-16"
+  "2026-12-03",
+  "2026-12-17"
  ],
  "totais": {
   "reels_medidos": 15,
-  "views_ig": 3152,
-  "alcance_ig": 2604,
+  "views_ig": 3154,
+  "alcance_ig": 2607,
   "salvamentos": 64,
   "envios": 25,
   "comentarios": 34,
@@ -51,16 +51,16 @@
    "faixa": "manhã (6–11h)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 389,
-   "alcance": 336,
+   "views": 390,
+   "alcance": 337,
    "curtidas": 9,
    "comentarios": 6,
    "salvamentos": 12,
    "envios": 5,
-   "tempo_medio_s": 8.933,
+   "tempo_medio_s": 8.909,
    "duracao_s": 33.9,
-   "assistido_pct": 26.4,
-   "passou_3s_pct": 43.1,
+   "assistido_pct": 26.3,
+   "passou_3s_pct": 43.0,
    "salvar_pct": 3.6,
    "enviar_pct": 1.5,
    "comentar_pct": 1.8,
@@ -99,16 +99,16 @@
    "faixa": "noite (18h+)",
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
-   "views": 306,
-   "alcance": 264,
+   "views": 307,
+   "alcance": 265,
    "curtidas": 7,
    "comentarios": 1,
    "salvamentos": 6,
    "envios": 5,
-   "tempo_medio_s": 6.999,
+   "tempo_medio_s": 6.981,
    "duracao_s": 33.1,
    "assistido_pct": 21.1,
-   "passou_3s_pct": 43.3,
+   "passou_3s_pct": 43.2,
    "salvar_pct": 2.3,
    "enviar_pct": 1.9,
    "comentar_pct": 0.4,
@@ -340,7 +340,7 @@
    "categoria": "novidade",
    "formato": "contagem (formato 3)",
    "views": 65,
-   "alcance": 53,
+   "alcance": 54,
    "curtidas": 2,
    "comentarios": 1,
    "salvamentos": 3,
@@ -349,7 +349,7 @@
    "duracao_s": 32.7,
    "assistido_pct": 39.5,
    "passou_3s_pct": 31.5,
-   "salvar_pct": 5.7,
+   "salvar_pct": 5.6,
    "enviar_pct": 0.0,
    "comentar_pct": 1.9,
    "tiktok_views": 2,
@@ -453,7 +453,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 40.7,
+    "idade_mediana_dias": 41.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -505,7 +505,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 36.4,
+    "idade_mediana_dias": 36.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -561,7 +561,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 28.8,
+    "idade_mediana_dias": 29.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -596,12 +596,12 @@
     "dias": 7,
     "reels": 15,
     "reels_por_dia": 2.1,
-    "views": 3152,
-    "views_por_dia": 450,
+    "views": 3154,
+    "views_por_dia": 451,
     "mediana_views": 143,
     "media_views": 210,
     "acima_1000": 0,
-    "alcance": 2604,
+    "alcance": 2607,
     "salvamentos": 64,
     "envios": 25,
     "comentarios": 34,
@@ -609,7 +609,7 @@
     "enviar_pct": 1.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 42.5,
-    "idade_mediana_dias": 4.3,
+    "idade_mediana_dias": 4.8,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
@@ -617,7 +617,7 @@
      },
      {
       "titulo": "5 grátis pro computador",
-      "views": 389
+      "views": 390
      },
      {
       "titulo": "5 projetos grátis pro Android",
@@ -753,13 +753,13 @@
    {
     "data": "2026-12-13",
     "reels": 3,
-    "views": 658,
+    "views": 659,
     "mediana": 139
    },
    {
     "data": "2026-12-14",
     "reels": 3,
-    "views": 503,
+    "views": 504,
     "mediana": 132
    }
   ]
