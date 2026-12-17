@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-20",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "navegador",
+  "anúncio",
+  "senhas",
+  "YouTube",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/darkreader/darkreader",
+  "https://github.com/brave/brave-browser",
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/gorhill/uBlock"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Dark Reader 22.692, Brave 24.507, SponsorBlock 14.367, Bitwarden 14.452, uBlock Origin 70.306; total 146.324.",
+ "cta": "NAVEGADOR",
+ "polemica": true,
+ "candidato": "navegador-c3",
+ "primeiro_comentario": "💬 Comenta NAVEGADOR que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "19:00",
+ "horarios": {
+  "instagram": "2026-12-20 19:00",
+  "tiktok": "2026-12-20 19:00"
+ },
+ "vaga": 6,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 47%, abaixo do corte"
+}

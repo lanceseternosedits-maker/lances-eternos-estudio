@@ -2252,5 +2252,176 @@
    "10/12 15:11": 8,
    "10/12 09:07": 22
   }
+ },
+ "leitura_api_2026_12_17": {
+  "periodo": "03/12–17/12 (Instagram até 14/12 22:31; nada publicado em 15–16/12)",
+  "instagram_reels": {
+   "PLACA2": {
+    "quando": "2026-12-14 22:31",
+    "views": 306,
+    "alcance": 264,
+    "curtidas": 7,
+    "comentarios": 1,
+    "salvos": 6,
+    "envios": 5,
+    "tempo_medio_s": 7.0,
+    "pct_3s": 43.3
+   },
+   "ESTUDIO": {
+    "quando": "2026-12-14 15:10",
+    "views": 65,
+    "alcance": 53,
+    "curtidas": 2,
+    "comentarios": 1,
+    "salvos": 3,
+    "envios": 0,
+    "tempo_medio_s": 12.9,
+    "pct_3s": 31.5
+   },
+   "SEGUNDA": {
+    "quando": "2026-12-14 09:08",
+    "views": 132,
+    "alcance": 119,
+    "curtidas": 3,
+    "comentarios": 1,
+    "salvos": 1,
+    "envios": 0,
+    "tempo_medio_s": 7.6,
+    "pct_3s": 49.2
+   },
+   "CLIPE": {
+    "quando": "2026-12-13 22:03",
+    "views": 130,
+    "alcance": 112,
+    "curtidas": 0,
+    "comentarios": 1,
+    "salvos": 0,
+    "envios": 0,
+    "tempo_medio_s": 3.9,
+    "pct_3s": 28.1
+   },
+   "KIT2": {
+    "quando": "2026-12-13 16:06",
+    "views": 139,
+    "alcance": 120,
+    "curtidas": 2,
+    "comentarios": 3,
+    "salvos": 3,
+    "envios": 1,
+    "tempo_medio_s": 5.0,
+    "pct_3s": 30.7
+   },
+   "COMPUTADOR": {
+    "quando": "2026-12-13 12:04",
+    "views": 389,
+    "alcance": 336,
+    "curtidas": 9,
+    "comentarios": 6,
+    "salvos": 12,
+    "envios": 5,
+    "tempo_medio_s": 8.9,
+    "pct_3s": 43.1
+   },
+   "DEVIA": {
+    "quando": "2026-12-12 22:05",
+    "views": 144,
+    "alcance": 104,
+    "curtidas": 2,
+    "comentarios": 3,
+    "salvos": 1,
+    "envios": 0,
+    "tempo_medio_s": 6.5,
+    "pct_3s": 27.6
+   },
+   "PLACA": {
+    "quando": "2026-12-12 16:09",
+    "views": 143,
+    "alcance": 124,
+    "curtidas": 7,
+    "comentarios": 3,
+    "salvos": 3,
+    "envios": 0,
+    "tempo_medio_s": 6.7,
+    "pct_3s": 42.5
+   },
+   "ANDROID": {
+    "quando": "2026-12-12 12:06",
+    "views": 388,
+    "alcance": 316,
+    "curtidas": 7,
+    "comentarios": 3,
+    "salvos": 8,
+    "envios": 3,
+    "tempo_medio_s": 8.0,
+    "pct_3s": 43.7
+   },
+   "KIT": {
+    "quando": "2026-12-11 22:31",
+    "views": 32,
+    "alcance": 28,
+    "curtidas": 1,
+    "comentarios": 1,
+    "salvos": 0,
+    "envios": 0,
+    "tempo_medio_s": 2.9,
+    "pct_3s": 35.5
+   },
+   "EDITAR": {
+    "quando": "2026-12-11 15:10",
+    "views": 108,
+    "alcance": 84,
+    "curtidas": 2,
+    "comentarios": 1,
+    "salvos": 2,
+    "envios": 0,
+    "tempo_medio_s": 5.0,
+    "pct_3s": 21.3
+   },
+   "SKILLS": {
+    "quando": "2026-12-11 09:09",
+    "views": 95,
+    "alcance": 83,
+    "curtidas": 1,
+    "comentarios": 1,
+    "salvos": 0,
+    "envios": 0,
+    "tempo_medio_s": 3.3,
+    "pct_3s": 28.9
+   },
+   "GTA": {
+    "quando": "2026-12-10 22:31",
+    "views": 148,
+    "alcance": 125,
+    "curtidas": 2,
+    "comentarios": 1,
+    "salvos": 1,
+    "envios": 1,
+    "tempo_medio_s": 5.5,
+    "pct_3s": 45.4
+   },
+   "GOOGLE": {
+    "quando": "2026-12-10 15:10",
+    "views": 199,
+    "alcance": 151,
+    "curtidas": 8,
+    "comentarios": 3,
+    "salvos": 4,
+    "envios": 2,
+    "tempo_medio_s": 7.3,
+    "pct_3s": 44.4
+   },
+   "WINDOWS": {
+    "quando": "2026-12-10 09:08",
+    "views": 734,
+    "alcance": 585,
+    "curtidas": 21,
+    "comentarios": 5,
+    "salvos": 20,
+    "envios": 8,
+    "tempo_medio_s": 10.4,
+    "pct_3s": 44.0
+   }
+  },
+  "tiktok_views": "0–90 por vídeo (maioria 1–39)"
  }
 }

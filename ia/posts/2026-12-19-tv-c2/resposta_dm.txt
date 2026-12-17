@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. scrcpy: github.com/Genymobile/scrcpy
+2. LocalSend: github.com/localsend/localsend
+3. Moonlight: github.com/moonlight-stream/moonlight-qt
+4. Home Assistant: github.com/home-assistant/core
+5. Streamlink: github.com/streamlink/streamlink
+
+Passo a passo pra jogar o pc na tv. Projetos independentes; Moonlight pede um PC de jogos ligado em casa e o scrcpy é para celular Android.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

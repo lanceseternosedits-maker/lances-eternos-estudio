@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-21",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Zoom",
+  "reunião",
+  "aula online",
+  "live",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/bigbluebutton/bigbluebutton",
+  "https://github.com/element-hq/element-web",
+  "https://github.com/mattermost/mattermost",
+  "https://github.com/obsproject/obs-studio",
+  "https://github.com/jitsi/jitsi-meet"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): BigBlueButton 9.305, Element 13.709, Mattermost 39.871, OBS Studio 81.081, Jitsi Meet 30.440; total 174.406.",
+ "cta": "REUNIAO",
+ "polemica": true,
+ "candidato": "reuniao-c2",
+ "primeiro_comentario": "💬 Comenta REUNIAO que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-21 19:30",
+  "tiktok": "2026-12-21 19:30"
+ },
+ "vaga": 8,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 40%, abaixo do corte"
+}

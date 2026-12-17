@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. uBlock Origin: github.com/gorhill/uBlock
+2. Bitwarden: github.com/bitwarden/clients
+3. SponsorBlock: github.com/ajayyy/SponsorBlock
+4. Brave: github.com/brave/brave-browser
+5. Dark Reader: github.com/darkreader/darkreader
+
+Passo a passo pra limpar seu navegador em 5 minutos. Projetos independentes, sem ligação com Google ou YouTube; confira a versão certa pro seu navegador.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "NUVEM",
+ "tese": "O que o Google Drive e o Dropbox não queriam: cinco programas grátis guardam seus arquivos sem mensalidade.",
+ "conceito": "contagem 5→1: o que o Google Drive e o Dropbox não queriam (nuvem própria); escritório de arquivos com gavetas que viram nuvem, mascote de crachá",
+ "brinde": "Links dos 5 + passo a passo pra montar a sua nuvem em casa",
+ "fontes": [
+  "https://github.com/cryptomator/cryptomator",
+  "https://github.com/rclone/rclone",
+  "https://github.com/restic/restic",
+  "https://github.com/haiwen/seafile",
+  "https://github.com/nextcloud/server"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Cryptomator 16.704, rclone 61.745, restic 37.927, Seafile 15.545, Nextcloud 37.879; total 169.800.",
+ "obs": "Projetos independentes, sem ligação com Google ou Dropbox; guardar em casa pede um PC ou servidor seu e backup.",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "d) virada de página",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) cartazes na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de crachá, carregando uma caixa de arquivos",
+  "cenario": "sala de arquivo com gavetas de metal e janelas altas"
+ },
+ "palavras": 99,
+ "duracao_estimada_s": 34.7,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O GOOGLE DRIVE NÃO QUERIA",
+   "fala": "O que o Google Drive e o Dropbox não queriam: cinco programas grátis guardam seus arquivos sem mensalidade.",
+   "legenda": "O que o Google Drive e o Dropbox não queriam: cinco programas grátis guardam seus arquivos sem mensalidade.",
+   "visual": "O QUE O GOOGLE DRIVE NÃO QUERIA: escritório de arquivos com gavetas que viram nuvem, mascote de crachá",
+   "itens": "nuvem-c1",
+   "etiqueta": [
+    "O QUE O GOOGLE DRIVE NÃO QUERIA",
+    "NUVEM PRÓPRIA, SEM MENSALIDADE",
+    "E O Nº 1 CRIA O SEU DRIVE EM CASA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Cryptomator",
+   "fala": "Quinto: Cryptomator. Tranca seus arquivos com senha antes de ir pra nuvem.",
+   "legenda": "Quinto: Cryptomator. Tranca seus arquivos com senha antes de ir pra nuvem.",
+   "visual": "tela grande mostrando Cryptomator",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "cryptomator/cryptomator",
+   "estrelas": 16704
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "rclone",
+   "fala": "Quarto: rclone. Copia arquivos entre qualquer nuvem e o seu PC.",
+   "legenda": "Quarto: rclone. Copia arquivos entre qualquer nuvem e o seu PC.",
+   "visual": "tela grande mostrando rclone",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "rclone/rclone",
+   "estrelas": 61745
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "restic",
+   "fala": "Terceiro: restic. Faz o backup do seu computador sozinho. Essa é legalzinha… comenta NUVEM, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: restic. Faz o backup do seu computador sozinho. Essa é legalzinha… comenta NUVEM, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando restic",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "restic/restic",
+   "estrelas": 37927
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Seafile",
+   "fala": "Segundo: Seafile. Guarda e divide arquivos na sua própria nuvem.",
+   "legenda": "Segundo: Seafile. Guarda e divide arquivos na sua própria nuvem.",
+   "visual": "tela grande mostrando Seafile",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "haiwen/seafile",
+   "estrelas": 15545
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Nextcloud",
+   "fala": "E o primeiro: Nextcloud. Cria o seu Google Drive, na sua casa.",
+   "legenda": "E o primeiro: Nextcloud. Cria o seu Google Drive, na sua casa.",
+   "visual": "tela grande mostrando Nextcloud",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "nextcloud/server",
+   "estrelas": 37879
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta NUVEM e me segue. Quantas fotos e arquivos você tem na nuvem hoje?",
+   "legenda": "Comenta NUVEM e me segue. Quantas fotos e arquivos você tem na nuvem hoje?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

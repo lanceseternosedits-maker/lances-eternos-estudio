@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-18",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "nuvem",
+  "arquivos",
+  "backup",
+  "mensalidade",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/cryptomator/cryptomator",
+  "https://github.com/rclone/rclone",
+  "https://github.com/restic/restic",
+  "https://github.com/haiwen/seafile",
+  "https://github.com/nextcloud/server"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Cryptomator 16.704, rclone 61.745, restic 37.927, Seafile 15.545, Nextcloud 37.879; total 169.800.",
+ "cta": "NUVEM",
+ "polemica": true,
+ "candidato": "nuvem-c2",
+ "primeiro_comentario": "💬 Comenta NUVEM que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-18 06:00",
+  "tiktok": "2026-12-18 06:00"
+ },
+ "vaga": 1,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 40%, abaixo do corte"
+}

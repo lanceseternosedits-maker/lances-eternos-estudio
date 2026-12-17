@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-19",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "TV",
+  "celular",
+  "jogos",
+  "controle",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/streamlink/streamlink",
+  "https://github.com/home-assistant/core",
+  "https://github.com/moonlight-stream/moonlight-qt",
+  "https://github.com/localsend/localsend",
+  "https://github.com/Genymobile/scrcpy"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Streamlink 12.048, Home Assistant 92.943, Moonlight 20.275, LocalSend 104.423, scrcpy 158.344; total 388.033.",
+ "cta": "TV",
+ "polemica": true,
+ "candidato": "tv-c1",
+ "primeiro_comentario": "💬 Comenta TV que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "19:00",
+ "horarios": {
+  "instagram": "2026-12-19 19:00",
+  "tiktok": "2026-12-19 19:00"
+ },
+ "vaga": 4,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 41%, abaixo do corte"
+}

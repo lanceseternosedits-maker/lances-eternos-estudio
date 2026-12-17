@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-21",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "mensagem",
+  "texto",
+  "assistente",
+  "kit",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/laurent22/joplin",
+  "https://github.com/languagetool-org/languagetool",
+  "https://github.com/open-webui/open-webui",
+  "https://github.com/ollama/ollama"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Joplin 57.657, LanguageTool 15.374, Open WebUI 161.310, Ollama 190.438; total 424.779.",
+ "cta": "KIT",
+ "polemica": false,
+ "candidato": "kit2-c2",
+ "primeiro_comentario": "💬 Comenta KIT que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-21 06:00",
+  "tiktok": "2026-12-21 06:00"
+ },
+ "vaga": 7,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 17%, abaixo do corte"
+}

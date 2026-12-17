@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "TV",
+ "tese": "Sua TV só faz o que a marca deixa. Cinco projetos grátis mudam isso.",
+ "conceito": "contagem 5→1: o que a sua TV não queria (celular vira controle); sala de estar com TV grande e sofá azul, mascote com controle remoto",
+ "brinde": "Links dos 5 + passo a passo pra jogar o PC na TV",
+ "fontes": [
+  "https://github.com/streamlink/streamlink",
+  "https://github.com/home-assistant/core",
+  "https://github.com/moonlight-stream/moonlight-qt",
+  "https://github.com/localsend/localsend",
+  "https://github.com/Genymobile/scrcpy"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Streamlink 12.048, Home Assistant 92.943, Moonlight 20.275, LocalSend 104.423, scrcpy 158.344; total 388.033.",
+ "obs": "Projetos independentes; Moonlight pede um PC de jogos ligado em casa e o scrcpy é para celular Android.",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "c) faixa de jornal",
+  "nome": "d) selo de carimbo",
+  "contador": "c) régua subindo",
+  "legenda": "c) legenda em fita de cinema",
+  "transicao": "c) giro de cubo",
+  "camera": "c) órbita suave",
+  "fechamento": "d) lista final em quadro",
+  "tipografia": "d) DM Sans",
+  "mascote": "segurando um controle remoto gigante",
+  "cenario": "sala de estar com TV grande, sofá azul e luz de fim de tarde"
+ },
+ "palavras": 100,
+ "duracao_estimada_s": 35.1,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE A SUA TV NÃO QUERIA",
+   "fala": "Sua TV só faz o que a marca deixa. Cinco projetos grátis mudam isso.",
+   "legenda": "Sua TV só faz o que a marca deixa. Cinco projetos grátis mudam isso.",
+   "visual": "O QUE A SUA TV NÃO QUERIA: sala de estar com TV grande e sofá azul, mascote com controle remoto",
+   "itens": "tv-c3",
+   "etiqueta": [
+    "O QUE A SUA TV NÃO QUERIA",
+    "+388 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 MOSTRA O CELULAR NA TELA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Streamlink",
+   "fala": "Quinto: Streamlink. Assiste transmissão ao vivo no player que você quiser.",
+   "legenda": "Quinto: Streamlink. Assiste transmissão ao vivo no player que você quiser.",
+   "visual": "tela grande mostrando Streamlink",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "streamlink/streamlink",
+   "estrelas": 12048
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Home Assistant",
+   "fala": "Quarto: Home Assistant. Liga TV, luz e ar pelo celular.",
+   "legenda": "Quarto: Home Assistant. Liga TV, luz e ar pelo celular.",
+   "visual": "tela grande mostrando Home Assistant",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "home-assistant/core",
+   "estrelas": 92943
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Moonlight",
+   "fala": "Terceiro: Moonlight. Joga o jogo do seu PC na TV. Essa é legalzinha… comenta TV, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Moonlight. Joga o jogo do seu PC na TV. Essa é legalzinha… comenta TV, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando Moonlight",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "moonlight-stream/moonlight-qt",
+   "estrelas": 20275
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "LocalSend",
+   "fala": "Segundo: LocalSend. Manda arquivo do celular pra TV e PC, sem nuvem.",
+   "legenda": "Segundo: LocalSend. Manda arquivo do celular pra TV e PC, sem nuvem.",
+   "visual": "tela grande mostrando LocalSend",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "localsend/localsend",
+   "estrelas": 104423
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "scrcpy",
+   "fala": "E o primeiro: scrcpy. Mostra a tela do celular no PC e deixa controlar.",
+   "legenda": "E o primeiro: scrcpy. Mostra a tela do celular no PC e deixa controlar.",
+   "visual": "tela grande mostrando scrcpy",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "Genymobile/scrcpy",
+   "estrelas": 158344
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta TV e me segue. Você usa o celular ou o controle pra mexer na TV?",
+   "legenda": "Comenta TV e me segue. Você usa o celular ou o controle pra mexer na TV?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

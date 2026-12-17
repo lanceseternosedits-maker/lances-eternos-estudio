@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Jitsi Meet: github.com/jitsi/jitsi-meet
+2. OBS Studio: github.com/obsproject/obs-studio
+3. Mattermost: github.com/mattermost/mattermost
+4. Element: github.com/element-hq/element-web
+5. BigBlueButton: github.com/bigbluebutton/bigbluebutton
+
+Passo a passo pra abrir uma reunião grátis em 1 minuto. Projetos independentes, sem ligação com o Zoom; alguns pedem servidor próprio, e o Jitsi tem sala pública pronta.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

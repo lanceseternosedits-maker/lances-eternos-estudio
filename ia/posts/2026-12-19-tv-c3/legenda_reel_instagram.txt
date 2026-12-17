@@ -1,0 +1,20 @@
+Comenta TV que eu te mando os links. 💬
+
+Sua TV só faz o que a marca deixa. Cinco projetos grátis mudam isso.
+
+5º Streamlink: Assiste transmissão ao vivo no player que você quiser.
+4º Home Assistant: Liga TV, luz e ar pelo celular.
+3º Moonlight: Joga o jogo do seu PC na TV.
+2º LocalSend: Manda arquivo do celular pra TV e PC, sem nuvem.
+1º scrcpy: Mostra a tela do celular no PC e deixa controlar.
+
+⚠️ Projetos independentes; Moonlight pede um PC de jogos ligado em casa e o scrcpy é para celular Android.
+
+💬 Comenta TV e me segue. Deixa o like e manda pra um amigo.
+
+Você usa o celular ou o controle pra mexer na TV? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 17/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#tv #celular #android #gratis #tecnologia

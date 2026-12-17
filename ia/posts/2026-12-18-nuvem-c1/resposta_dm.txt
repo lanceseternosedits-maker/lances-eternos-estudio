@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Nextcloud: github.com/nextcloud/server
+2. Seafile: github.com/haiwen/seafile
+3. restic: github.com/restic/restic
+4. rclone: github.com/rclone/rclone
+5. Cryptomator: github.com/cryptomator/cryptomator
+
+Passo a passo pra montar a sua nuvem em casa. Projetos independentes, sem ligação com Google ou Dropbox; guardar em casa pede um PC ou servidor seu e backup.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "ARTE",
+ "tese": "Você paga Canva e Photoshop? Cinco programas grátis fazem arte sem mensalidade.",
+ "conceito": "contagem 5→1: o que o Canva não queria (design grátis); ateliê com cavaletes e tintas, mascote de boina",
+ "brinde": "Links dos 5 + passo a passo pra fazer um post sem pagar nada",
+ "fontes": [
+  "https://github.com/danielgatis/rembg",
+  "https://github.com/GNOME/gimp",
+  "https://github.com/KDE/krita",
+  "https://github.com/excalidraw/excalidraw",
+  "https://github.com/penpot/penpot"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): rembg 26.226, GIMP 6.669, Krita 10.972, Excalidraw 137.570, Penpot 63.561; total 244.998.",
+ "obs": "Projetos independentes, sem ligação com Canva ou Adobe; o rembg pede um pouco de instalação.",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "d) cartão de visita",
+  "nome": "a) post-it grande",
+  "contador": "e) bolinhas no ábaco",
+  "legenda": "a) caixa creme palavra por palavra",
+  "transicao": "e) fade em cartolina",
+  "camera": "d) câmera por cima do ombro",
+  "fechamento": "a) caixa de comentário digitando",
+  "tipografia": "b) Inter",
+  "mascote": "de boina e avental sujo de tinta",
+  "cenario": "ateliê claro com cavaletes, tintas e janelas grandes"
+ },
+ "palavras": 83,
+ "duracao_estimada_s": 29.1,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O CANVA NÃO QUERIA",
+   "fala": "Você paga Canva e Photoshop? Cinco programas grátis fazem arte sem mensalidade.",
+   "legenda": "Você paga Canva e Photoshop? Cinco programas grátis fazem arte sem mensalidade.",
+   "visual": "O QUE O CANVA NÃO QUERIA: ateliê com cavaletes e tintas, mascote de boina",
+   "itens": "arte-c2",
+   "etiqueta": [
+    "O QUE O CANVA NÃO QUERIA",
+    "+245 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 DESENHA SEU POST GRÁTIS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "rembg",
+   "fala": "Quinto: rembg. Tira o fundo de qualquer foto.",
+   "legenda": "Quinto: rembg. Tira o fundo de qualquer foto.",
+   "visual": "tela grande mostrando rembg",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "danielgatis/rembg",
+   "estrelas": 26226
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "GIMP",
+   "fala": "Quarto: GIMP. Edita foto, estilo Photoshop.",
+   "legenda": "Quarto: GIMP. Edita foto, estilo Photoshop.",
+   "visual": "tela grande mostrando GIMP",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "GNOME/gimp",
+   "estrelas": 6669
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Krita",
+   "fala": "Terceiro: Krita. Desenha e pinta no computador. Essa é legalzinha… comenta ARTE, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Krita. Desenha e pinta no computador. Essa é legalzinha… comenta ARTE, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando Krita",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "KDE/krita",
+   "estrelas": 10972
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Excalidraw",
+   "fala": "Segundo: Excalidraw. Faz diagramas e quadros com cara de desenho à mão.",
+   "legenda": "Segundo: Excalidraw. Faz diagramas e quadros com cara de desenho à mão.",
+   "visual": "tela grande mostrando Excalidraw",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "excalidraw/excalidraw",
+   "estrelas": 137570
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Penpot",
+   "fala": "E o primeiro: Penpot. Desenha telas e posts, o Figma grátis.",
+   "legenda": "E o primeiro: Penpot. Desenha telas e posts, o Figma grátis.",
+   "visual": "tela grande mostrando Penpot",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "penpot/penpot",
+   "estrelas": 63561
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta ARTE e me segue. Quanto você paga por mês em programa de design?",
+   "legenda": "Comenta ARTE e me segue. Quanto você paga por mês em programa de design?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

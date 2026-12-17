@@ -1,0 +1,137 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Você manda mensagem e se arrepende? Quatro projetos grátis e um assistente ajudam.",
+ "conceito": "contagem 5→1: 5 coisas que a IA faz por você (mensagens); agência de correio com caixas de cartas, mascote de carteiro",
+ "brinde": "Brinde da DM do KIT (checkout do Super Assistente de IA)",
+ "fontes": [
+  "https://github.com/laurent22/joplin",
+  "https://github.com/languagetool-org/languagetool",
+  "https://github.com/open-webui/open-webui",
+  "https://github.com/ollama/ollama"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Joplin 57.657, LanguageTool 15.374, Open WebUI 161.310, Ollama 190.438; total 424.779.",
+ "obs": "Projetos independentes; o assistente nº 1 é do kit (pago).",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "d) virada de página",
+  "camera": "e) câmera na mão",
+  "fechamento": "c) cartazes na parede",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de boné de carteiro, com uma sacola de cartas",
+  "cenario": "agência de correio azul com caixas de cartas na parede"
+ },
+ "palavras": 89,
+ "duracao_estimada_s": 31.2,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "MENSAGEM SEM ARREPENDIMENTO",
+   "fala": "Você manda mensagem e se arrepende? Quatro projetos grátis e um assistente ajudam.",
+   "legenda": "Você manda mensagem e se arrepende? Quatro projetos grátis e um assistente ajudam.",
+   "visual": "MENSAGEM SEM ARREPENDIMENTO: agência de correio com caixas de cartas, mascote de carteiro",
+   "itens": "kit2-c1",
+   "etiqueta": [
+    "MENSAGEM SEM ARREPENDIMENTO",
+    "4 GRÁTIS + 1 ASSISTENTE",
+    "E O Nº 1 REVISA ANTES DE ENVIAR"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Joplin",
+   "fala": "Quinto: Joplin. Guarda anotações no PC e no celular.",
+   "legenda": "Quinto: Joplin. Guarda anotações no PC e no celular.",
+   "visual": "tela grande mostrando Joplin",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "laurent22/joplin",
+   "estrelas": 57657
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "LanguageTool",
+   "fala": "Quarto: LanguageTool. Corrige erro de português no texto.",
+   "legenda": "Quarto: LanguageTool. Corrige erro de português no texto.",
+   "visual": "tela grande mostrando LanguageTool",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "languagetool-org/languagetool",
+   "estrelas": 15374
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Open WebUI",
+   "fala": "Terceiro: Open WebUI. Dá cara de ChatGPT pra IA do seu PC. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Open WebUI. Dá cara de ChatGPT pra IA do seu PC. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando Open WebUI",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "open-webui/open-webui",
+   "estrelas": 161310
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Ollama",
+   "fala": "Segundo: Ollama. Roda IA no seu PC, sem mensalidade.",
+   "legenda": "Segundo: Ollama. Roda IA no seu PC, sem mensalidade.",
+   "visual": "tela grande mostrando Ollama",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ollama/ollama",
+   "estrelas": 190438
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Revisor de mensagens",
+   "fala": "E o primeiro: Revisor de mensagens. Reescreve sua mensagem antes de você enviar.",
+   "legenda": "E o primeiro: Revisor de mensagens. Reescreve sua mensagem antes de você enviar.",
+   "visual": "tela grande mostrando Revisor de mensagens",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Qual mensagem você mais adia pra mandar?",
+   "legenda": "Comenta KIT e me segue. Qual mensagem você mais adia pra mandar?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

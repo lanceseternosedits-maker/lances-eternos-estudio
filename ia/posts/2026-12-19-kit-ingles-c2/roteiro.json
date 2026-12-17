@@ -1,0 +1,137 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Cinco coisas que a IA faz por você pro inglês, e a nº 1 é um professor 24 horas.",
+ "conceito": "contagem 5→1: 5 coisas que a IA faz por você (inglês); sala de aula pequena com quadro e cadernos, mascote de professor",
+ "brinde": "Brinde da DM do KIT (checkout do Super Assistente de IA)",
+ "fontes": [
+  "https://github.com/ankitects/anki",
+  "https://github.com/LibreTranslate/LibreTranslate",
+  "https://github.com/openai/whisper",
+  "https://github.com/ollama/ollama"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Anki 33.558, LibreTranslate 18.022, Whisper 114.950, Ollama 190.438; total 356.968.",
+ "obs": "Projetos independentes; o assistente nº 1 é do kit (pago).",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "b) letreiro de néon",
+  "nome": "b) plaquinha de mesa",
+  "contador": "b) velas acendendo",
+  "legenda": "b) faixa branca e dourada",
+  "transicao": "b) zoom na tela",
+  "camera": "b) plano fixo com zoom",
+  "fechamento": "b) cartão da DM chegando",
+  "tipografia": "c) Archivo Black",
+  "mascote": "de óculos redondos, com um caderno",
+  "cenario": "sala de aula pequena com quadro-negro e mesas de madeira"
+ },
+ "palavras": 97,
+ "duracao_estimada_s": 34.0,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "INGLÊS SEM TRAVAR",
+   "fala": "Cinco coisas que a IA faz por você pro inglês, e a nº 1 é um professor 24 horas.",
+   "legenda": "Cinco coisas que a IA faz por você pro inglês, e a nº 1 é um professor 24 horas.",
+   "visual": "INGLÊS SEM TRAVAR: sala de aula pequena com quadro e cadernos, mascote de professor",
+   "itens": "kit1-c2",
+   "etiqueta": [
+    "INGLÊS SEM TRAVAR",
+    "4 GRÁTIS + 1 ASSISTENTE",
+    "E O Nº 1 É UM PROFESSOR 24 HORAS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Anki",
+   "fala": "Quinto: Anki. Decora palavras no momento certo.",
+   "legenda": "Quinto: Anki. Decora palavras no momento certo.",
+   "visual": "tela grande mostrando Anki",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ankitects/anki",
+   "estrelas": 33558
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "LibreTranslate",
+   "fala": "Quarto: LibreTranslate. Traduz texto no seu PC, sem mandar pra ninguém.",
+   "legenda": "Quarto: LibreTranslate. Traduz texto no seu PC, sem mandar pra ninguém.",
+   "visual": "tela grande mostrando LibreTranslate",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "LibreTranslate/LibreTranslate",
+   "estrelas": 18022
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Whisper",
+   "fala": "Terceiro: Whisper. Transforma áudio em texto, em português. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Whisper. Transforma áudio em texto, em português. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando Whisper",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "openai/whisper",
+   "estrelas": 114950
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Ollama",
+   "fala": "Segundo: Ollama. Roda IA no seu PC, sem mensalidade.",
+   "legenda": "Segundo: Ollama. Roda IA no seu PC, sem mensalidade.",
+   "visual": "tela grande mostrando Ollama",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ollama/ollama",
+   "estrelas": 190438
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Professor de inglês",
+   "fala": "E o primeiro: Professor de inglês. Conversa com você todo dia e corrige seus erros.",
+   "legenda": "E o primeiro: Professor de inglês. Conversa com você todo dia e corrige seus erros.",
+   "visual": "tela grande mostrando Professor de inglês",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Qual parte do inglês te trava mais: falar ou entender?",
+   "legenda": "Comenta KIT e me segue. Qual parte do inglês te trava mais: falar ou entender?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

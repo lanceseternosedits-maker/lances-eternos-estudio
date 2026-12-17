@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-20",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Canva",
+  "Photoshop",
+  "design",
+  "foto",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/danielgatis/rembg",
+  "https://github.com/GNOME/gimp",
+  "https://github.com/KDE/krita",
+  "https://github.com/excalidraw/excalidraw",
+  "https://github.com/penpot/penpot"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): rembg 26.226, GIMP 6.669, Krita 10.972, Excalidraw 137.570, Penpot 63.561; total 244.998.",
+ "cta": "ARTE",
+ "polemica": true,
+ "candidato": "arte-c1",
+ "primeiro_comentario": "💬 Comenta ARTE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "09:00",
+ "horarios": {
+  "instagram": "2026-12-20 09:00",
+  "tiktok": "2026-12-20 09:00"
+ },
+ "vaga": 5,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 42%, abaixo do corte"
+}

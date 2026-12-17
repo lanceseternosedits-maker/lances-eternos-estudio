@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-18",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Netflix",
+  "Spotify",
+  "streaming",
+  "TV",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/advplyr/audiobookshelf",
+  "https://github.com/mpv-player/mpv",
+  "https://github.com/navidrome/navidrome",
+  "https://github.com/xbmc/xbmc",
+  "https://github.com/jellyfin/jellyfin"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Audiobookshelf 15.351, mpv 38.636, Navidrome 25.381, Kodi 21.638, Jellyfin 60.593; total 161.599.",
+ "cta": "NETFLIX",
+ "polemica": true,
+ "candidato": "stream-c3",
+ "primeiro_comentario": "💬 Comenta NETFLIX que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de quinta 17/12 (vagas sex 18/12 06:00 a seg 21/12 19:30, 🆕)",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-18 19:30",
+  "tiktok": "2026-12-18 19:30"
+ },
+ "vaga": 2,
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 44%, abaixo do corte"
+}

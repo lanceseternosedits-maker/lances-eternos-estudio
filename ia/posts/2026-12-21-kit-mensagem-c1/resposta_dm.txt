@@ -1,0 +1,10 @@
+Aqui estão os links:
+2. Ollama: github.com/ollama/ollama
+3. Open WebUI: github.com/open-webui/open-webui
+4. LanguageTool: github.com/languagetool-org/languagetool
+5. Joplin: github.com/laurent22/joplin
+Revisor de mensagens: assistente do kit Super Assistente de IA (pago).
+
+. Projetos independentes; o assistente nº 1 é do kit (pago).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

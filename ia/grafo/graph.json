@@ -5303,7 +5303,7 @@
    "tipo": "post",
    "label": "5-programas-gratis-pra-editar-o-video-do-seu-jogo",
    "data": "2026-12-13",
-   "score": null
+   "score": 2.0
   },
   {
    "id": "formato:reel contagem (molde campeão, visual clean)",
@@ -5846,7 +5846,7 @@
    "tipo": "post",
    "label": "ia-no-pc-sem-placa-nvidia",
    "data": "2026-12-12",
-   "score": 21.0
+   "score": 22.0
   },
   {
    "id": "fonte:https://github.com/janhq/jan",
@@ -7022,7 +7022,7 @@
    "tipo": "post",
    "label": "o-windows-esconde-5-programas-gratis",
    "data": "2026-12-12",
-   "score": 8.0
+   "score": 11.0
   },
   {
    "id": "cta:DEVIA",
@@ -7083,7 +7083,7 @@
    "tipo": "post",
    "label": "5-coisas-que-a-ia-faz-por-voce-no-computador-contas-github",
    "data": "2026-12-13",
-   "score": null
+   "score": 17.0
   },
   {
    "id": "2026-11-23-5-coisas-que-a-ia-faz-por-voce-quatro-gratis-e-um-atendente",
@@ -7169,7 +7169,7 @@
    "tipo": "post",
    "label": "5-programas-gratis-pra-comecar-a-segunda-mais-rapido",
    "data": "2026-12-14",
-   "score": null
+   "score": 8.0
   },
   {
    "id": "cta:SEGUNDA",
@@ -7334,7 +7334,7 @@
    "tipo": "post",
    "label": "cinco-programas-em-alta-no-github-pro-seu-computador-produtividade",
    "data": "2026-12-13",
-   "score": null
+   "score": 57.0
   },
   {
    "id": "cta:COMPUTADOR",
@@ -7366,7 +7366,7 @@
    "tipo": "post",
    "label": "cinco-projetos-em-alta-no-github-pro-seu-celular-android",
    "data": "2026-12-12",
-   "score": 28.0
+   "score": 37.0
   },
   {
    "id": "cta:ANDROID",
@@ -7424,7 +7424,7 @@
    "tipo": "post",
    "label": "esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia",
    "data": "2026-12-14",
-   "score": null
+   "score": 27.0
   },
   {
    "id": "fonte:https://github.com/hexgrad/kokoro",
@@ -7567,7 +7567,7 @@
    "tipo": "post",
    "label": "um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta",
    "data": "2026-12-14",
-   "score": null
+   "score": 13.0
   },
   {
    "id": "cta:ESTUDIO",
@@ -10366,6 +10366,72 @@
    "score": null
   },
   {
+   "id": "2026-12-18-nuvem-c1",
+   "tipo": "post",
+   "label": "nuvem-c1",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "cta:NUVEM",
+   "tipo": "cta",
+   "label": "NUVEM"
+  },
+  {
+   "id": "tema:nuvem",
+   "tipo": "tema",
+   "label": "nuvem"
+  },
+  {
+   "id": "tema:arquivos",
+   "tipo": "tema",
+   "label": "arquivos"
+  },
+  {
+   "id": "tema:backup",
+   "tipo": "tema",
+   "label": "backup"
+  },
+  {
+   "id": "tema:mensalidade",
+   "tipo": "tema",
+   "label": "mensalidade"
+  },
+  {
+   "id": "fonte:https://github.com/cryptomator/cryptomator",
+   "tipo": "fonte",
+   "label": "https://github.com/cryptomator/cryptomator"
+  },
+  {
+   "id": "fonte:https://github.com/restic/restic",
+   "tipo": "fonte",
+   "label": "https://github.com/restic/restic"
+  },
+  {
+   "id": "fonte:https://github.com/haiwen/seafile",
+   "tipo": "fonte",
+   "label": "https://github.com/haiwen/seafile"
+  },
+  {
+   "id": "fonte:https://github.com/nextcloud/server",
+   "tipo": "fonte",
+   "label": "https://github.com/nextcloud/server"
+  },
+  {
+   "id": "2026-12-18-nuvem-c2",
+   "tipo": "post",
+   "label": "nuvem-c2",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-nuvem-c3",
+   "tipo": "post",
+   "label": "nuvem-c3",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
    "id": "2026-12-18-prova-c1",
    "tipo": "post",
    "label": "prova-c1",
@@ -10423,6 +10489,258 @@
    "tipo": "post",
    "label": "prova-c5",
    "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-stream-c1",
+   "tipo": "post",
+   "label": "stream-c1",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "cta:NETFLIX",
+   "tipo": "cta",
+   "label": "NETFLIX"
+  },
+  {
+   "id": "tema:Spotify",
+   "tipo": "tema",
+   "label": "Spotify"
+  },
+  {
+   "id": "2026-12-18-stream-c2",
+   "tipo": "post",
+   "label": "stream-c2",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-18-stream-c3",
+   "tipo": "post",
+   "label": "stream-c3",
+   "data": "2026-12-18",
+   "score": null
+  },
+  {
+   "id": "2026-12-19-kit-ingles-c1",
+   "tipo": "post",
+   "label": "kit-ingles-c1",
+   "data": "2026-12-19",
+   "score": null
+  },
+  {
+   "id": "2026-12-19-kit-ingles-c2",
+   "tipo": "post",
+   "label": "kit-ingles-c2",
+   "data": "2026-12-19",
+   "score": null
+  },
+  {
+   "id": "2026-12-19-kit-ingles-c3",
+   "tipo": "post",
+   "label": "kit-ingles-c3",
+   "data": "2026-12-19",
+   "score": null
+  },
+  {
+   "id": "2026-12-19-tv-c1",
+   "tipo": "post",
+   "label": "tv-c1",
+   "data": "2026-12-19",
+   "score": null
+  },
+  {
+   "id": "tema:controle",
+   "tipo": "tema",
+   "label": "controle"
+  },
+  {
+   "id": "fonte:https://github.com/streamlink/streamlink",
+   "tipo": "fonte",
+   "label": "https://github.com/streamlink/streamlink"
+  },
+  {
+   "id": "2026-12-19-tv-c2",
+   "tipo": "post",
+   "label": "tv-c2",
+   "data": "2026-12-19",
+   "score": null
+  },
+  {
+   "id": "2026-12-19-tv-c3",
+   "tipo": "post",
+   "label": "tv-c3",
+   "data": "2026-12-19",
+   "score": null
+  },
+  {
+   "id": "2026-12-20-arte-c1",
+   "tipo": "post",
+   "label": "arte-c1",
+   "data": "2026-12-20",
+   "score": null
+  },
+  {
+   "id": "tema:Canva",
+   "tipo": "tema",
+   "label": "Canva"
+  },
+  {
+   "id": "tema:Photoshop",
+   "tipo": "tema",
+   "label": "Photoshop"
+  },
+  {
+   "id": "fonte:https://github.com/GNOME/gimp",
+   "tipo": "fonte",
+   "label": "https://github.com/GNOME/gimp"
+  },
+  {
+   "id": "2026-12-20-arte-c2",
+   "tipo": "post",
+   "label": "arte-c2",
+   "data": "2026-12-20",
+   "score": null
+  },
+  {
+   "id": "2026-12-20-arte-c3",
+   "tipo": "post",
+   "label": "arte-c3",
+   "data": "2026-12-20",
+   "score": null
+  },
+  {
+   "id": "2026-12-20-navegador-c1",
+   "tipo": "post",
+   "label": "navegador-c1",
+   "data": "2026-12-20",
+   "score": null
+  },
+  {
+   "id": "cta:NAVEGADOR",
+   "tipo": "cta",
+   "label": "NAVEGADOR"
+  },
+  {
+   "id": "tema:anúncio",
+   "tipo": "tema",
+   "label": "anúncio"
+  },
+  {
+   "id": "2026-12-20-navegador-c2",
+   "tipo": "post",
+   "label": "navegador-c2",
+   "data": "2026-12-20",
+   "score": null
+  },
+  {
+   "id": "2026-12-20-navegador-c3",
+   "tipo": "post",
+   "label": "navegador-c3",
+   "data": "2026-12-20",
+   "score": null
+  },
+  {
+   "id": "2026-12-21-kit-mensagem-c1",
+   "tipo": "post",
+   "label": "kit-mensagem-c1",
+   "data": "2026-12-21",
+   "score": null
+  },
+  {
+   "id": "tema:mensagem",
+   "tipo": "tema",
+   "label": "mensagem"
+  },
+  {
+   "id": "tema:texto",
+   "tipo": "tema",
+   "label": "texto"
+  },
+  {
+   "id": "fonte:https://github.com/languagetool-org/languagetool",
+   "tipo": "fonte",
+   "label": "https://github.com/languagetool-org/languagetool"
+  },
+  {
+   "id": "2026-12-21-kit-mensagem-c2",
+   "tipo": "post",
+   "label": "kit-mensagem-c2",
+   "data": "2026-12-21",
+   "score": null
+  },
+  {
+   "id": "2026-12-21-kit-mensagem-c3",
+   "tipo": "post",
+   "label": "kit-mensagem-c3",
+   "data": "2026-12-21",
+   "score": null
+  },
+  {
+   "id": "2026-12-21-zoom-c1",
+   "tipo": "post",
+   "label": "zoom-c1",
+   "data": "2026-12-21",
+   "score": null
+  },
+  {
+   "id": "cta:REUNIAO",
+   "tipo": "cta",
+   "label": "REUNIAO"
+  },
+  {
+   "id": "tema:Zoom",
+   "tipo": "tema",
+   "label": "Zoom"
+  },
+  {
+   "id": "tema:reunião",
+   "tipo": "tema",
+   "label": "reunião"
+  },
+  {
+   "id": "tema:aula online",
+   "tipo": "tema",
+   "label": "aula online"
+  },
+  {
+   "id": "tema:live",
+   "tipo": "tema",
+   "label": "live"
+  },
+  {
+   "id": "fonte:https://github.com/bigbluebutton/bigbluebutton",
+   "tipo": "fonte",
+   "label": "https://github.com/bigbluebutton/bigbluebutton"
+  },
+  {
+   "id": "fonte:https://github.com/element-hq/element-web",
+   "tipo": "fonte",
+   "label": "https://github.com/element-hq/element-web"
+  },
+  {
+   "id": "fonte:https://github.com/mattermost/mattermost",
+   "tipo": "fonte",
+   "label": "https://github.com/mattermost/mattermost"
+  },
+  {
+   "id": "fonte:https://github.com/jitsi/jitsi-meet",
+   "tipo": "fonte",
+   "label": "https://github.com/jitsi/jitsi-meet"
+  },
+  {
+   "id": "2026-12-21-zoom-c2",
+   "tipo": "post",
+   "label": "zoom-c2",
+   "data": "2026-12-21",
+   "score": null
+  },
+  {
+   "id": "2026-12-21-zoom-c3",
+   "tipo": "post",
+   "label": "zoom-c3",
+   "data": "2026-12-21",
    "score": null
   }
  ],
@@ -10638,6 +10956,18 @@
   {
    "source": "tema:senhas",
    "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-20-navegador-c3"
   },
   {
    "source": "empresa:1Password",
@@ -12469,6 +12799,18 @@
   },
   {
    "source": "rede:instagram",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "rede:instagram",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -12486,6 +12828,90 @@
   {
    "source": "rede:instagram",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "rede:tiktok",
@@ -14229,6 +14655,18 @@
   },
   {
    "source": "rede:tiktok",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "rede:tiktok",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -14246,6 +14684,90 @@
   {
    "source": "rede:tiktok",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "rede:youtube",
@@ -16165,6 +16687,18 @@
   },
   {
    "source": "horario:20h",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "horario:20h",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -16182,6 +16716,90 @@
   {
    "source": "horario:20h",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "2026-11-01-github-agentes",
@@ -16354,6 +16972,18 @@
   {
    "source": "tema:navegador",
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:navegador",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "tema:navegador",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "tema:navegador",
+   "target": "2026-12-20-navegador-c3"
   },
   {
    "source": "tema:privacidade",
@@ -17116,6 +17746,18 @@
    "target": "2026-12-15-tv-c5"
   },
   {
+   "source": "tema:jogos",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "tema:jogos",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
    "source": "2026-11-02-gemini-carbon",
    "target": "cta:CARBON"
   },
@@ -17298,6 +17940,18 @@
   {
    "source": "tema:design",
    "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "tema:design",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "tema:design",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "tema:design",
+   "target": "2026-12-20-arte-c3"
   },
   {
    "source": "2026-11-03-riverside-agentes",
@@ -19321,6 +19975,18 @@
   },
   {
    "source": "paleta:paleta None",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "paleta:paleta None",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -19338,6 +20004,90 @@
   {
    "source": "paleta:paleta None",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "empresa:Anthropic (Claude)",
@@ -19518,6 +20268,18 @@
   {
    "source": "cta:TV",
    "target": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular"
+  },
+  {
+   "source": "cta:TV",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "cta:TV",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "cta:TV",
+   "target": "2026-12-19-tv-c3"
   },
   {
    "source": "tema:GitHub em alta",
@@ -21317,6 +22079,18 @@
   },
   {
    "source": "pilar:reel",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "pilar:reel",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -21334,6 +22108,90 @@
   {
    "source": "pilar:reel",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "formato:palco",
@@ -22124,6 +22982,18 @@
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
   },
   {
+   "source": "tema:inglês",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "tema:inglês",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "tema:inglês",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
    "source": "2026-11-08-estudio-de-voz-gratis",
    "target": "paleta:paleta vermelho NO AR + madeira + verde-válvula"
   },
@@ -22390,6 +23260,30 @@
   {
    "source": "cta:KIT",
    "target": "2026-12-17-casa-c3"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-21-kit-mensagem-c3"
   },
   {
    "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
@@ -24080,6 +24974,18 @@
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
   },
   {
+   "source": "fonte:https://github.com/Genymobile/scrcpy",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/Genymobile/scrcpy",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/Genymobile/scrcpy",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
    "source": "2026-11-13-corrida-sem-motorista",
    "target": "cta:CARRO"
   },
@@ -24442,6 +25348,18 @@
   {
    "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
    "target": "2026-12-03-seu-pc-joga-e-sua-tv-nao-5-programas-gratis-resolvem"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-19-tv-c3"
   },
   {
    "source": "fonte:https://github.com/SunshineStream/Sunshine",
@@ -25222,6 +26140,18 @@
   {
    "source": "tema:celular",
    "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "tema:celular",
+   "target": "2026-12-19-tv-c3"
   },
   {
    "source": "tema:console",
@@ -26712,6 +27642,30 @@
    "target": "2026-12-15-tv-c5"
   },
   {
+   "source": "tema:TV",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "tema:TV",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
    "source": "tema:projetos",
    "target": "2026-11-17-ias-que-trabalham-por-voce"
   },
@@ -26960,6 +27914,30 @@
    "target": "2026-12-10-siri-nasceu-num-projeto-da-darpa"
   },
   {
+   "source": "tema:assistente",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
    "source": "tema:kit",
    "target": "2026-11-18-5-coisas-ia-faz-mensagens"
   },
@@ -27050,6 +28028,30 @@
   {
    "source": "tema:kit",
    "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-21-kit-mensagem-c3"
   },
   {
    "source": "tema:golpe",
@@ -28173,6 +29175,18 @@
   },
   {
    "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -28190,6 +29204,90 @@
   {
    "source": "formato:reel contagem (molde campeão, visual clean)",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "tema:github",
@@ -28574,6 +29672,18 @@
   {
    "source": "fonte:https://github.com/obsproject/obs-studio",
    "target": "2026-12-07-gravar-tela-c3"
+  },
+  {
+   "source": "fonte:https://github.com/obsproject/obs-studio",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "fonte:https://github.com/obsproject/obs-studio",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "fonte:https://github.com/obsproject/obs-studio",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "fonte:https://github.com/WyattBlue/auto-editor",
@@ -29308,6 +30418,18 @@
    "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
   },
   {
+   "source": "fonte:https://github.com/open-webui/open-webui",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "fonte:https://github.com/open-webui/open-webui",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/open-webui/open-webui",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
    "source": "2026-11-18-como-a-ia-acha-o-melhor-momento-do-video",
    "target": "cta:CORTE"
   },
@@ -29566,6 +30688,30 @@
   {
    "source": "fonte:https://github.com/ollama/ollama",
    "target": "2026-12-03-uma-ia-so-sua-que-roda-sem-internet-5-programas-gratis"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ollama/ollama",
+   "target": "2026-12-21-kit-mensagem-c3"
   },
   {
    "source": "2026-11-18-ia-que-ganhou-dos-campeoes-de-dota",
@@ -31045,6 +32191,18 @@
   },
   {
    "source": "tema:grátis",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "tema:grátis",
    "target": "2026-12-18-prova-c1"
   },
   {
@@ -31062,6 +32220,90 @@
   {
    "source": "tema:grátis",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-21-zoom-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-21-zoom-c3"
   },
   {
    "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
@@ -31456,6 +32698,18 @@
    "target": "2026-12-07-audio-em-texto-c3"
   },
   {
+   "source": "fonte:https://github.com/openai/whisper",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "fonte:https://github.com/openai/whisper",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "fonte:https://github.com/openai/whisper",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
    "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
    "target": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix"
   },
@@ -31632,6 +32886,18 @@
    "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "fonte:https://github.com/mpv-player/mpv",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
    "source": "fonte:https://github.com/xbmc/xbmc",
    "target": "2026-11-21-5-projetos-gratis-pra-sua-tv-e-seu-celular"
   },
@@ -31654,6 +32920,18 @@
   {
    "source": "fonte:https://github.com/xbmc/xbmc",
    "target": "2026-12-15-tv-c5"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "fonte:https://github.com/xbmc/xbmc",
+   "target": "2026-12-18-stream-c3"
   },
   {
    "source": "fonte:https://github.com/jellyfin/jellyfin",
@@ -31714,6 +32992,18 @@
   {
    "source": "fonte:https://github.com/jellyfin/jellyfin",
    "target": "2026-12-07-streaming-em-casa-c5"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-18-stream-c3"
   },
   {
    "source": "2026-11-21-5-programas-gratis-que-mostram-por-que-o-pc-trava",
@@ -32060,6 +33350,18 @@
    "target": "2026-12-17-casa-c5"
   },
   {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
    "source": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix",
    "target": "cta:PARE"
   },
@@ -32238,6 +33540,18 @@
   {
    "source": "tema:YouTube",
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
+  },
+  {
+   "source": "tema:YouTube",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "tema:YouTube",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "tema:YouTube",
+   "target": "2026-12-20-navegador-c3"
   },
   {
    "source": "2026-11-22-5-celulares-que-mudaram-o-mundo",
@@ -32964,6 +34278,18 @@
    "target": "2026-12-18-prova-c5"
   },
   {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-21-kit-mensagem-c1"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/laurent22/joplin",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
    "source": "fonte:https://github.com/AppFlowy-IO/AppFlowy",
    "target": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo"
   },
@@ -33260,6 +34586,18 @@
    "target": "2026-12-17-ads-c5"
   },
   {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ajayyy/SponsorBlock",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
    "source": "fonte:https://github.com/FreeTubeApp/FreeTube",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
   },
@@ -33340,6 +34678,18 @@
    "target": "2026-12-17-ads-c5"
   },
   {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
    "source": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis",
    "target": "cta:VELHO"
   },
@@ -33416,6 +34766,18 @@
    "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
   },
   {
+   "source": "tema:foto",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "tema:foto",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "tema:foto",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
    "source": "fonte:https://github.com/darktable-org/darktable",
    "target": "2026-11-23-voce-paga-pra-editar-video-5-programas-gratis-em-alta-no-github"
   },
@@ -33442,6 +34804,18 @@
   {
    "source": "fonte:https://github.com/penpot/penpot",
    "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "fonte:https://github.com/penpot/penpot",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "fonte:https://github.com/penpot/penpot",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "fonte:https://github.com/penpot/penpot",
+   "target": "2026-12-20-arte-c3"
   },
   {
    "source": "fonte:https://github.com/upscayl/upscayl",
@@ -33588,6 +34962,18 @@
    "target": "2026-12-18-prova-c5"
   },
   {
+   "source": "tema:estudo",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "tema:estudo",
+   "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
    "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
    "target": "2026-11-26-5-coisas-que-a-ia-faz-por-voce-no-celular-e-no-pc"
   },
@@ -33602,6 +34988,18 @@
   {
    "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
    "target": "2026-11-26-5-tarefas-que-a-ia-faz-por-voce-hoje"
+  },
+  {
+   "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
+   "target": "2026-12-19-kit-ingles-c3"
   },
   {
    "source": "2026-11-26-5-ajudas-pro-seu-negocio-que-a-ia-ja-faz",
@@ -33866,6 +35264,18 @@
   {
    "source": "fonte:https://github.com/ankitects/anki",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-19-kit-ingles-c1"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-19-kit-ingles-c2"
+  },
+  {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-19-kit-ingles-c3"
   },
   {
    "source": "2026-11-26-5-classicos-do-pc-rodam-no-windows-de-hoje-de-graca",
@@ -34428,6 +35838,18 @@
    "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
+   "source": "tema:streaming",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "tema:streaming",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
    "source": "tema:economia",
    "target": "2026-11-26-a-netflix-e-o-spotify-nao-queriam-5-projetos-gratis"
   },
@@ -34496,6 +35918,18 @@
    "target": "2026-12-18-livro-c5"
   },
   {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "fonte:https://github.com/advplyr/audiobookshelf",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
    "source": "fonte:https://github.com/navidrome/navidrome",
    "target": "2026-11-26-a-netflix-e-o-spotify-nao-queriam-5-projetos-gratis"
   },
@@ -34510,6 +35944,18 @@
   {
    "source": "fonte:https://github.com/navidrome/navidrome",
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/navidrome/navidrome",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "fonte:https://github.com/navidrome/navidrome",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "fonte:https://github.com/navidrome/navidrome",
+   "target": "2026-12-18-stream-c3"
   },
   {
    "source": "fonte:https://github.com/kovidgoyal/calibre",
@@ -34824,6 +36270,18 @@
    "target": "2026-12-03-seu-navegador-pode-muito-mais-5-extensoes-gratis"
   },
   {
+   "source": "fonte:https://github.com/darkreader/darkreader",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "fonte:https://github.com/darkreader/darkreader",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "fonte:https://github.com/darkreader/darkreader",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
    "source": "fonte:https://github.com/bitwarden/clients",
    "target": "2026-12-03-o-que-o-youtube-nao-queria-5-extensoes-gratis-pro-seu-navegador"
   },
@@ -34842,6 +36300,18 @@
   {
    "source": "fonte:https://github.com/bitwarden/clients",
    "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-20-navegador-c3"
   },
   {
    "source": "fonte:https://github.com/Anarios/return-youtube-dislike",
@@ -34998,6 +36468,18 @@
   {
    "source": "fonte:https://github.com/KDE/krita",
    "target": "2026-12-03-voce-paga-assinatura-por-isso-5-programas-gratis-fazem"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/krita",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/krita",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "fonte:https://github.com/KDE/krita",
+   "target": "2026-12-20-arte-c3"
   },
   {
    "source": "2026-12-03-o-que-o-notion-nao-queria-5-programas-gratis-fazem-o-mesmo",
@@ -35410,6 +36892,18 @@
   {
    "source": "fonte:https://github.com/rclone/rclone",
    "target": "2026-12-07-hd-cheio-c3"
+  },
+  {
+   "source": "fonte:https://github.com/rclone/rclone",
+   "target": "2026-12-18-nuvem-c1"
+  },
+  {
+   "source": "fonte:https://github.com/rclone/rclone",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/rclone/rclone",
+   "target": "2026-12-18-nuvem-c3"
   },
   {
    "source": "fonte:https://github.com/qarmin/czkawka",
@@ -35880,6 +37374,18 @@
    "target": "2026-12-07-streaming-em-casa-c5"
   },
   {
+   "source": "tema:Netflix",
+   "target": "2026-12-18-stream-c1"
+  },
+  {
+   "source": "tema:Netflix",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "tema:Netflix",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
    "source": "tema:filmes",
    "target": "2026-12-07-streaming-em-casa-c2"
   },
@@ -36066,6 +37572,18 @@
   {
    "source": "2026-12-10-ia-ganhou-concurso-de-arte-em-2022",
    "target": "fonte:https://wtop.com/arts/2022/09/ai-won-an-art-contest-and-artists-are-furious/"
+  },
+  {
+   "source": "cta:ARTE",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "cta:ARTE",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "cta:ARTE",
+   "target": "2026-12-20-arte-c3"
   },
   {
    "source": "2026-12-10-ia-venceu-os-campeoes-de-dota-2",
@@ -36864,6 +38382,18 @@
    "target": "2026-12-16-apple-c5"
   },
   {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-19-tv-c1"
+  },
+  {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/localsend/localsend",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
    "source": "2026-12-16-foto-c1",
    "target": "cta:RETRATO"
   },
@@ -36934,6 +38464,18 @@
   {
    "source": "fonte:https://github.com/danielgatis/rembg",
    "target": "2026-12-16-foto-c5"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "fonte:https://github.com/danielgatis/rembg",
+   "target": "2026-12-20-arte-c3"
   },
   {
    "source": "fonte:https://github.com/Sanster/IOPaint",
@@ -37282,6 +38824,18 @@
   {
    "source": "fonte:https://github.com/brave/brave-browser",
    "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-20-navegador-c1"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "fonte:https://github.com/brave/brave-browser",
+   "target": "2026-12-20-navegador-c3"
   },
   {
    "source": "2026-12-17-calor-c1",
@@ -37876,6 +39430,114 @@
    "target": "2026-12-18-livro-c5"
   },
   {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "cta:NUVEM"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "tema:nuvem"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "tema:arquivos"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "tema:backup"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "tema:mensalidade"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "fonte:https://github.com/cryptomator/cryptomator"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "fonte:https://github.com/restic/restic"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "fonte:https://github.com/haiwen/seafile"
+  },
+  {
+   "source": "2026-12-18-nuvem-c1",
+   "target": "fonte:https://github.com/nextcloud/server"
+  },
+  {
+   "source": "cta:NUVEM",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "cta:NUVEM",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "tema:nuvem",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "tema:nuvem",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "tema:arquivos",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "tema:arquivos",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "tema:backup",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "tema:backup",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "tema:mensalidade",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "tema:mensalidade",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "fonte:https://github.com/cryptomator/cryptomator",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/cryptomator/cryptomator",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "fonte:https://github.com/restic/restic",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/restic/restic",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "fonte:https://github.com/haiwen/seafile",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/haiwen/seafile",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
+   "source": "fonte:https://github.com/nextcloud/server",
+   "target": "2026-12-18-nuvem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/nextcloud/server",
+   "target": "2026-12-18-nuvem-c3"
+  },
+  {
    "source": "2026-12-18-prova-c1",
    "target": "cta:PROVA"
   },
@@ -37960,6 +39622,18 @@
    "target": "2026-12-18-prova-c5"
   },
   {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-20-arte-c1"
+  },
+  {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "fonte:https://github.com/excalidraw/excalidraw",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
    "source": "fonte:https://github.com/zotero/zotero",
    "target": "2026-12-18-prova-c2"
   },
@@ -37974,6 +39648,258 @@
   {
    "source": "fonte:https://github.com/zotero/zotero",
    "target": "2026-12-18-prova-c5"
+  },
+  {
+   "source": "2026-12-18-stream-c1",
+   "target": "cta:NETFLIX"
+  },
+  {
+   "source": "2026-12-18-stream-c1",
+   "target": "tema:Spotify"
+  },
+  {
+   "source": "cta:NETFLIX",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "cta:NETFLIX",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "tema:Spotify",
+   "target": "2026-12-18-stream-c2"
+  },
+  {
+   "source": "tema:Spotify",
+   "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "2026-12-19-tv-c1",
+   "target": "tema:controle"
+  },
+  {
+   "source": "2026-12-19-tv-c1",
+   "target": "fonte:https://github.com/streamlink/streamlink"
+  },
+  {
+   "source": "tema:controle",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "tema:controle",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/streamlink/streamlink",
+   "target": "2026-12-19-tv-c2"
+  },
+  {
+   "source": "fonte:https://github.com/streamlink/streamlink",
+   "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "2026-12-20-arte-c1",
+   "target": "tema:Canva"
+  },
+  {
+   "source": "2026-12-20-arte-c1",
+   "target": "tema:Photoshop"
+  },
+  {
+   "source": "2026-12-20-arte-c1",
+   "target": "fonte:https://github.com/GNOME/gimp"
+  },
+  {
+   "source": "tema:Canva",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "tema:Canva",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "tema:Photoshop",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "tema:Photoshop",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "fonte:https://github.com/GNOME/gimp",
+   "target": "2026-12-20-arte-c2"
+  },
+  {
+   "source": "fonte:https://github.com/GNOME/gimp",
+   "target": "2026-12-20-arte-c3"
+  },
+  {
+   "source": "2026-12-20-navegador-c1",
+   "target": "cta:NAVEGADOR"
+  },
+  {
+   "source": "2026-12-20-navegador-c1",
+   "target": "tema:anúncio"
+  },
+  {
+   "source": "cta:NAVEGADOR",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "cta:NAVEGADOR",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "tema:anúncio",
+   "target": "2026-12-20-navegador-c2"
+  },
+  {
+   "source": "tema:anúncio",
+   "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "2026-12-21-kit-mensagem-c1",
+   "target": "tema:mensagem"
+  },
+  {
+   "source": "2026-12-21-kit-mensagem-c1",
+   "target": "tema:texto"
+  },
+  {
+   "source": "2026-12-21-kit-mensagem-c1",
+   "target": "fonte:https://github.com/languagetool-org/languagetool"
+  },
+  {
+   "source": "tema:mensagem",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "tema:mensagem",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "tema:texto",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "tema:texto",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "fonte:https://github.com/languagetool-org/languagetool",
+   "target": "2026-12-21-kit-mensagem-c2"
+  },
+  {
+   "source": "fonte:https://github.com/languagetool-org/languagetool",
+   "target": "2026-12-21-kit-mensagem-c3"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "cta:REUNIAO"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "tema:Zoom"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "tema:reunião"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "tema:aula online"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "tema:live"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "fonte:https://github.com/bigbluebutton/bigbluebutton"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "fonte:https://github.com/element-hq/element-web"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "fonte:https://github.com/mattermost/mattermost"
+  },
+  {
+   "source": "2026-12-21-zoom-c1",
+   "target": "fonte:https://github.com/jitsi/jitsi-meet"
+  },
+  {
+   "source": "cta:REUNIAO",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "cta:REUNIAO",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "tema:Zoom",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "tema:Zoom",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "tema:reunião",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "tema:reunião",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "tema:aula online",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "tema:aula online",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "tema:live",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "tema:live",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "fonte:https://github.com/bigbluebutton/bigbluebutton",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "fonte:https://github.com/bigbluebutton/bigbluebutton",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "fonte:https://github.com/element-hq/element-web",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "fonte:https://github.com/element-hq/element-web",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "fonte:https://github.com/mattermost/mattermost",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "fonte:https://github.com/mattermost/mattermost",
+   "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "fonte:https://github.com/jitsi/jitsi-meet",
+   "target": "2026-12-21-zoom-c2"
+  },
+  {
+   "source": "fonte:https://github.com/jitsi/jitsi-meet",
+   "target": "2026-12-21-zoom-c3"
   }
  ]
 }

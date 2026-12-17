@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Jellyfin: github.com/jellyfin/jellyfin
+2. Kodi: github.com/xbmc/xbmc
+3. Navidrome: github.com/navidrome/navidrome
+4. mpv: github.com/mpv-player/mpv
+5. Audiobookshelf: github.com/advplyr/audiobookshelf
+
+Passo a passo pra montar sua netflix e seu spotify em casa. Projetos independentes, sem ligação com Netflix ou Spotify; só com vídeo e música que são seus, nunca pirataria.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

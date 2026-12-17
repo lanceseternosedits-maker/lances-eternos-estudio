@@ -1,0 +1,10 @@
+Aqui estão os links:
+2. Ollama: github.com/ollama/ollama
+3. Whisper: github.com/openai/whisper
+4. LibreTranslate: github.com/LibreTranslate/LibreTranslate
+5. Anki: github.com/ankitects/anki
+Professor de inglês: assistente do kit Super Assistente de IA (pago).
+
+. Projetos independentes; o assistente nº 1 é do kit (pago).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "NETFLIX",
+ "tese": "Seus vídeos e músicas parados no PC? Cinco programas grátis viram o seu streaming.",
+ "conceito": "contagem 5→1: o que a Netflix e o Spotify não queriam (streaming próprio); sala de cinema em casa com sofá e prateleira de discos, mascote de pipoca",
+ "brinde": "Links dos 5 + passo a passo pra montar sua Netflix e seu Spotify em casa",
+ "fontes": [
+  "https://github.com/advplyr/audiobookshelf",
+  "https://github.com/mpv-player/mpv",
+  "https://github.com/navidrome/navidrome",
+  "https://github.com/xbmc/xbmc",
+  "https://github.com/jellyfin/jellyfin"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Audiobookshelf 15.351, mpv 38.636, Navidrome 25.381, Kodi 21.638, Jellyfin 60.593; total 161.599.",
+ "obs": "Projetos independentes, sem ligação com Netflix ou Spotify; só com vídeo e música que são seus, nunca pirataria.",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "a) placa de madeira",
+  "nome": "a) crachá com nome",
+  "contador": "a) fichas empilhando",
+  "legenda": "a) caixa creme palavra por palavra",
+  "transicao": "a) deslizar de cortina",
+  "camera": "a) travelling lento",
+  "fechamento": "a) caixa de comentário digitando",
+  "tipografia": "b) Inter",
+  "mascote": "com balde de pipoca na cabeça",
+  "cenario": "sala de cinema em casa com sofá vermelho e prateleira de discos"
+ },
+ "palavras": 97,
+ "duracao_estimada_s": 34.0,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE A NETFLIX NÃO QUERIA",
+   "fala": "Seus vídeos e músicas parados no PC? Cinco programas grátis viram o seu streaming.",
+   "legenda": "Seus vídeos e músicas parados no PC? Cinco programas grátis viram o seu streaming.",
+   "visual": "O QUE A NETFLIX NÃO QUERIA: sala de cinema em casa com sofá e prateleira de discos, mascote de pipoca",
+   "itens": "stream-c3",
+   "etiqueta": [
+    "O QUE A NETFLIX NÃO QUERIA",
+    "+161 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 É A SUA PRÓPRIA NETFLIX"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Audiobookshelf",
+   "fala": "Quinto: Audiobookshelf. Ouve seus audiolivros e podcasts num app só seu.",
+   "legenda": "Quinto: Audiobookshelf. Ouve seus audiolivros e podcasts num app só seu.",
+   "visual": "tela grande mostrando Audiobookshelf",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "advplyr/audiobookshelf",
+   "estrelas": 15351
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "mpv",
+   "fala": "Quarto: mpv. Toca qualquer vídeo do seu PC, sem anúncio.",
+   "legenda": "Quarto: mpv. Toca qualquer vídeo do seu PC, sem anúncio.",
+   "visual": "tela grande mostrando mpv",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mpv-player/mpv",
+   "estrelas": 38636
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Navidrome",
+   "fala": "Terceiro: Navidrome. Vira o seu Spotify, com as músicas que você tem. Essa é legalzinha… comenta NETFLIX, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Navidrome. Vira o seu Spotify, com as músicas que você tem. Essa é legalzinha… comenta NETFLIX, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando Navidrome",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "navidrome/navidrome",
+   "estrelas": 25381
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Kodi",
+   "fala": "Segundo: Kodi. Transforma a TV numa central de vídeos e músicas.",
+   "legenda": "Segundo: Kodi. Transforma a TV numa central de vídeos e músicas.",
+   "visual": "tela grande mostrando Kodi",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "xbmc/xbmc",
+   "estrelas": 21638
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Jellyfin",
+   "fala": "E o primeiro: Jellyfin. Vira a sua Netflix, com os vídeos que você já tem.",
+   "legenda": "E o primeiro: Jellyfin. Vira a sua Netflix, com os vídeos que você já tem.",
+   "visual": "tela grande mostrando Jellyfin",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jellyfin/jellyfin",
+   "estrelas": 60593
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta NETFLIX e me segue. Quantos streamings você paga por mês?",
+   "legenda": "Comenta NETFLIX e me segue. Quantos streamings você paga por mês?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

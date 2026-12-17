@@ -1,0 +1,10 @@
+Aqui estão os links:
+1. Penpot: github.com/penpot/penpot
+2. Excalidraw: github.com/excalidraw/excalidraw
+3. Krita: github.com/KDE/krita
+4. GIMP: github.com/GNOME/gimp
+5. rembg: github.com/danielgatis/rembg
+
+Passo a passo pra fazer um post sem pagar nada. Projetos independentes, sem ligação com Canva ou Adobe; o rembg pede um pouco de instalação.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando.

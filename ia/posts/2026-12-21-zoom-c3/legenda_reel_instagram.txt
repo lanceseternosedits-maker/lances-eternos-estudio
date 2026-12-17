@@ -1,0 +1,20 @@
+Comenta REUNIAO que eu te mando os links. 💬
+
+Reunião, aula e live sem pagar nada? Cinco programas grátis fazem tudo isso.
+
+5º BigBlueButton: Dá aula online numa sala virtual.
+4º Element: Chat e chamada de vídeo, sem anúncio.
+3º Mattermost: Chat de equipe, parecido com o Slack.
+2º OBS Studio: Grava e transmite a tela ao vivo.
+1º Jitsi Meet: Reunião de vídeo grátis, sem criar conta.
+
+⚠️ Projetos independentes, sem ligação com o Zoom; alguns pedem servidor próprio, e o Jitsi tem sala pública pronta.
+
+💬 Comenta REUNIAO e me segue. Deixa o like e manda pra um amigo.
+
+Quantas reuniões você faz por semana? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 17/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#zoom #reuniao #homeoffice #gratis #tecnologia

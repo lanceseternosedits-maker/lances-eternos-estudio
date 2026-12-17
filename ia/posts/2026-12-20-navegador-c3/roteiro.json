@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "NAVEGADOR",
+ "tese": "Seu navegador te mostra anúncio e rastreia você. Cinco programas grátis resolvem.",
+ "conceito": "contagem 5→1: o que o seu navegador não queria (sem propaganda); lavanderia com janelas de navegador penduradas, mascote de avental",
+ "brinde": "Links dos 5 + passo a passo pra limpar seu navegador em 5 minutos",
+ "fontes": [
+  "https://github.com/darkreader/darkreader",
+  "https://github.com/brave/brave-browser",
+  "https://github.com/ajayyy/SponsorBlock",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/gorhill/uBlock"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): Dark Reader 22.692, Brave 24.507, SponsorBlock 14.367, Bitwarden 14.452, uBlock Origin 70.306; total 146.324.",
+ "obs": "Projetos independentes, sem ligação com Google ou YouTube; confira a versão certa pro seu navegador.",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "a) etiqueta de mala",
+  "nome": "c) letreiro de loja",
+  "contador": "a) cartas de baralho",
+  "legenda": "b) faixa branca e dourada",
+  "transicao": "a) deslizar de cortina",
+  "camera": "a) travelling lento",
+  "fechamento": "b) cartão da DM chegando",
+  "tipografia": "a) Space Grotesk",
+  "mascote": "de luvas amarelas e espanador",
+  "cenario": "lavanderia branca com varal de janelas de navegador"
+ },
+ "palavras": 81,
+ "duracao_estimada_s": 28.4,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O SEU NAVEGADOR NÃO QUERIA",
+   "fala": "Seu navegador te mostra anúncio e rastreia você. Cinco programas grátis resolvem.",
+   "legenda": "Seu navegador te mostra anúncio e rastreia você. Cinco programas grátis resolvem.",
+   "visual": "O QUE O SEU NAVEGADOR NÃO QUERIA: lavanderia com janelas de navegador penduradas, mascote de avental",
+   "itens": "navegador-c3",
+   "etiqueta": [
+    "O QUE O SEU NAVEGADOR NÃO QUERIA",
+    "+146 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 LIMPA A PROPAGANDA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Dark Reader",
+   "fala": "Quinto: Dark Reader. Põe tema escuro em qualquer site.",
+   "legenda": "Quinto: Dark Reader. Põe tema escuro em qualquer site.",
+   "visual": "tela grande mostrando Dark Reader",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "darkreader/darkreader",
+   "estrelas": 22692
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Brave",
+   "fala": "Quarto: Brave. Navegador que já vem bloqueando anúncio.",
+   "legenda": "Quarto: Brave. Navegador que já vem bloqueando anúncio.",
+   "visual": "tela grande mostrando Brave",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "brave/brave-browser",
+   "estrelas": 24507
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "SponsorBlock",
+   "fala": "Terceiro: SponsorBlock. Pula patrocínio dentro dos vídeos do YouTube. Essa é legalzinha… comenta NAVEGADOR, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: SponsorBlock. Pula patrocínio dentro dos vídeos do YouTube. Essa é legalzinha… comenta NAVEGADOR, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando SponsorBlock",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "ajayyy/SponsorBlock",
+   "estrelas": 14367
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Bitwarden",
+   "fala": "Segundo: Bitwarden. Guarda todas as suas senhas num cofre grátis.",
+   "legenda": "Segundo: Bitwarden. Guarda todas as suas senhas num cofre grátis.",
+   "visual": "tela grande mostrando Bitwarden",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bitwarden/clients",
+   "estrelas": 14452
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "uBlock Origin",
+   "fala": "E o primeiro: uBlock Origin. Bloqueia anúncio e rastreador.",
+   "legenda": "E o primeiro: uBlock Origin. Bloqueia anúncio e rastreador.",
+   "visual": "tela grande mostrando uBlock Origin",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "gorhill/uBlock",
+   "estrelas": 70306
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta NAVEGADOR e me segue. Quantas senhas você lembra de cabeça?",
+   "legenda": "Comenta NAVEGADOR e me segue. Quantas senhas você lembra de cabeça?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

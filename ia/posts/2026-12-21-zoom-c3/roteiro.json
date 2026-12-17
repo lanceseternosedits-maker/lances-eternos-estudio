@@ -1,0 +1,140 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "REUNIAO",
+ "tese": "Reunião, aula e live sem pagar nada? Cinco programas grátis fazem tudo isso.",
+ "conceito": "contagem 5→1: o que o Zoom não queria (reunião grátis); sala de reunião com mesa redonda e telas, mascote de gravata",
+ "brinde": "Links dos 5 + passo a passo pra abrir uma reunião grátis em 1 minuto",
+ "fontes": [
+  "https://github.com/bigbluebutton/bigbluebutton",
+  "https://github.com/element-hq/element-web",
+  "https://github.com/mattermost/mattermost",
+  "https://github.com/obsproject/obs-studio",
+  "https://github.com/jitsi/jitsi-meet"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 17/12/2026): BigBlueButton 9.305, Element 13.709, Mattermost 39.871, OBS Studio 81.081, Jitsi Meet 30.440; total 174.406.",
+ "obs": "Projetos independentes, sem ligação com o Zoom; alguns pedem servidor próprio, e o Jitsi tem sala pública pronta.",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "a) placa de madeira",
+  "nome": "a) crachá com nome",
+  "contador": "a) fichas empilhando",
+  "legenda": "a) caixa creme palavra por palavra",
+  "transicao": "a) deslizar de cortina",
+  "camera": "a) travelling lento",
+  "fechamento": "a) caixa de comentário digitando",
+  "tipografia": "b) Inter",
+  "mascote": "de gravata torta, com um fone de ouvido",
+  "cenario": "sala de reunião com mesa redonda, telas na parede e vidro ao fundo"
+ },
+ "palavras": 85,
+ "duracao_estimada_s": 29.8,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "O QUE O ZOOM NÃO QUERIA",
+   "fala": "Reunião, aula e live sem pagar nada? Cinco programas grátis fazem tudo isso.",
+   "legenda": "Reunião, aula e live sem pagar nada? Cinco programas grátis fazem tudo isso.",
+   "visual": "O QUE O ZOOM NÃO QUERIA: sala de reunião com mesa redonda e telas, mascote de gravata",
+   "itens": "reuniao-c3",
+   "etiqueta": [
+    "O QUE O ZOOM NÃO QUERIA",
+    "+174 MIL ESTRELAS SOMADAS",
+    "E O Nº 1 ABRE A REUNIÃO SEM CONTA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "BigBlueButton",
+   "fala": "Quinto: BigBlueButton. Dá aula online numa sala virtual.",
+   "legenda": "Quinto: BigBlueButton. Dá aula online numa sala virtual.",
+   "visual": "tela grande mostrando BigBlueButton",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "bigbluebutton/bigbluebutton",
+   "estrelas": 9305
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Element",
+   "fala": "Quarto: Element. Chat e chamada de vídeo, sem anúncio.",
+   "legenda": "Quarto: Element. Chat e chamada de vídeo, sem anúncio.",
+   "visual": "tela grande mostrando Element",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "element-hq/element-web",
+   "estrelas": 13709
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Mattermost",
+   "fala": "Terceiro: Mattermost. Chat de equipe, parecido com o Slack. Essa é legalzinha… comenta REUNIAO, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Mattermost. Chat de equipe, parecido com o Slack. Essa é legalzinha… comenta REUNIAO, deixa o like e manda pra um amigo.",
+   "visual": "tela grande mostrando Mattermost",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "mattermost/mattermost",
+   "estrelas": 39871
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "OBS Studio",
+   "fala": "Segundo: OBS Studio. Grava e transmite a tela ao vivo.",
+   "legenda": "Segundo: OBS Studio. Grava e transmite a tela ao vivo.",
+   "visual": "tela grande mostrando OBS Studio",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "obsproject/obs-studio",
+   "estrelas": 81081
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Jitsi Meet",
+   "fala": "E o primeiro: Jitsi Meet. Reunião de vídeo grátis, sem criar conta.",
+   "legenda": "E o primeiro: Jitsi Meet. Reunião de vídeo grátis, sem criar conta.",
+   "visual": "tela grande mostrando Jitsi Meet",
+   "sfx": [
+    {
+     "t": 0.0,
+     "som": "glitch",
+     "g": 0.5
+    }
+   ],
+   "repo": "jitsi/jitsi-meet",
+   "estrelas": 30440
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta REUNIAO e me segue. Quantas reuniões você faz por semana?",
+   "legenda": "Comenta REUNIAO e me segue. Quantas reuniões você faz por semana?",
+   "visual": "caixa de comentário digitando a palavra + cartão da DM; loop pro 1º quadro"
+  }
+ ]
+}

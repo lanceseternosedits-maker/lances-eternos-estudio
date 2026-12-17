@@ -1,0 +1,20 @@
+Comenta NUVEM que eu te mando os links. 💬
+
+Você paga mensalidade pra guardar arquivo? Cinco programas grátis fazem a sua nuvem.
+
+5º Cryptomator: Tranca seus arquivos com senha antes de ir pra nuvem.
+4º rclone: Copia arquivos entre qualquer nuvem e o seu PC.
+3º restic: Faz o backup do seu computador sozinho.
+2º Seafile: Guarda e divide arquivos na sua própria nuvem.
+1º Nextcloud: Cria o seu Google Drive, na sua casa.
+
+⚠️ Projetos independentes, sem ligação com Google ou Dropbox; guardar em casa pede um PC ou servidor seu e backup.
+
+💬 Comenta NUVEM e me segue. Deixa o like e manda pra um amigo.
+
+Quantas fotos e arquivos você tem na nuvem hoje? 👇
+
+Fonte: repositórios no GitHub (estrelas conferidas em 17/12/2026). Projetos independentes, sem ligação com as empresas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#googledrive #dropbox #backup #nuvem #gratis
