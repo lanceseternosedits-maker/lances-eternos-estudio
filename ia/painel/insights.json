@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-17 07:40",
+ "em": "2026-12-17 19:40",
  "leitura": "metricool_2026-12-17.json",
- "resumo": "Terceira leitura seguida sem post novo: os mesmos 15 Reels de 10–14/12 só andaram +1 view (COMPUTADOR 390, PLACA 307; mediana segue 143) e o último Reel saiu há ~60 h. As conclusões de 16/12 seguem valendo; o gargalo continua sendo a fila de publicação, não o roteiro.",
+ "resumo": "Quarta leitura seguida sem post novo: os 15 Reels de 10–14/12 não mudaram nenhuma view desde a manhã (WINDOWS 734, COMPUTADOR 390, PLACA 307; mediana 143) e o último Reel saiu há ~72 h. Nada mudou nas conclusões; o gargalo segue sendo a fila de publicação vazia, não o roteiro.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~60 h e fila vazia",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; nada em 15, 16 nem até 07h40 de 17/12. Em painel/publicacoes.json o último agendamento continua 14/12 19h45 (story). Entre 16/12 19:38 e agora, os 15 Reels mudaram no máximo 1 view.",
+   "titulo": "Sem Reel novo há ~72 h e fila vazia",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; nada em 15, 16 nem 17/12 até 19h40. Em painel/publicacoes.json o último agendamento segue 14/12 19h45 (story). Entre 07:40 e 19:40 de hoje os 15 Reels não ganharam nenhuma view; no TikTok só +1 view em 3 vídeos.",
    "acao": "Prioridade da próxima rodada: encher a fila com os temas de dor de massa + marca grande. Cada dia parado esfria a conta e o analista fica sem dado novo."
   },
   {
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 143 no Instagram; 2 curtidas no total. Nenhum vídeo andou desde 16/12.",
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 143 no Instagram; 2 curtidas no total. Hoje só SEGUNDA, COMPUTADOR e DEVIA ganharam +1 view cada.",
    "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
   }
  ],
