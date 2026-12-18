@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-18 07:39",
+ "gerado_em": "2026-12-18 19:39",
  "leitura": "metricool_2026-12-18.json",
- "lido_em": "2026-12-18 07:45",
+ "lido_em": "2026-12-18 19:42",
  "periodo": [
   "2026-12-04",
   "2026-12-18"
@@ -14,7 +14,7 @@
   "envios": 25,
   "comentarios": 34,
   "mediana_views_ig": 143,
-  "views_tiktok_video": 245,
+  "views_tiktok_video": 247,
   "mediana_tiktok_video": 8,
   "mediana_tiktok_fotos": null
  },
@@ -112,7 +112,7 @@
    "salvar_pct": 2.2,
    "enviar_pct": 1.9,
    "comentar_pct": 0.4,
-   "tiktok_views": 12,
+   "tiktok_views": 14,
    "vs_mediana": 2.2
   },
   {
@@ -453,7 +453,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 42.2,
+    "idade_mediana_dias": 42.7,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -505,7 +505,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 37.9,
+    "idade_mediana_dias": 38.4,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -561,7 +561,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 30.3,
+    "idade_mediana_dias": 30.8,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -609,7 +609,7 @@
     "enviar_pct": 1.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 42.5,
-    "idade_mediana_dias": 5.8,
+    "idade_mediana_dias": 6.3,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
@@ -630,9 +630,9 @@
       "mediana_views": 143
      }
     },
-    "tiktok_videos": 15,
-    "tiktok_views": 245,
-    "tiktok_mediana": 8
+    "tiktok_videos": 30,
+    "tiktok_views": 492,
+    "tiktok_mediana": 8.0
    }
   ],
   "dias": [
@@ -767,7 +767,7 @@
  "tiktok": [
   {
    "titulo": "5 projetos grátis de IA na placa Nvidia",
-   "views": 12,
+   "views": 14,
    "foto": false,
    "pasta": "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia"
   },

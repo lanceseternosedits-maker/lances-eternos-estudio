@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-18 07:45",
+ "em": "2026-12-18 19:42",
  "leitura": "metricool_2026-12-18.json",
- "resumo": "Quinta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~84 h) e os 15 Reels de 10–14/12 ganharam só +0 a +2 views cada desde ontem à noite (WINDOWS 735, COMPUTADOR 391, PLACA 309; mediana 143). Nenhuma conclusão mudou; o gargalo segue sendo publicar, e os temas de 18–21/12 que já têm pasta precisam virar post para termos dado novo.",
+ "resumo": "Sexta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~96 h) e os 15 Reels de 10–14/12 não ganharam nenhuma view desde a manhã (WINDOWS 735, COMPUTADOR 391, PLACA 309; mediana 143). Nenhuma conclusão mudou; o gargalo segue sendo publicar, e os temas de 18–21/12 que já têm pasta precisam virar post para termos dado novo.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~84 h",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15, 16, 17 nem 18/12 até 07h45. Desde 17/12 19h40 os 15 Reels somaram +11 views (PLACA 307→309, SEGUNDA 132→134, ESTUDIO 65→66, KIT 139→140, COMPUTADOR 390→391, WINDOWS 734→735); TikTok parado (0 view nova em 15 vídeos). A cópia painel/publicacoes.json é de 09/12 e não mostra agendamento depois de 14/12.",
+   "titulo": "Sem Reel novo há ~96 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15 a 18/12 até 19h42. Desde a leitura de 07h45 os 15 Reels ficaram exatamente iguais (0 view, 0 salvo novo: WINDOWS 735, COMPUTADOR 391, ANDROID 388, PLACA 309); no TikTok só o PLACA de 14/12 mexeu (12→14 views). Os Reels de dezembro já pararam de crescer.",
    "acao": "Levar a publicação os temas de 18–21/12 que já têm pasta (prova, stream, tv, kit-inglês, arte, navegador, zoom; hoje ainda em candidatas c1–c3) começando pelo horário da manhã; sem post novo o analista não tem o que medir."
   },
   {
