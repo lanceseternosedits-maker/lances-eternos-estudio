@@ -1,31 +1,31 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-17 19:40",
- "leitura": "metricool_2026-12-17.json",
- "resumo": "Quarta leitura seguida sem post novo: os 15 Reels de 10–14/12 não mudaram nenhuma view desde a manhã (WINDOWS 734, COMPUTADOR 390, PLACA 307; mediana 143) e o último Reel saiu há ~72 h. Nada mudou nas conclusões; o gargalo segue sendo a fila de publicação vazia, não o roteiro.",
+ "em": "2026-12-18 07:45",
+ "leitura": "metricool_2026-12-18.json",
+ "resumo": "Quinta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~84 h) e os 15 Reels de 10–14/12 ganharam só +0 a +2 views cada desde ontem à noite (WINDOWS 735, COMPUTADOR 391, PLACA 309; mediana 143). Nenhuma conclusão mudou; o gargalo segue sendo publicar, e os temas de 18–21/12 que já têm pasta precisam virar post para termos dado novo.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~72 h e fila vazia",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; nada em 15, 16 nem 17/12 até 19h40. Em painel/publicacoes.json o último agendamento segue 14/12 19h45 (story). Entre 07:40 e 19:40 de hoje os 15 Reels não ganharam nenhuma view; no TikTok só +1 view em 3 vídeos.",
-   "acao": "Prioridade da próxima rodada: encher a fila com os temas de dor de massa + marca grande. Cada dia parado esfria a conta e o analista fica sem dado novo."
+   "titulo": "Sem Reel novo há ~84 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15, 16, 17 nem 18/12 até 07h45. Desde 17/12 19h40 os 15 Reels somaram +11 views (PLACA 307→309, SEGUNDA 132→134, ESTUDIO 65→66, KIT 139→140, COMPUTADOR 390→391, WINDOWS 734→735); TikTok parado (0 view nova em 15 vídeos). A cópia painel/publicacoes.json é de 09/12 e não mostra agendamento depois de 14/12.",
+   "acao": "Levar a publicação os temas de 18–21/12 que já têm pasta (prova, stream, tv, kit-inglês, arte, navegador, zoom; hoje ainda em candidatas c1–c3) começando pelo horário da manhã; sem post novo o analista não tem o que medir."
   },
   {
    "tipo": "fazer_mais",
    "titulo": "Dor de massa + marca grande no gancho",
-   "evidencia": "WINDOWS (propaganda no Windows) 734 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 390, 12 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 307, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 65, SKILLS 95.",
+   "evidencia": "WINDOWS (propaganda no Windows) 735 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 391, 12 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 309, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 66, SKILLS 95.",
    "acao": "1ª frase com incômodo que todo mundo tem (mensalidade, propaganda, programa pago) e marca grande no 1º quadro; evitar dor de nicho."
   },
   {
    "tipo": "alerta",
    "titulo": "Repetição: PLACA relativiza, mas a regra fica",
-   "evidencia": "PLACA 14/12 repetiu Ollama/llama.cpp do PLACA de 12/12 e mesmo assim fez 307 (o de 12/12 fez 143). Já SEGUNDA (programas do DEVIA) 132 e 1 salvo, CLIPE 130 e 0 salvos, EDITAR 108.",
+   "evidencia": "PLACA 14/12 repetiu Ollama/llama.cpp do PLACA de 12/12 e mesmo assim fez 309 (o de 12/12 fez 143). Já SEGUNDA (programas do DEVIA) 134 e 1 salvo, CLIPE 130 e 0 salvos, EDITAR 108.",
    "acao": "Manter: nada de programa repetido em 14 dias. Exceção possível a testar: mesmo tema com gancho bem melhor (PLACA ganhou pelo gancho \"mensalidade\")."
   },
   {
    "tipo": "testar",
    "titulo": "Manhã (06h–09h) segue na frente",
-   "evidencia": "Mediana de views por faixa: manhã 388 (WINDOWS 734, COMPUTADOR 390, ANDROID 388, SEGUNDA 132, SKILLS 95), tarde 139 (GOOGLE 199, PLACA 143, KIT 139, EDITAR 108, ESTUDIO 65), noite 144 (PLACA 307, GTA 148, DEVIA 144, CLIPE 130, KIT 32).",
+   "evidencia": "Mediana de views por faixa: manhã 388 (WINDOWS 735, COMPUTADOR 391, ANDROID 388, SEGUNDA 134, SKILLS 95), tarde 140 (GOOGLE 199, PLACA 143, KIT 140, EDITAR 108, ESTUDIO 66), noite 144 (PLACA 309, GTA 148, DEVIA 144, CLIPE 130, KIT 32).",
    "acao": "Tema mais forte do dia às 06h–09h; ainda há mistura de tema e horário, então mais 1 semana antes de mudar a grade."
   },
   {
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 143 no Instagram; 2 curtidas no total. Hoje só SEGUNDA, COMPUTADOR e DEVIA ganharam +1 view cada.",
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 143 no Instagram; 2 curtidas no total. Nenhum vídeo ganhou view desde a leitura de ontem à noite.",
    "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
   }
  ],
