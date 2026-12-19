@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-19 07:45",
+ "em": "2026-12-19 19:42",
  "leitura": "metricool_2026-12-19.json",
- "resumo": "Sétima leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~108 h) e os 15 Reels de 10–14/12 seguem praticamente parados desde ontem (WINDOWS 735→736, PLACA 12/12 143→144, PLACA 14/12 309→310; mediana 144). Nenhuma conclusão mudou; o gargalo continua sendo publicar.",
+ "resumo": "Oitava leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~120 h) e nenhum número dos 15 Reels e 15 TikToks de 10–14/12 mudou desde a leitura das 07h45 (WINDOWS 736, mediana 144; TikTok mediana 8). Nenhuma conclusão mudou; o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~108 h",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 19/12 07h45. Desde a leitura de ontem à noite só 3 Reels ganharam 1 view cada (WINDOWS 736, PLACA 310, PLACA 12/12 144); 0 salvo novo; TikTok idêntico (15 vídeos, mediana 8).",
+   "titulo": "Sem Reel novo há ~120 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 19/12 19h40. Entre 07h45 e 19h40 de hoje nenhum dos 15 Reels ganhou view, salvo ou envio (WINDOWS 736, COMPUTADOR 391, ANDROID 388, PLACA 310); TikTok idêntico (mediana 8).",
    "acao": "Levar a publicação os temas de 18–21/12 que já têm pasta (prova, stream, tv, kit-inglês, arte, navegador, zoom; hoje ainda em candidatas c1–c3) começando pelo horário da manhã; sem post novo o analista não tem o que medir."
   },
   {
