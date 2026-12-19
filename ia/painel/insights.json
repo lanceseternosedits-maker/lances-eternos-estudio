@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-18 19:42",
- "leitura": "metricool_2026-12-18.json",
- "resumo": "Sexta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~96 h) e os 15 Reels de 10–14/12 não ganharam nenhuma view desde a manhã (WINDOWS 735, COMPUTADOR 391, PLACA 309; mediana 143). Nenhuma conclusão mudou; o gargalo segue sendo publicar, e os temas de 18–21/12 que já têm pasta precisam virar post para termos dado novo.",
+ "em": "2026-12-19 07:45",
+ "leitura": "metricool_2026-12-19.json",
+ "resumo": "Sétima leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~108 h) e os 15 Reels de 10–14/12 seguem praticamente parados desde ontem (WINDOWS 735→736, PLACA 12/12 143→144, PLACA 14/12 309→310; mediana 144). Nenhuma conclusão mudou; o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~96 h",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15 a 18/12 até 19h42. Desde a leitura de 07h45 os 15 Reels ficaram exatamente iguais (0 view, 0 salvo novo: WINDOWS 735, COMPUTADOR 391, ANDROID 388, PLACA 309); no TikTok só o PLACA de 14/12 mexeu (12→14 views). Os Reels de dezembro já pararam de crescer.",
+   "titulo": "Sem Reel novo há ~108 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 19/12 07h45. Desde a leitura de ontem à noite só 3 Reels ganharam 1 view cada (WINDOWS 736, PLACA 310, PLACA 12/12 144); 0 salvo novo; TikTok idêntico (15 vídeos, mediana 8).",
    "acao": "Levar a publicação os temas de 18–21/12 que já têm pasta (prova, stream, tv, kit-inglês, arte, navegador, zoom; hoje ainda em candidatas c1–c3) começando pelo horário da manhã; sem post novo o analista não tem o que medir."
   },
   {
@@ -31,13 +31,13 @@
   {
    "tipo": "corrigir",
    "titulo": "Gancho e retenção ainda baixos",
-   "evidencia": "Mediana de 42,5% passa dos 3 s; piores: EDITAR 21,3%, DEVIA 27,6%, CLIPE 28,1%, SKILLS 28,9%. Quem fica vê ~20% do vídeo; os 3 melhores têm tempo médio de 8,9 a 10,4 s contra 2,9–3,9 s dos piores.",
+   "evidencia": "Mediana de 42,2% passa dos 3 s; piores: EDITAR 21,3%, DEVIA 27,6%, CLIPE 28,1%, SKILLS 28,9%. Quem fica vê ~20% do vídeo; os 3 melhores têm tempo médio de 8,9 a 10,4 s contra 2,9–3,9 s dos piores.",
    "acao": "Mostrar o resultado (Windows limpo, YouTube sem anúncio) no 1º segundo e trazer o item nº 1 mais cedo; CTA na nº 3."
   },
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 143 no Instagram; 2 curtidas no total. Nenhum vídeo ganhou view desde a leitura de ontem à noite.",
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 144 no Instagram; 2 curtidas no total. Nenhum vídeo ganhou view desde 18/12.",
    "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
   }
  ],
