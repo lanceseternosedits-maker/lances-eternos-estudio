@@ -1,10 +1,10 @@
 # Referências em alta (atualizado pelo agente de referências)
 
-Última atualização: **2026-12-18, ~04:10 (Brasília)** (janela: 11/12 a 18/12). **15 achados** (9 🆕, 3 ⚙️, 3 📜). **Foco do Vitor (13/11): Nvidia e GTA 6.**
+Última atualização: **2026-12-19, ~04:00 (Brasília)** (janela: 12/12 a 19/12). **15 achados** (9 🆕, 3 ⚙️, 3 📜). **Foco do Vitor (13/11): Nvidia e GTA 6.**
 
-**Novo desde 17/12:** (1) **Lutnick depôs ontem no Senado sobre a Nvidia**: foi uma **audiência pública de mais de 3 horas** (e não entrevista fechada, como eu tinha escrito ontem: **corrigido**); (2) os clones grátis do Skydive cresceram: **Freefall 27 mil★**, OpenSky 5 mil★ e um novo, **DeskDive**, 2,4 mil★ (funciona também em Windows e Linux); (3) a **Claude Duet** (agente que age sozinho) saiu da prévia e liga para planos Team em 17/12 (**1 fonte**); (4) **GTA 6: nada de novo e confirmado** em 11–18/12 além do Jogo do Ano (o último patch é de 8/12); nenhuma ferramenta nova de clipe achada.
+**Novo desde 18/12:** (1) os clones grátis do Skydive seguem crescendo: **Freefall 31 mil★**, OpenSky 5,8 mil★, DeskDive 3,5 mil★ e um novo, **divemakeup** (836★, 17/12, licença não padrão); (2) o **Claude Duet** agora tem **várias fontes** (Notebookcheck, Let's Data Science, TestingCatalog, Momentic: saiu da prévia, Pro/Max/Ultra/Team, sem custo extra segundo o título da FourWeekMBA; só títulos lidos); (3) **Gemini Agent grátis** saiu em 15/12, mas só em **EUA, Canadá, Austrália e Coreia do Sul** (fontes: TechRepublic, FourWeekMBA, ITWire; só títulos): **não vale para o Brasil**, fica de fora; (4) novo repositório **opentv** (1,5 mil★); (5) **Nvidia e GTA 6: nada novo confirmado** além do que está nos itens 6 e 7 (último patch do GTA 6: 8/12).
 
-> **Números:** estrelas, datas e licenças de repositórios vêm da **API de busca do GitHub, lida em 18/12**. READMEs não foram abertos: instalação, custo e qualidade **não testados**. Sem números de views. O conector Cloudflare **não estava disponível nesta rodada** (login expirado): o status da aba Equipe **não foi atualizado**.
+> **Números:** estrelas, datas e licenças de repositórios vêm da **API de busca do GitHub, lida em 19/12**. READMEs não foram abertos: instalação, custo e qualidade **não testados**. Sem números de views. O conector Cloudflare **não estava disponível nesta rodada** (login expirado, sem ferramenta na sessão): o status da aba Equipe **não foi atualizado**.
 
 ## Viralizando lá fora
 Ordem = prioridade sugerida.
@@ -12,14 +12,14 @@ Ordem = prioridade sugerida.
 ### 🆕 Novidades (9)
 
 1. **[🆕] OpenAI Skydive: o ChatGPT assume o seu computador por voz (e os clones grátis explodiram)**
-   - **O que é:** você pede por voz; ele clica, digita e troca de aplicativo na sua tela. **Freefall**, **OpenSky** e **DeskDive** são clones abertos; OpenSky e DeskDive dizem funcionar em Mac, Windows e Linux (descrição do repositório).
-   - **Prova:** **Freefall 27.274★**, criado em 15/12, MIT ([repo](https://github.com/walidboulanouar/freefall)); **OpenSky 5.084★**, criado em 14/12, MIT ([repo](https://github.com/saadkamal/opensky)); **DeskDive 2.474★**, criado em 15/12, Apache-2.0 ([repo](https://github.com/lymvista/DeskDive)) (API de busca, 18/12). Skydive: lançado em 14/12, só Mac, planos pagos ([StockAnalysis, 14/12](https://stockanalysis.com/news/openai-skydive-voice-computer-control/), lido em 17/12).
+   - **O que é:** você pede por voz; ele clica, digita e troca de aplicativo na sua tela. **Freefall**, **OpenSky** e **DeskDive** são clones abertos; OpenSky e DeskDive dizem funcionar em Mac, Windows e Linux (descrição do repositório); há também o **divemakeup** (836★, 17/12).
+   - **Prova:** **Freefall 31.468★**, criado em 15/12, MIT ([repo](https://github.com/walidboulanouar/freefall)); **OpenSky 5.830★**, criado em 14/12, MIT ([repo](https://github.com/saadkamal/opensky)); **DeskDive 3.539★**, criado em 15/12, Apache-2.0 ([repo](https://github.com/lymvista/DeskDive)) (API de busca, 19/12). Skydive: lançado em 14/12, só Mac, planos pagos ([StockAnalysis, 14/12](https://stockanalysis.com/news/openai-skydive-voice-computer-control/), lido em 17/12).
    - **Cuidados:** o Skydive é **pago**. Clones **não abertos nem testados**; dar controle da tela a programa novo tem risco (ler o código antes). "#1 alternativa" é frase do repositório, não fato.
    - **Brinde:** 5 tarefas chatas para delegar por voz + link dos clones com aviso de segurança.
 
 2. **[🆕] Claude Duet: o agente do Claude que age sozinho saiu da prévia**
    - **O que é:** olha seus apps conectados (email, agenda) e começa tarefas sem você pedir; avisa antes de ações importantes, como enviar email ou comprar.
-   - **Prova:** [newsletter AI Marketing Collective, 17/12](https://theaimarketingcollective.substack.com/p/google-began-rolling-out-its-gemini) (lida): saiu da prévia em 10/12; **Pro, Max, Ultra e Team**; iOS, Android, Mac e web; **fora de EEE, Reino Unido e Suíça** (Brasil não é excluído); liga para Team em 17/12. **Só 1 fonte, não achei no changelog oficial: confirmar antes de postar.**
+   - **Prova:** [newsletter AI Marketing Collective, 17/12](https://theaimarketingcollective.substack.com/p/google-began-rolling-out-its-gemini) (lida): saiu da prévia em 10/12; **Pro, Max, Ultra e Team**; iOS, Android, Mac e web; **fora de EEE, Reino Unido e Suíça** (Brasil não é excluído); liga para Team em 17/12. **Hoje achei mais fontes (só títulos: Notebookcheck, Let's Data Science, TestingCatalog, Momentic); ainda sem changelog oficial lido: confirmar planos e países antes de postar.**
    - **Cuidados:** **plano pago**; preço e limites não informados; "avisa antes" não vale para tarefa agendada.
    - **Brinde:** 5 coisas para pedir ao agente (resumo da manhã, triagem de email, lembrete de fatura) + aviso de aprovar o que ele pede.
 
@@ -54,18 +54,18 @@ Ordem = prioridade sugerida.
 
 8. **[🆕] ACE Music: música inteira no seu computador, de graça**
    - **O que faz:** transforma texto em música.
-   - **Prova:** **4.206★**, criado em 11/12, código Apache-2.0 ([repo](https://github.com/ACE-Music/ACE-Music-V1-Flash)) (busca, 18/12; eram 3.442 em 17/12); [explainx](https://explainx.ai/blog/ace-music-v1-flash-open-weight-local-music-8gb-vram-december-2026) (lido em 13/12): até ~10 min, 30 idiomas.
+   - **Prova:** **5.026★**, criado em 11/12, código Apache-2.0 ([repo](https://github.com/ACE-Music/ACE-Music-V1-Flash)) (busca, 19/12; eram 4.206 em 18/12); [explainx](https://explainx.ai/blog/ace-music-v1-flash-open-weight-local-music-8gb-vram-december-2026) (lido em 13/12): até ~10 min, 30 idiomas.
    - **Cuidados:** pede ~8 GB de vídeo ou Mac com chip Apple; **pesos com licença mais restrita**; português não testado.
    - **Brinde:** link + 3 pedidos prontos (vinheta de loja, parabéns, trilha).
 
-9. **[🆕] Skill grátis recria o estilo de vídeo de canais virais (Vox, Kurzgesagt, 3Blue1Brown)**
-   - **O que faz:** pacote para o agente de código produzir explicadores animados no estilo de mais de 100 canais de YouTube.
-   - **Prova:** **doorlessai/explainer-video, 3.312★** (eram 2.878 em 17/12), MIT ([repo](https://github.com/doorlessai/explainer-video)); criado em 6/12 (antes da janela); descrição lida na busca, 18/12.
-   - **Cuidados:** README não aberto, custo/instalação **não verificados**. Imitar **estilo** é permitido; não copiar logo, nome nem material de canal.
-   - **Brinde:** link + 3 temas para testar.
+9. **[🆕] opentv: alternativa aberta e grátis ao Higgsfield para vídeos curtos (dramas e quadrinhos animados)**
+   - **O que faz:** pacote aberto com mais de 200 modelos prontos de vídeo curto (mini-dramas e quadrinho animado) para usar com agente de código (descrição do repositório; **não verificado**).
+   - **Prova:** **nexu-io/opentv, 1.518★**, criado em 14/12, Apache-2.0 ([repo](https://github.com/nexu-io/opentv)) (API de busca, 19/12). Só a descrição foi lida.
+   - **Cuidados:** README não aberto; custo, instalação e qualidade **não verificados**; pode depender de serviços pagos. Modelos de "drama viral" não podem copiar obra de ninguém.
+   - **Brinde:** link + 3 ideias de vídeo curto para testar (só depois de abrir o repositório).
 
-**Reservas:** **Loyal 6GB** (assistente baseado em Qwen comprimido para 6,16 GB, roda local, Apache-2.0; **só 1 fonte**, The Neuron 17/12; bom para "IA local no PC" se confirmar), **cartoon-shorts-kit** (140★, 12/12, MIT, skill grátis do Claude Code para vídeos verticais animados; pouca estrela), GTA 6: rádio CircoLoco vira álbum em março de 2027 ([Collider, 13/12](https://collider.com/grand-theft-auto-6-new-album-release-march-2027/); sem dia exato), Gemini agent para empresas (Workspace, 9/12, fora da janela e sem preço), Claude: widget na tela inicial do celular e mover chats para projetos (14/12, beta Pro/Max/Ultra), banana3-25d-parallax, f-ck_data_brokers (só se servir para brasileiro), GPT-code-video-skills 1.095★ (descrição em chinês, não verificado).
-**Fora:** Gemini Titanium (cibersegurança, só parceiros), Perplexity Hydra, GCPU, Rust SDK da Anthropic (técnico), Gemini Live Duplex (desenvolvedor), Meta Muse (só EUA, beta), processo de 4 estados contra empresas de IA (política), chip da OpenAI "17x Nvidia" (alegação de 1 fonte), HKUDS/Game-Anything, vodka (Xbox: direitos), repositórios "GTA 6 PC" (ver item 12).
+**Reservas:** **explainer-video** (skill grátis para vídeos no estilo de canais explicadores, MIT, 3.312★ em 18/12; **não apareceu na busca de hoje**, estrelas não renovadas; criado em 6/12, fora da janela), **Loyal 6GB** (assistente baseado em Qwen comprimido para 6,16 GB, roda local, Apache-2.0; **só 1 fonte**, The Neuron 17/12; bom para "IA local no PC" se confirmar), **cartoon-shorts-kit** (140★, 12/12, MIT, skill grátis do Claude Code para vídeos verticais animados; pouca estrela), GTA 6: rádio CircoLoco vira álbum em março de 2027 ([Collider, 13/12](https://collider.com/grand-theft-auto-6-new-album-release-march-2027/); sem dia exato), Gemini agent para empresas (Workspace, 9/12, fora da janela e sem preço), Claude: widget na tela inicial do celular e mover chats para projetos (14/12, beta Pro/Max/Ultra), banana3-25d-parallax, f-ck_data_brokers (só se servir para brasileiro), GPT-code-video-skills 1.095★ (descrição em chinês, não verificado).
+**Fora:** Gemini Agent grátis (só EUA, Canadá, Austrália e Coreia do Sul), Gemini Titanium (cibersegurança, só parceiros), Perplexity Hydra, GCPU, Rust SDK da Anthropic (técnico), Gemini Live Duplex (desenvolvedor), Meta Muse (só EUA, beta), processo de 4 estados contra empresas de IA (política), chip da OpenAI "17x Nvidia" (alegação de 1 fonte), HKUDS/Game-Anything, vodka (Xbox: direitos), repositórios "GTA 6 PC" (ver item 12).
 
 ### ⚙️ Como funciona (3)
 
@@ -93,7 +93,7 @@ Intercalar categorias (nunca 2 novidades seguidas) e não repetir tema dos últi
 - **"Slides prontos num pedido"** (item 4). DM: "Comenta SLIDES".
 - **"GTA 6 levou o Oscar dos games"** (item 7). DM: "Comenta GTA".
 - **"Sua música, sem pagar"** (item 8; pede computador bom). DM: "Comenta MUSICA".
-- **"Vídeo estilo Vox, grátis"** (item 9; só após teste). DM: "Comenta VOX".
+- **"Estúdio de vídeo, grátis"** (item 9; só após abrir e testar o repositório). DM: "Comenta VIDEO".
 - ⚙️ **"Chip de jogo virou cérebro"** · **"A IA corta o seu lance"** · **"Esse GTA é golpe"**. 📜 **"Bilhões num só dia"** · **"Saiu e voltou rápido"** · **"Nasceu numa lanchonete"**.
 
 ## Ganchos que estão rendendo (rodada anterior, 04/11)
@@ -156,3 +156,5 @@ Adaptados da ideia dos posts acima, nunca traduzidos.
 - **17/12:** rodada com 7 buscas na web, 8 leituras de página (changelog do Claude, CBS, blog da ElevenLabs, digest de 15/12, Sports Digest, Tom's Guide sem notícia de dezembro, 2 falhas: dev.to e ABC/rev) e consultas na API de busca do GitHub (abrir repositório direto: negado). **Só títulos, não li os artigos:** CTV e The Loadout (Game Awards), Yahoo Finance sobre o Senado. **Não verificado:** o que Lutnick disse hoje, desconto do GTA 6 no PS5 (1 fonte), preço do Dubbing v2.5. Cloudflare recusou login: aba Equipe sem atualização.
 
 - **18/12:** rodada com 9 buscas na web (Nvidia x3, GTA 6 x3, Anthropic/OpenAI/Google x3), 4 leituras de página (TNW, Engadget, The Neuron, AI Marketing Collective) e consultas na API de busca do GitHub. **Correção:** a sessão de Lutnick em 17/12 foi **audiência pública** (Engadget), não entrevista fechada como escrito em 17/12. **Só títulos, não li os artigos:** CBS, NPR (bloqueou leitura), UPI, MS NOW. **1 fonte só:** Claude Duet, Loyal 6GB, Warner e a Megaspeed. Changelog do Claude não abriu hoje (permissão sem resposta). GTA 6: sem fato novo desde o patch de 8/12. Conector Cloudflare indisponível: aba Equipe sem atualização. Itens 10 a 15 e músicas não relidos. Nada testado; nada publicado.
+
+- **19/12:** rodada com 9 buscas na web (Nvidia x2, GTA 6 x2, Anthropic x2 incl. Duet, OpenAI/Google x2, Gemini Agent x1) e 6 consultas na API de busca do GitHub (README não aberto). **Só títulos, não li os artigos:** todos os resultados de busca de hoje (Duet, Gemini Agent, patch do GTA 6 de 8/12, Nvidia/Senado). **Nvidia:** nada novo desde 17/12. **GTA 6:** nada novo; os resultados sobre "Trailer 3" são de sites de baixa confiança (não usar). Changelog do Claude não relido. Itens 10 a 15 e músicas não relidos. Conector Cloudflare indisponível: aba Equipe sem atualização. Nada testado; nada publicado.
