@@ -1,19 +1,19 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-19 19:42",
- "leitura": "metricool_2026-12-19.json",
- "resumo": "Oitava leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~120 h) e nenhum número dos 15 Reels e 15 TikToks de 10–14/12 mudou desde a leitura das 07h45 (WINDOWS 736, mediana 144; TikTok mediana 8). Nenhuma conclusão mudou; o gargalo continua sendo publicar.",
+ "em": "2026-12-20 07:45",
+ "leitura": "metricool_2026-12-20.json",
+ "resumo": "Nona leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~132 h) e, desde ontem 19h40, os 15 Reels de 10–14/12 só ganharam de 0 a 2 views cada (WINDOWS 736, mediana 144; TikTok mediana 8, sem mudança). Nenhuma conclusão mudou; o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~120 h",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 19/12 19h40. Entre 07h45 e 19h40 de hoje nenhum dos 15 Reels ganhou view, salvo ou envio (WINDOWS 736, COMPUTADOR 391, ANDROID 388, PLACA 310); TikTok idêntico (mediana 8).",
-   "acao": "Levar a publicação os temas de 18–21/12 que já têm pasta (prova, stream, tv, kit-inglês, arte, navegador, zoom; hoje ainda em candidatas c1–c3) começando pelo horário da manhã; sem post novo o analista não tem o que medir."
+   "titulo": "Sem Reel novo há ~132 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 20/12 07h40. Desde 19/12 19h40 o ganho foi mínimo: PLACA 310→312, ESTUDIO 66→68, ANDROID 388→389, GTA 148→149, KIT 140→141; WINDOWS (736), COMPUTADOR (391) e todos os TikToks parados.",
+   "acao": "Publicar os temas de 18–21/12 que já têm pasta, começando pelo horário da manhã (06h–09h); sem post novo o analista não tem o que medir e a conta esfria."
   },
   {
    "tipo": "fazer_mais",
    "titulo": "Dor de massa + marca grande no gancho",
-   "evidencia": "WINDOWS (propaganda no Windows) 735 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 391, 12 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 309, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 66, SKILLS 95.",
+   "evidencia": "WINDOWS (propaganda no Windows) 736 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 391, 12 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 312, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 68, SKILLS 95.",
    "acao": "1ª frase com incômodo que todo mundo tem (mensalidade, propaganda, programa pago) e marca grande no 1º quadro; evitar dor de nicho."
   },
   {
@@ -25,7 +25,7 @@
   {
    "tipo": "testar",
    "titulo": "Manhã (06h–09h) segue na frente",
-   "evidencia": "Mediana de views por faixa: manhã 388 (WINDOWS 735, COMPUTADOR 391, ANDROID 388, SEGUNDA 134, SKILLS 95), tarde 140 (GOOGLE 199, PLACA 143, KIT 140, EDITAR 108, ESTUDIO 66), noite 144 (PLACA 309, GTA 148, DEVIA 144, CLIPE 130, KIT 32).",
+   "evidencia": "Mediana de views por faixa: manhã 389 (WINDOWS 736, COMPUTADOR 391, ANDROID 388, SEGUNDA 134, SKILLS 95), tarde 140 (GOOGLE 199, PLACA 143, KIT 141, EDITAR 108, ESTUDIO 68), noite 144 (PLACA 312, GTA 149, DEVIA 144, CLIPE 130, KIT 32).",
    "acao": "Tema mais forte do dia às 06h–09h; ainda há mistura de tema e horário, então mais 1 semana antes de mudar a grade."
   },
   {
