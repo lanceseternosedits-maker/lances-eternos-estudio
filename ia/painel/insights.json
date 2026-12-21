@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-20 19:40",
- "leitura": "metricool_2026-12-20.json",
- "resumo": "Décima leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~144 h) e, desde 07h40 de hoje, os 15 Reels de 10–14/12 não ganharam nenhuma view no Instagram (soma parada em 3.172; WINDOWS 736, mediana 144) e o TikTok só +1 view (SEGUNDA 4→5; mediana 8). Nenhuma conclusão mudou; o gargalo continua sendo publicar.",
+ "em": "2026-12-21 07:40",
+ "leitura": "metricool_2026-12-21.json",
+ "resumo": "Décima primeira leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~156 h) e, desde 19h40 de ontem, os 15 Reels de 10–14/12 não ganharam nenhuma view no Instagram (soma parada em 3.172; WINDOWS 736, mediana 144) nem no TikTok (248; mediana 8). Os números estão congelados; nenhuma conclusão mudou e o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há ~144 h",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 20/12 19h40. Entre 07h40 e 19h40 de hoje o Instagram ganhou 0 views nos 15 Reels (soma 3.172) e o TikTok só 1 view no total (248). A distribuição dos posts antigos acabou.",
+   "titulo": "Sem Reel novo há ~156 h",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 21/12 07h40. Entre 19h40 de ontem e 07h40 de hoje: 0 views novas no Instagram (soma 3.172) e 0 no TikTok (248). Na leitura anterior o TikTok ainda tinha ganho 1 view; agora parou de vez.",
    "acao": "Publicar os temas de 18–21/12 que já têm pasta, começando pelo horário da manhã (06h–09h); sem post novo o analista não tem o que medir e a conta esfria."
   },
   {
