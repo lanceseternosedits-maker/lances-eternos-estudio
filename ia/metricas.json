@@ -2423,5 +2423,9 @@
    }
   },
   "tiktok_views": "0–90 por vídeo (maioria 1–39)"
+ },
+ "leitura_api_2026_12_21": {
+  "periodo": "07/12–21/12 (Instagram e TikTok sem nada novo: último Reel 14/12 22:31)",
+  "nota": "Metricool devolveu os mesmos 15 Reels da leitura de 17/12; nenhum post agendado de 21 a 26/12 (getScheduledPosts vazio); TikTok 30–34 views de duração e 1–90 views reais, 0 curtidas/comentários."
  }
 }
