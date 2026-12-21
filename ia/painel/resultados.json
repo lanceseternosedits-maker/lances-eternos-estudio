@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-21 07:39",
+ "gerado_em": "2026-12-21 19:44",
  "leitura": "metricool_2026-12-21.json",
- "lido_em": "2026-12-21 07:40",
+ "lido_em": "2026-12-21 19:43",
  "periodo": [
   "2026-12-07",
   "2026-12-21"
@@ -453,7 +453,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 45.2,
+    "idade_mediana_dias": 45.7,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -505,7 +505,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 40.9,
+    "idade_mediana_dias": 41.4,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -561,7 +561,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 33.3,
+    "idade_mediana_dias": 33.8,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -609,7 +609,7 @@
     "enviar_pct": 1.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 42.2,
-    "idade_mediana_dias": 8.8,
+    "idade_mediana_dias": 9.3,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
