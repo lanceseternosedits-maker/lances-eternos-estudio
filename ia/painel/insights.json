@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-23 07:41",
+ "em": "2026-12-23 19:41",
  "leitura": "metricool_2026-12-23.json",
- "resumo": "Décima quinta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~204 h, 8,5 dias) e, desde ontem 19h42, os 15 Reels de 10–14/12 ganharam só 3 views no Instagram (3.177 → 3.180) e nenhuma no TikTok (250; mediana 8). Nenhuma conclusão mudou: o gargalo continua sendo publicar.",
+ "resumo": "Décima sexta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~216 h, 9 dias) e, desde 07h41 de hoje, os 15 Reels de 10–14/12 ficaram parados no Instagram (3.180 views, +0) e ganharam 1 view no TikTok (251). Nenhuma conclusão mudou: o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há 8,5 dias (~204 h)",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 23/12 07h41. Desde 22/12 19h42: +3 views no Instagram (3.180) e +0 no TikTok (250).",
+   "titulo": "Sem Reel novo há 9 dias (~216 h)",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 23/12 19h41. Desde 23/12 07h41: +0 views no Instagram (3.180) e +1 no TikTok (251).",
    "acao": "Publicar os temas de 18–21/12 que já têm pasta, começando pelo horário da manhã (06h–09h); sem post novo o analista não tem o que medir e a conta esfria."
   },
   {
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 144 no Instagram; 2 curtidas no total. +0 views desde a leitura anterior (250).",
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 144 no Instagram; 2 curtidas no total. +1 view desde a leitura anterior (251).",
    "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
   }
  ],
