@@ -1,19 +1,19 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-22 19:42",
- "leitura": "metricool_2026-12-22.json",
- "resumo": "Décima quarta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~192 h, 8 dias) e, desde 07h45 de hoje, os 15 Reels de 10–14/12 não ganharam nenhuma view no Instagram (soma parada em 3.177) e só 2 no TikTok (248 → 250; mediana 8). Nenhuma conclusão mudou: o gargalo continua sendo publicar.",
+ "em": "2026-12-23 07:41",
+ "leitura": "metricool_2026-12-23.json",
+ "resumo": "Décima quinta leitura seguida sem post novo: o último Reel saiu em 14/12 às 19h31 (~204 h, 8,5 dias) e, desde ontem 19h42, os 15 Reels de 10–14/12 ganharam só 3 views no Instagram (3.177 → 3.180) e nenhuma no TikTok (250; mediana 8). Nenhuma conclusão mudou: o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há 8 dias (~192 h)",
-   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 22/12 19h42. Desde 22/12 07h45: +0 views no Instagram (3.177) e +2 no TikTok (250).",
+   "titulo": "Sem Reel novo há 8,5 dias (~204 h)",
+   "evidencia": "Último Reel e último TikTok saíram em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 23/12 07h41. Desde 22/12 19h42: +3 views no Instagram (3.180) e +0 no TikTok (250).",
    "acao": "Publicar os temas de 18–21/12 que já têm pasta, começando pelo horário da manhã (06h–09h); sem post novo o analista não tem o que medir e a conta esfria."
   },
   {
    "tipo": "fazer_mais",
    "titulo": "Dor de massa + marca grande no gancho",
-   "evidencia": "WINDOWS (propaganda no Windows) 736 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 395, 11 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 312, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 68, SKILLS 95.",
+   "evidencia": "WINDOWS (propaganda no Windows) 737 views, 20 salvos/8 envios; COMPUTADOR (\"Você ainda paga por programa?\") 395, 11 salvos; ANDROID (YouTube sem anúncio) 388; PLACA 14/12 (\"Você paga mensalidade de IA?\") 312, 6 salvos/5 envios. Dor de nicho: ESTUDIO (\"Você paga locutor?\") 68, SKILLS 95.",
    "acao": "1ª frase com incômodo que todo mundo tem (mensalidade, propaganda, programa pago) e marca grande no 1º quadro; evitar dor de nicho."
   },
   {
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 144 no Instagram; 2 curtidas no total. Nenhum vídeo ganhou view desde 18/12.",
+   "evidencia": "Mediana de 8 views por vídeo (15 vídeos, 1–90; só CLIPE passou de 40) contra 144 no Instagram; 2 curtidas no total. +0 views desde a leitura anterior (250).",
    "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
   }
  ],
