@@ -1,0 +1,43 @@
+{
+ "data": "2026-12-28",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "Claude",
+  "Sonnet 5.6",
+  "grátis",
+  "pedidos"
+ ],
+ "fontes": [
+  "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+ ],
+ "prova_viral": "Notícia oficial: changelog do Claude de 21/12/2026 (Sonnet 5.6 disponível no plano grátis).",
+ "cta": "CLAUDE",
+ "polemica": false,
+ "candidato": "claude-c1",
+ "primeiro_comentario": "💬 Comenta CLAUDE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de qui 24/12 (vagas sex 25/12 19:30 a seg 28/12 21:30)",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-28 19:30",
+  "tiktok": "2026-12-28 19:30"
+ },
+ "vaga": 7,
+ "conceito": "Balcão de atendimento luminoso: cinco bandejas com pedidos, mascote de garçom entrega cada resposta; Nº 1: balança compara dois produtos.",
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "b) carimbo batendo",
+  "contador": "a) número + barra de blocos",
+  "legenda": "c) karaokê",
+  "transicao": "a) flash branco",
+  "mascote": "avental de garçom, ação: servir",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "b) pódio",
+  "tipografia": "b) Archivo Black",
+  "som": "trilha 2"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 16%, abaixo do corte"
+}

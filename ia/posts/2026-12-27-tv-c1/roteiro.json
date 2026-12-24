@@ -1,0 +1,98 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "TV",
+ "tese": "Sua TV tem propaganda e mensalidade? Cinco projetos grátis cuidam disso.",
+ "conceito": "Sala de estar à tarde: sofá, TV de tubo, tapete de listras e luz dourada; mascote de pantufas com controle remoto gigante. Nº 1: abajur, ventilador e TV acendem juntos.",
+ "brinde": "lista dos 5 projetos com passo a passo de instalação de cada um",
+ "fontes": [
+  "https://github.com/moonlight-stream/moonlight-qt",
+  "https://github.com/yuliskov/SmartTube",
+  "https://github.com/jellyfin/jellyfin",
+  "https://github.com/pi-hole/pi-hole",
+  "https://github.com/home-assistant/core"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Moonlight 20.462, SmartTube 37.509, Jellyfin 60.860, Pi-hole 63.007, Home Assistant 93.182; total 275.020.",
+ "obs": "Jellyfin só com vídeos próprios. SmartTube: cliente aberto para Android TV; independente do YouTube.",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita adesiva",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "a) flash branco",
+  "mascote": "pantufas + controle remoto, ação: se esconder atrás do sofá e voltar",
+  "camera": "e) câmera na mão",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "a) Space Grotesk",
+  "som": "trilha 3"
+ },
+ "palavras": 95,
+ "duracao_estimada_s": 33.3,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "PROPAGANDA E MENSALIDADE NA TV?",
+   "fala": "Sua TV tem propaganda e mensalidade? Cinco projetos grátis cuidam disso.",
+   "legenda": "Sua TV tem propaganda e mensalidade? Cinco projetos grátis cuidam disso.",
+   "itens": "tv-c1",
+   "etiqueta": [
+    "PROPAGANDA E MENSALIDADE NA TV?",
+    "+275 MIL ESTRELAS, TUDO GRÁTIS",
+    "E O Nº 1 CONTROLA A CASA TODA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Moonlight",
+   "fala": "Quinto: Moonlight. Passa os jogos do seu PC pra TV, sem fio.",
+   "legenda": "Quinto: Moonlight. Passa os jogos do seu PC pra TV, sem fio.",
+   "repo": "moonlight-stream/moonlight-qt",
+   "estrelas": 20462
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "SmartTube",
+   "fala": "Quarto: SmartTube. Assiste YouTube na TV Android sem anúncio.",
+   "legenda": "Quarto: SmartTube. Assiste YouTube na TV Android sem anúncio.",
+   "repo": "yuliskov/SmartTube",
+   "estrelas": 37509
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Jellyfin",
+   "fala": "Terceiro: Jellyfin. Vira a sua Netflix particular, com os seus vídeos. Essa é legalzinha… comenta TV, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Jellyfin. Vira a sua Netflix particular, com os seus vídeos. Essa é legalzinha… comenta TV, deixa o like e manda pra um amigo.",
+   "repo": "jellyfin/jellyfin",
+   "estrelas": 60860
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Pi-hole",
+   "fala": "Segundo: Pi-hole. Bloqueia propaganda na internet da casa inteira.",
+   "legenda": "Segundo: Pi-hole. Bloqueia propaganda na internet da casa inteira.",
+   "repo": "pi-hole/pi-hole",
+   "estrelas": 63007
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Home Assistant",
+   "fala": "E o primeiro: Home Assistant. Controla luz, tomada e TV da casa toda pelo celular.",
+   "legenda": "E o primeiro: Home Assistant. Controla luz, tomada e TV da casa toda pelo celular.",
+   "repo": "home-assistant/core",
+   "estrelas": 93182
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta TV e me segue. O que a sua família mais assiste na sala?",
+   "legenda": "Comenta TV e me segue. O que a sua família mais assiste na sala?"
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 # Grafo de conteúdo do IA em 60s
-Gerado em 2026-12-17 04:58 · 494 posts · 1951 nós · 7289 ligações
+Gerado em 2026-12-24 05:03 · 501 posts · 1984 nós · 7397 ligações
 
 ## Use antes de criar
 
-- **Temas saturados (3+ posts em 7 dias, evite):** grátis, código aberto, TV, Doom, história, internet, casa, jogos, celular, estudo, assistente, kit, história da computação, Apollo 11, HD cheio, espaço, PC, limpeza, PlayStation, PS5, GTA 6, jogo remoto, Android TV, sala, Apple, iPhone, AirDrop, Mac antigo, fotos, IA, foto borrada, jogos clássicos, Quake, Wi-Fi, roteador, propaganda, bloqueador de anúncios, PC travando, temperatura, ventoinha, notebook, casa inteligente, automação, câmera, luz, Microsoft, MS-DOS, Windows antigo, livros, leitura, audiolivro, Kindle, memória, prova, repetição espaçada, nuvem, arquivos, backup, mensalidade, Netflix, Spotify, streaming, inglês, controle, Canva, Photoshop, design, foto, navegador, anúncio, senhas, YouTube, mensagem, texto, Zoom, reunião, aula online, live
+- **Temas saturados (3+ posts em 7 dias, evite):** grátis
 - **Empresas saturadas (3+ posts em 7 dias, evite):** nenhuma
 - **Pilares sem post nos últimos 7 dias (prioridade):** novidade, tutorial, recomendacao, em_alta
-- **Posts por pilar (7 dias):** reel 94
+- **Posts por pilar (7 dias):** reel 7
 
 ## O que vem funcionando
 
@@ -16,7 +16,7 @@ Gerado em 2026-12-17 04:58 · 494 posts · 1951 nós · 7289 ligações
 | lista | 7 | 247 |
 | tutorial | 8 | 98 |
 | em_alta | 4 | 94 |
-| reel | 460 | 47 |
+| reel | 467 | 47 |
 | notícia | 2 | 8 |
 | novidade | 9 | 3 |
 | recomendacao | 3 | sem dado |
@@ -52,7 +52,7 @@ Gerado em 2026-12-17 04:58 · 494 posts · 1951 nós · 7289 ligações
 | paleta vermelho NO AR + madeira + verde-válvula | 1 | 306 |
 | paleta azul-klein + laranja + branco-papel | 1 | 149 |
 | paleta 0 | 1 | 94 |
-| paleta None | 469 | 68 |
+| paleta None | 476 | 68 |
 | paleta 2 | 5 | 23 |
 | paleta 1 | 9 | 5 |
 | paleta 3 | 4 | 3 |
@@ -67,14 +67,14 @@ Gerado em 2026-12-17 04:58 · 494 posts · 1951 nós · 7289 ligações
 | 08h | 2 | 220 |
 | 19h | 6 | 94 |
 | 12h | 3 | 94 |
-| 20h | 439 | 45 |
+| 20h | 446 | 45 |
 | 04h | 1 | 23 |
 
 ### Rede
 | Rede | posts | engajamento médio |
 |---|---|---|
-| tiktok | 465 | 70 |
-| instagram | 468 | 69 |
+| tiktok | 472 | 70 |
+| instagram | 475 | 69 |
 | story | 8 | 25 |
 | instagram_reel | 1 | 23 |
 | youtube | 15 | 3 |
@@ -103,19 +103,19 @@ Gerado em 2026-12-17 04:58 · 494 posts · 1951 nós · 7289 ligações
 
 | Tema | posts |
 |---|---|
-| grátis | 195 |
+| grátis | 199 |
 | PC | 86 |
 | IA | 60 |
 | jogos | 59 |
 | história | 52 |
 | github | 44 |
+| assistente | 41 |
 | celular | 39 |
-| assistente | 39 |
 | produtividade | 34 |
-| kit | 30 |
+| kit | 32 |
 | ChatGPT | 30 |
 | Nvidia | 28 |
-| TV | 25 |
+| TV | 26 |
 | programas | 24 |
 | GTA 6 | 22 |
 

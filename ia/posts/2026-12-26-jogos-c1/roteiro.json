@@ -1,0 +1,98 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "JOGOS",
+ "tese": "Seu PC é fraco e você não quer pagar por jogo? Cinco jogos grátis rodam em quase qualquer computador.",
+ "conceito": "Fliperama de bairro aconchegante: gabinetes com telas CRT, carpete geométrico, luz de neon suave; mascote de boné jogando. Nº 1: fábrica de blocos se monta sozinha.",
+ "brinde": "lista dos 5 jogos com link de download oficial, requisitos e dica de qual roda em PC fraco",
+ "fontes": [
+  "https://github.com/supertuxkart/stk-code",
+  "https://github.com/OpenTTD/OpenTTD",
+  "https://github.com/luanti-org/luanti",
+  "https://github.com/OpenRA/OpenRA",
+  "https://github.com/Anuken/Mindustry"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): SuperTuxKart 5.548, OpenTTD 8.628, Luanti 14.019, OpenRA 18.004, Mindustry 30.221; total 76.420.",
+ "obs": "Tudo FOSS gratuito. OpenRA baixa o conteúdo gratuito de Red Alert automaticamente. Mindustry tem versão Android.",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "c) letreiro neon piscando",
+  "nome": "d) letreiro split-flap",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "b) uma palavra gigante por vez com pop",
+  "transicao": "e) glitch RGB",
+  "mascote": "boné + controle, ação: correr entre gabinetes",
+  "camera": "d) órbita",
+  "fechamento": "d) tela CONTINUE? com contagem",
+  "tipografia": "d) Press Start 2P só em enfeites + Space Grotesk nos nomes",
+  "som": "trilha 1 + efeitos arcade"
+ },
+ "palavras": 99,
+ "duracao_estimada_s": 34.7,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "PC FRACO? 5 JOGOS GRÁTIS DE VERDADE",
+   "fala": "Seu PC é fraco e você não quer pagar por jogo? Cinco jogos grátis rodam em quase qualquer computador.",
+   "legenda": "Seu PC é fraco e você não quer pagar por jogo? Cinco jogos grátis rodam em quase qualquer computador.",
+   "itens": "jogos-c1",
+   "etiqueta": [
+    "PC FRACO? 5 JOGOS GRÁTIS DE VERDADE",
+    "+76 MIL ESTRELAS NO GITHUB",
+    "E O Nº 1 RODA ATÉ NO CELULAR"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "SuperTuxKart",
+   "fala": "Quinto: SuperTuxKart. Corrida de kart com itens, no estilo Mario Kart.",
+   "legenda": "Quinto: SuperTuxKart. Corrida de kart com itens, no estilo Mario Kart.",
+   "repo": "supertuxkart/stk-code",
+   "estrelas": 5548
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "OpenTTD",
+   "fala": "Quarto: OpenTTD. Monte sua rede de trens e ganhe dinheiro.",
+   "legenda": "Quarto: OpenTTD. Monte sua rede de trens e ganhe dinheiro.",
+   "repo": "OpenTTD/OpenTTD",
+   "estrelas": 8628
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Luanti",
+   "fala": "Terceiro: Luanti. Mundo de blocos estilo Minecraft, cheio de mods. Essa é legalzinha… comenta JOGOS e manda pra um amigo gamer.",
+   "legenda": "Terceiro: Luanti. Mundo de blocos estilo Minecraft, cheio de mods. Essa é legalzinha… comenta JOGOS e manda pra um amigo gamer.",
+   "repo": "luanti-org/luanti",
+   "estrelas": 14019
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "OpenRA",
+   "fala": "Segundo: OpenRA. Revive Red Alert e outros clássicos de estratégia.",
+   "legenda": "Segundo: OpenRA. Revive Red Alert e outros clássicos de estratégia.",
+   "repo": "OpenRA/OpenRA",
+   "estrelas": 18004
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Mindustry",
+   "fala": "E o primeiro: Mindustry. Construa fábricas e defenda a base. Roda até no celular.",
+   "legenda": "E o primeiro: Mindustry. Construa fábricas e defenda a base. Roda até no celular.",
+   "repo": "Anuken/Mindustry",
+   "estrelas": 30221
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta JOGOS e me segue. Qual jogo da sua infância você nunca mais achou?",
+   "legenda": "Comenta JOGOS e me segue. Qual jogo da sua infância você nunca mais achou?"
+  }
+ ]
+}

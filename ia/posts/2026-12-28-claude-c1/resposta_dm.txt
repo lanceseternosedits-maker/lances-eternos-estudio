@@ -1,0 +1,10 @@
+Aqui estão os 5 pedidos prontos pra copiar e colar no Claude (plano grátis):
+1. Resuma este contrato em dez linhas e me avise o que devo olhar com cuidado: [cole o texto]
+2. Monte meu plano de estudo da semana pra esta prova: [matéria, data, horas livres]
+3. Organize meus gastos do mês numa tabela com total por categoria: [cole a lista]
+4. Corrija e melhore este texto sem mudar meu jeito de escrever: [cole o texto]
+5. Compare estes dois produtos pelo que importa pra mim antes de eu comprar: [produto A] e [produto B]
+
+Dica: cole o texto do contrato, da prova ou da lista de gastos logo abaixo do pedido. Contrato: a IA ajuda a ler, não substitui advogado.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

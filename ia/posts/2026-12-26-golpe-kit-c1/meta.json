@@ -1,0 +1,47 @@
+{
+ "data": "2026-12-26",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "golpe",
+  "segurança",
+  "senhas",
+  "kit",
+  "assistente"
+ ],
+ "fontes": [
+  "https://github.com/beemdevelopment/Aegis",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/gorhill/uBlock",
+  "https://github.com/pi-hole/pi-hole"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Aegis 13.911, Bitwarden 14.515, uBlock Origin 70.490, Pi-hole 63.007; total 161.923.",
+ "cta": "KIT",
+ "polemica": false,
+ "candidato": "golpe-kit-c1",
+ "primeiro_comentario": "💬 Comenta KIT que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de qui 24/12 (vagas sex 25/12 19:30 a seg 28/12 21:30)",
+ "status": "descartado",
+ "horario": "09:00",
+ "horarios": {
+  "instagram": "2026-12-26 09:00",
+  "tiktok": "2026-12-26 09:00"
+ },
+ "vaga": 2,
+ "conceito": "5 coisas que a IA faz por você (golpes): guichê de segurança de aeroporto, esteira que escaneia mensagens; mascote de crachá e lanterna. Nº 1: esteira rejeita mensagem com carimbo GOLPE.",
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "c) velocímetro/medidor circular",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "f) zoom atravessando uma tela",
+  "mascote": "crachá + lanterna, ação: escanear",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "f) Bebas Neue",
+  "som": "trilha 3"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 29%, abaixo do corte"
+}

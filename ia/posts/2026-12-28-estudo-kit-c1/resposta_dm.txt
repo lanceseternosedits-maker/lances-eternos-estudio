@@ -1,0 +1,11 @@
+Aqui estão os links:
+Vikunja: github.com/go-vikunja/vikunja
+LibreTranslate: github.com/LibreTranslate/LibreTranslate
+Anki: github.com/ankitects/anki
+AppFlowy: github.com/AppFlowy-IO/AppFlowy
+
+Parceiro de estudos: assistente do kit Super Assistente de IA (pago).
+
+⚠️ Projetos independentes; o assistente nº 1 (Parceiro de estudos) é do kit Super Assistente de IA (pago).
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

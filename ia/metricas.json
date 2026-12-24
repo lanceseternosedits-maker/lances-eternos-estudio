@@ -2427,5 +2427,14 @@
  "leitura_api_2026_12_21": {
   "periodo": "07/12–21/12 (Instagram e TikTok sem nada novo: último Reel 14/12 22:31)",
   "nota": "Metricool devolveu os mesmos 15 Reels da leitura de 17/12; nenhum post agendado de 21 a 26/12 (getScheduledPosts vazio); TikTok 30–34 views de duração e 1–90 views reais, 0 curtidas/comentários."
+ },
+ "leitura_api_2026_12_24": {
+  "periodo": "10/12–24/12 (Instagram e TikTok)",
+  "nota": "Metricool devolveu os mesmos 15 Reels da leitura de 17/12 (último Reel 14/12 22:31); getScheduledPosts de 24 a 31/12 vazio. Sem dado novo.",
+  "top_views": "WINDOWS 737 · COMPUTADOR 395 · ANDROID 389 · PLACA 312 · GOOGLE 200",
+  "piores_views": "KIT 32 · ESTUDIO 68 · SKILLS 95 · EDITAR 108 · CLIPE 130",
+  "pct_3s_melhores": "SEGUNDA 48,8 · GTA 45,8 · GOOGLE 44,2 · WINDOWS 44,1",
+  "pct_3s_piores": "EDITAR 21,3 · DEVIA 27,6 · CLIPE 28,1 · SKILLS 28,9",
+  "tiktok": "1–90 views (maioria 1–39), 0 curtidas/comentários"
  }
 }

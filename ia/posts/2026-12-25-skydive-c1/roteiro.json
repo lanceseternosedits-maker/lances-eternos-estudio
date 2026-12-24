@@ -1,0 +1,99 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "SKYDIVE",
+ "tese": "A OpenAI cobra cem dólares por mês pra IA usar o seu Mac. Cinco projetos grátis tentam fazer o mesmo.",
+ "conceito": "Escritório de madrugada: cursor fantasma digita e clica sozinho em janelas; mascote de fone observa. Gancho: etiqueta de preço US$ 100 riscada. Nº 1: janela abre outras 5 janelas sozinha. Fechamento: lista numa cortina de blocos.",
+ "brinde": "5 tarefas chatas do PC para delegar + links dos 5 projetos + aviso de segurança",
+ "fontes": [
+  "https://github.com/lymvista/DeskDive",
+  "https://github.com/saadkamal/opensky",
+  "https://github.com/simular-ai/Agent-S",
+  "https://github.com/browser-use/browser-use",
+  "https://github.com/walidboulanouar/freefall",
+  "https://betanews.com/article/openai-skydive-chatgpt-mac-voice-control/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): DeskDive 5.959, OpenSky 7.949, Agent S 13.315, browser use 124.239, Freefall 42.001; total 193.463.",
+ "obs": "Skydive: só Mac, plano Pro (BetaNews, 14/12). Freefall/OpenSky/DeskDive criados em 14–15/12 (reference 24/12); \"diz rodar sem internet\" é descrição do repositório OpenSky. Nada testado; dizer \"tentam fazer o mesmo\".",
+ "polemica": true,
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "b) carimbo batendo",
+  "contador": "f) termômetro",
+  "legenda": "c) karaokê com marca-texto deslizando",
+  "transicao": "b) chicote de câmera",
+  "mascote": "fone + cursor na mão, ação: observar e cutucar o cursor",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "b) Archivo Black",
+  "som": "trilha 2"
+ },
+ "palavras": 94,
+ "duracao_estimada_s": 33.0,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "A OPENAI COBRA US$ 100 POR MÊS",
+   "fala": "A OpenAI cobra cem dólares por mês pra IA usar o seu Mac. Cinco projetos grátis tentam fazer o mesmo.",
+   "legenda": "A OpenAI cobra cem dólares por mês pra IA usar o seu Mac. Cinco projetos grátis tentam fazer o mesmo.",
+   "itens": "skydive-c1",
+   "etiqueta": [
+    "A OPENAI COBRA US$ 100 POR MÊS",
+    "PROJETOS GRÁTIS, +193 MIL ESTRELAS",
+    "E O Nº 1 EXPLODIU EM 9 DIAS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "DeskDive",
+   "fala": "Quinto: DeskDive. Você pede, ele clica e digita por você.",
+   "legenda": "Quinto: DeskDive. Você pede, ele clica e digita por você.",
+   "repo": "lymvista/DeskDive",
+   "estrelas": 5959
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "OpenSky",
+   "fala": "Quarto: OpenSky. Diz rodar até sem internet.",
+   "legenda": "Quarto: OpenSky. Diz rodar até sem internet.",
+   "repo": "saadkamal/opensky",
+   "estrelas": 7949
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Agent S",
+   "fala": "Terceiro: Agent S. Controla o PC como uma pessoa. Essa é legalzinha… comenta SKYDIVE e manda pra um amigo.",
+   "legenda": "Terceiro: Agent S. Controla o PC como uma pessoa. Essa é legalzinha… comenta SKYDIVE e manda pra um amigo.",
+   "repo": "simular-ai/Agent-S",
+   "estrelas": 13315
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "browser use",
+   "fala": "Segundo: browser use. Faz tarefas no navegador por você.",
+   "legenda": "Segundo: browser use. Faz tarefas no navegador por você.",
+   "repo": "browser-use/browser-use",
+   "estrelas": 124239
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Freefall",
+   "fala": "E o primeiro: Freefall. Clone aberto do Skydive, com mais de quarenta mil estrelas em nove dias.",
+   "legenda": "E o primeiro: Freefall. Clone aberto do Skydive, com mais de quarenta mil estrelas em nove dias.",
+   "repo": "walidboulanouar/freefall",
+   "estrelas": 42001
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta SKYDIVE e me segue. Qual tarefa chata do PC você delegaria?",
+   "legenda": "Comenta SKYDIVE e me segue. Qual tarefa chata do PC você delegaria?"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "data": "2026-12-27",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "TV",
+  "propaganda",
+  "casa",
+  "grátis"
+ ],
+ "fontes": [
+  "https://github.com/moonlight-stream/moonlight-qt",
+  "https://github.com/yuliskov/SmartTube",
+  "https://github.com/jellyfin/jellyfin",
+  "https://github.com/pi-hole/pi-hole",
+  "https://github.com/home-assistant/core"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Moonlight 20.462, SmartTube 37.509, Jellyfin 60.860, Pi-hole 63.007, Home Assistant 93.182; total 275.020.",
+ "cta": "TV",
+ "polemica": false,
+ "candidato": "tv-c1",
+ "primeiro_comentario": "💬 Comenta TV que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de qui 24/12 (vagas sex 25/12 19:30 a seg 28/12 21:30)",
+ "status": "descartado",
+ "horario": "19:00",
+ "horarios": {
+  "instagram": "2026-12-27 19:00",
+  "tiktok": "2026-12-27 19:00"
+ },
+ "vaga": 5,
+ "conceito": "Sala de estar à tarde: sofá, TV de tubo, tapete de listras e luz dourada; mascote de pantufas com controle remoto gigante. Nº 1: abajur, ventilador e TV acendem juntos.",
+ "elementos": {
+  "etiqueta": "b) papel rasgado com fita adesiva",
+  "nome": "c) máquina de escrever",
+  "contador": "d) pote enchendo de estrelas",
+  "legenda": "d) balão de fala do mascote",
+  "transicao": "a) flash branco",
+  "mascote": "pantufas + controle remoto, ação: se esconder atrás do sofá e voltar",
+  "camera": "e) câmera na mão",
+  "fechamento": "a) lista + pílulas COMENTA",
+  "tipografia": "a) Space Grotesk",
+  "som": "trilha 3"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 44%, abaixo do corte"
+}

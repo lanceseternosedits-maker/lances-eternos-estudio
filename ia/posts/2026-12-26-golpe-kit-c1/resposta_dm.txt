@@ -1,0 +1,11 @@
+Aqui estão os links:
+Aegis: github.com/beemdevelopment/Aegis
+Bitwarden: github.com/bitwarden/clients
+uBlock Origin: github.com/gorhill/uBlock
+Pi-hole: github.com/pi-hole/pi-hole
+
+Detector de golpe: assistente do kit Super Assistente de IA (pago).
+
+⚠️ Projetos independentes; o assistente nº 1 (Detector de golpe) é do kit Super Assistente de IA (pago). Nenhuma ferramenta substitui desconfiar: nunca passe código de verificação a ninguém.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

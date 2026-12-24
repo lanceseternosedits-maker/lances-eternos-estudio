@@ -1,0 +1,98 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "GASTOS",
+ "tese": "Você paga app pra saber pra onde vai seu dinheiro? Cinco projetos grátis fazem isso.",
+ "conceito": "Cozinha de manhã: mesa com carteira, boletos e cofrinho, luz de janela; mascote de avental organizando gavetas. Nº 1: cofrinho se divide em envelopes etiquetados.",
+ "brinde": "guia de 5 passos pra começar o controle do mês + links dos 5 projetos",
+ "fontes": [
+  "https://github.com/ellite/Wallos",
+  "https://github.com/spliit-app/spliit",
+  "https://github.com/paperless-ngx/paperless-ngx",
+  "https://github.com/firefly-iii/firefly-iii",
+  "https://github.com/actualbudget/actual"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Wallos 9.051, Spliit 3.154, Paperless-ngx 49.627, Firefly III 25.567, Actual Budget 31.023; total 118.422.",
+ "obs": "Só gastos pessoais; sem investimento. Wallos/Spliit/Paperless/Firefly exigem instalação (self-host); Actual tem uso local.",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "f) página de caderno",
+  "nome": "f) escrito à mão",
+  "contador": "a) número + barra de blocos",
+  "legenda": "a) bloco de 4 palavras com a atual colorida",
+  "transicao": "d) virada de página",
+  "mascote": "avental + caneta, ação: organizar gavetas",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "c) post-its/cartazes na parede",
+  "tipografia": "c) Fraunces",
+  "som": "trilha 2 + efeitos de papel"
+ },
+ "palavras": 91,
+ "duracao_estimada_s": 31.9,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "SEU DINHEIRO SOME TODO MÊS?",
+   "fala": "Você paga app pra saber pra onde vai seu dinheiro? Cinco projetos grátis fazem isso.",
+   "legenda": "Você paga app pra saber pra onde vai seu dinheiro? Cinco projetos grátis fazem isso.",
+   "itens": "gastos-c1",
+   "etiqueta": [
+    "SEU DINHEIRO SOME TODO MÊS?",
+    "+118 MIL ESTRELAS, TUDO GRÁTIS",
+    "E O Nº 1 PLANEJA O MÊS SEM MENSALIDADE"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Wallos",
+   "fala": "Quinto: Wallos. Mostra as assinaturas que você esqueceu de cancelar.",
+   "legenda": "Quinto: Wallos. Mostra as assinaturas que você esqueceu de cancelar.",
+   "repo": "ellite/Wallos",
+   "estrelas": 9051
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Spliit",
+   "fala": "Quarto: Spliit. Divide a conta da viagem entre os amigos.",
+   "legenda": "Quarto: Spliit. Divide a conta da viagem entre os amigos.",
+   "repo": "spliit-app/spliit",
+   "estrelas": 3154
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Paperless-ngx",
+   "fala": "Terceiro: Paperless-ngx. Guarda nota fiscal e comprovante, achando por busca. Essa é legalzinha… comenta GASTOS, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Paperless-ngx. Guarda nota fiscal e comprovante, achando por busca. Essa é legalzinha… comenta GASTOS, deixa o like e manda pra um amigo.",
+   "repo": "paperless-ngx/paperless-ngx",
+   "estrelas": 49627
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Firefly III",
+   "fala": "Segundo: Firefly III. Mostra pra onde vai cada real.",
+   "legenda": "Segundo: Firefly III. Mostra pra onde vai cada real.",
+   "repo": "firefly-iii/firefly-iii",
+   "estrelas": 25567
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Actual Budget",
+   "fala": "E o primeiro: Actual Budget. Planeja o orçamento do mês, sem mensalidade.",
+   "legenda": "E o primeiro: Actual Budget. Planeja o orçamento do mês, sem mensalidade.",
+   "repo": "actualbudget/actual",
+   "estrelas": 31023
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta GASTOS e me segue. Qual assinatura você esqueceu de cancelar?",
+   "legenda": "Comenta GASTOS e me segue. Qual assinatura você esqueceu de cancelar?"
+  }
+ ]
+}

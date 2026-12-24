@@ -1,0 +1,10 @@
+Aqui estão os links:
+Moonlight: github.com/moonlight-stream/moonlight-qt
+SmartTube: github.com/yuliskov/SmartTube
+Jellyfin: github.com/jellyfin/jellyfin
+Pi-hole: github.com/pi-hole/pi-hole
+Home Assistant: github.com/home-assistant/core
+
+⚠️ Use só com vídeos que são seus. SmartTube é projeto independente, sem ligação com o YouTube.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

@@ -1,0 +1,84 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "CLAUDE",
+ "tese": "O Claude grátis ganhou modelo novo esta semana. Cinco pedidos pra testar hoje.",
+ "conceito": "Balcão de atendimento luminoso: cinco bandejas com pedidos, mascote de garçom entrega cada resposta; Nº 1: balança compara dois produtos.",
+ "brinde": "os 5 pedidos prontos (copiar e colar) + 3 dicas para pedir melhor",
+ "fontes": [
+  "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+ ],
+ "prova_viral": "Notícia oficial: changelog do Claude de 21/12/2026 (Sonnet 5.6 disponível no plano grátis).",
+ "obs": "Fonte oficial: changelog da Anthropic (21/12): Sonnet 5.6 disponível no plano Free nos apps. Não dizer \"padrão\" nem \"limite dobrado\" (não confirmados na página oficial).",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "e) tela de terminal",
+  "nome": "b) carimbo batendo",
+  "contador": "a) número + barra de blocos",
+  "legenda": "c) karaokê",
+  "transicao": "a) flash branco",
+  "mascote": "avental de garçom, ação: servir",
+  "camera": "a) 2 planos frontais",
+  "fechamento": "b) pódio",
+  "tipografia": "b) Archivo Black",
+  "som": "trilha 2"
+ },
+ "palavras": 85,
+ "duracao_estimada_s": 29.8,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "CLAUDE GRÁTIS FICOU MAIS ESPERTO",
+   "fala": "O Claude grátis ganhou modelo novo esta semana. Cinco pedidos pra testar hoje.",
+   "legenda": "O Claude grátis ganhou modelo novo esta semana. Cinco pedidos pra testar hoje.",
+   "itens": "claude-c1",
+   "etiqueta": [
+    "CLAUDE GRÁTIS FICOU MAIS ESPERTO",
+    "5 PEDIDOS PRA TESTAR HOJE",
+    "E O Nº 1 EVITA COMPRA ERRADA"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Contrato",
+   "fala": "Quinto: Contrato. Resume o contrato e avisa o que olhar.",
+   "legenda": "Quinto: Contrato. Resume o contrato e avisa o que olhar."
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Plano de estudo",
+   "fala": "Quarto: Plano de estudo. Monta seu plano de estudo da semana.",
+   "legenda": "Quarto: Plano de estudo. Monta seu plano de estudo da semana."
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Gastos",
+   "fala": "Terceiro: Gastos. Organiza seus gastos numa tabela. Essa é legalzinha… comenta CLAUDE e manda pra um amigo.",
+   "legenda": "Terceiro: Gastos. Organiza seus gastos numa tabela. Essa é legalzinha… comenta CLAUDE e manda pra um amigo."
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Texto",
+   "fala": "Segundo: Texto. Corrige seu texto sem mudar seu jeito.",
+   "legenda": "Segundo: Texto. Corrige seu texto sem mudar seu jeito."
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Compra",
+   "fala": "E o primeiro: Compra. Compara dois produtos antes de você pagar.",
+   "legenda": "E o primeiro: Compra. Compara dois produtos antes de você pagar."
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta CLAUDE e me segue. O que você quer delegar pra IA em 2027?",
+   "legenda": "Comenta CLAUDE e me segue. O que você quer delegar pra IA em 2027?"
+  }
+ ]
+}

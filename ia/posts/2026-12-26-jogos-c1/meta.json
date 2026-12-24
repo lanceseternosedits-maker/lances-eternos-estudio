@@ -1,0 +1,46 @@
+{
+ "data": "2026-12-26",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "jogos grátis",
+  "PC fraco",
+  "open source"
+ ],
+ "fontes": [
+  "https://github.com/supertuxkart/stk-code",
+  "https://github.com/OpenTTD/OpenTTD",
+  "https://github.com/luanti-org/luanti",
+  "https://github.com/OpenRA/OpenRA",
+  "https://github.com/Anuken/Mindustry"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): SuperTuxKart 5.548, OpenTTD 8.628, Luanti 14.019, OpenRA 18.004, Mindustry 30.221; total 76.420.",
+ "cta": "JOGOS",
+ "polemica": false,
+ "candidato": "jogos-c1",
+ "primeiro_comentario": "💬 Comenta JOGOS que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de qui 24/12 (vagas sex 25/12 19:30 a seg 28/12 21:30)",
+ "status": "descartado",
+ "horario": "19:00",
+ "horarios": {
+  "instagram": "2026-12-26 19:00",
+  "tiktok": "2026-12-26 19:00"
+ },
+ "vaga": 3,
+ "conceito": "Fliperama de bairro aconchegante: gabinetes com telas CRT, carpete geométrico, luz de neon suave; mascote de boné jogando. Nº 1: fábrica de blocos se monta sozinha.",
+ "elementos": {
+  "etiqueta": "c) letreiro neon piscando",
+  "nome": "d) letreiro split-flap",
+  "contador": "e) placar 8-bit HI-SCORE",
+  "legenda": "b) uma palavra gigante por vez com pop",
+  "transicao": "e) glitch RGB",
+  "mascote": "boné + controle, ação: correr entre gabinetes",
+  "camera": "d) órbita",
+  "fechamento": "d) tela CONTINUE? com contagem",
+  "tipografia": "d) Press Start 2P só em enfeites + Space Grotesk nos nomes",
+  "som": "trilha 1 + efeitos arcade"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 38%, abaixo do corte"
+}

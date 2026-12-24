@@ -1,0 +1,10 @@
+Aqui estão os links:
+Wallos: github.com/ellite/Wallos
+Spliit: github.com/spliit-app/spliit
+Paperless-ngx: github.com/paperless-ngx/paperless-ngx
+Firefly III: github.com/firefly-iii/firefly-iii
+Actual Budget: github.com/actualbudget/actual
+
+⚠️ Controle de gastos pessoais, sem dica de investimento. Alguns precisam ser instalados por você ou num servidor próprio: veja o passo a passo.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

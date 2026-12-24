@@ -1,0 +1,20 @@
+Comenta TV que eu te mando os links. 💬
+
+Sua TV tem propaganda e mensalidade? Cinco projetos grátis cuidam disso.
+
+5º Moonlight: Passa os jogos do seu PC pra TV, sem fio.
+4º SmartTube: Assiste YouTube na TV Android sem anúncio.
+3º Jellyfin: Vira a sua Netflix particular, com os seus vídeos.
+2º Pi-hole: Bloqueia propaganda na internet da casa inteira.
+1º Home Assistant: Controla luz, tomada e TV da casa toda pelo celular.
+
+⚠️ Use só com vídeos que são seus. SmartTube é projeto independente, sem ligação com o YouTube.
+
+💬 Comenta TV e me segue. Deixa o like e manda pra um amigo.
+
+O que a sua família mais assiste na TV da sala? 👇
+
+Fonte: Repositórios no GitHub (estrelas conferidas em 24/12/2026). Projetos independentes, sem ligação com as marcas citadas.
+Animação e voz feitas com IA. Perfil independente.
+
+#tv #smarttv #gratis #tecnologia #casa

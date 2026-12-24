@@ -1,0 +1,10 @@
+Aqui estão os links:
+DeskDive: github.com/lymvista/DeskDive
+OpenSky: github.com/saadkamal/opensky
+Agent S: github.com/simular-ai/Agent-S
+browser use: github.com/browser-use/browser-use
+Freefall: github.com/walidboulanouar/freefall
+
+⚠️ Dar controle do PC a um programa novo tem risco: leia o código antes e teste num computador sem dados importantes. O Skydive da OpenAI é só pra Mac e pago (Pro, a partir de US$ 100/mês); estes projetos são independentes, grátis e não foram testados por nós.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

@@ -1,0 +1,46 @@
+{
+ "data": "2026-12-28",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "estudo",
+  "ano novo",
+  "assistente",
+  "kit"
+ ],
+ "fontes": [
+  "https://github.com/go-vikunja/vikunja",
+  "https://github.com/LibreTranslate/LibreTranslate",
+  "https://github.com/ankitects/anki",
+  "https://github.com/AppFlowy-IO/AppFlowy"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Vikunja 6.457, LibreTranslate 18.173, Anki 33.699, AppFlowy 80.849; total 139.178.",
+ "cta": "KIT",
+ "polemica": false,
+ "candidato": "estudo-kit-c1",
+ "primeiro_comentario": "💬 Comenta KIT que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de qui 24/12 (vagas sex 25/12 19:30 a seg 28/12 21:30)",
+ "status": "descartado",
+ "horario": "06:00",
+ "horarios": {
+  "instagram": "2026-12-28 06:00",
+  "tiktok": "2026-12-28 06:00"
+ },
+ "vaga": 6,
+ "conceito": "5 coisas que a IA faz por você (estudar): biblioteca de manhã, pilhas de livros e cartões flutuando; mascote de óculos e mochila. Nº 1: livro abre e pergunta de volta.",
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "c) íris circular",
+  "mascote": "óculos + mochila, ação: ler",
+  "camera": "c) travelling lateral",
+  "fechamento": "e) página de caderno",
+  "tipografia": "e) Caveat nos enfeites + Space Grotesk",
+  "som": "trilha 1"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 26%, abaixo do corte"
+}

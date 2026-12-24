@@ -1,0 +1,10 @@
+Aqui estão os links:
+SuperTuxKart: github.com/supertuxkart/stk-code
+OpenTTD: github.com/OpenTTD/OpenTTD
+Luanti: github.com/luanti-org/luanti
+OpenRA: github.com/OpenRA/OpenRA
+Mindustry: github.com/Anuken/Mindustry
+
+⚠️ Todos são projetos de código aberto e grátis; "estilo Mario Kart/Minecraft" é só comparação, sem ligação com as marcas.
+
+Quer o kit com 10 assistentes prontos? Responde KIT que eu te mando o link.

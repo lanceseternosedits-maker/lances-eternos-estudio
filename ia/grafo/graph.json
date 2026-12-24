@@ -7327,14 +7327,14 @@
    "tipo": "post",
    "label": "a-microsoft-nao-queria-esses-5-programas-gratis-no-seu-windows",
    "data": "2026-12-10",
-   "score": 91.0
+   "score": 88.0
   },
   {
    "id": "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade",
    "tipo": "post",
    "label": "cinco-programas-em-alta-no-github-pro-seu-computador-produtividade",
    "data": "2026-12-13",
-   "score": 57.0
+   "score": 54.0
   },
   {
    "id": "cta:COMPUTADOR",
@@ -10742,6 +10742,185 @@
    "label": "zoom-c3",
    "data": "2026-12-21",
    "score": null
+  },
+  {
+   "id": "2026-12-25-skydive-c1",
+   "tipo": "post",
+   "label": "skydive-c1",
+   "data": "2026-12-25",
+   "score": null
+  },
+  {
+   "id": "cta:SKYDIVE",
+   "tipo": "cta",
+   "label": "SKYDIVE"
+  },
+  {
+   "id": "tema:IA que controla o computador",
+   "tipo": "tema",
+   "label": "IA que controla o computador"
+  },
+  {
+   "id": "tema:OpenAI",
+   "tipo": "tema",
+   "label": "OpenAI"
+  },
+  {
+   "id": "tema:Skydive",
+   "tipo": "tema",
+   "label": "Skydive"
+  },
+  {
+   "id": "fonte:https://github.com/lymvista/DeskDive",
+   "tipo": "fonte",
+   "label": "https://github.com/lymvista/DeskDive"
+  },
+  {
+   "id": "fonte:https://github.com/saadkamal/opensky",
+   "tipo": "fonte",
+   "label": "https://github.com/saadkamal/opensky"
+  },
+  {
+   "id": "fonte:https://github.com/simular-ai/Agent-S",
+   "tipo": "fonte",
+   "label": "https://github.com/simular-ai/Agent-S"
+  },
+  {
+   "id": "fonte:https://github.com/browser-use/browser-use",
+   "tipo": "fonte",
+   "label": "https://github.com/browser-use/browser-use"
+  },
+  {
+   "id": "fonte:https://github.com/walidboulanouar/freefall",
+   "tipo": "fonte",
+   "label": "https://github.com/walidboulanouar/freefall"
+  },
+  {
+   "id": "fonte:https://betanews.com/article/openai-skydive-chatgpt-mac-voice-control/",
+   "tipo": "fonte",
+   "label": "https://betanews.com/article/openai-skydive-chatgpt-mac-voice-control/"
+  },
+  {
+   "id": "2026-12-26-golpe-kit-c1",
+   "tipo": "post",
+   "label": "golpe-kit-c1",
+   "data": "2026-12-26",
+   "score": null
+  },
+  {
+   "id": "2026-12-26-jogos-c1",
+   "tipo": "post",
+   "label": "jogos-c1",
+   "data": "2026-12-26",
+   "score": null
+  },
+  {
+   "id": "tema:jogos grátis",
+   "tipo": "tema",
+   "label": "jogos grátis"
+  },
+  {
+   "id": "tema:PC fraco",
+   "tipo": "tema",
+   "label": "PC fraco"
+  },
+  {
+   "id": "fonte:https://github.com/supertuxkart/stk-code",
+   "tipo": "fonte",
+   "label": "https://github.com/supertuxkart/stk-code"
+  },
+  {
+   "id": "fonte:https://github.com/Anuken/Mindustry",
+   "tipo": "fonte",
+   "label": "https://github.com/Anuken/Mindustry"
+  },
+  {
+   "id": "2026-12-27-gastos-c1",
+   "tipo": "post",
+   "label": "gastos-c1",
+   "data": "2026-12-27",
+   "score": null
+  },
+  {
+   "id": "cta:GASTOS",
+   "tipo": "cta",
+   "label": "GASTOS"
+  },
+  {
+   "id": "tema:gastos",
+   "tipo": "tema",
+   "label": "gastos"
+  },
+  {
+   "id": "tema:orçamento",
+   "tipo": "tema",
+   "label": "orçamento"
+  },
+  {
+   "id": "fonte:https://github.com/ellite/Wallos",
+   "tipo": "fonte",
+   "label": "https://github.com/ellite/Wallos"
+  },
+  {
+   "id": "fonte:https://github.com/spliit-app/spliit",
+   "tipo": "fonte",
+   "label": "https://github.com/spliit-app/spliit"
+  },
+  {
+   "id": "2026-12-27-tv-c1",
+   "tipo": "post",
+   "label": "tv-c1",
+   "data": "2026-12-27",
+   "score": null
+  },
+  {
+   "id": "fonte:https://github.com/yuliskov/SmartTube",
+   "tipo": "fonte",
+   "label": "https://github.com/yuliskov/SmartTube"
+  },
+  {
+   "id": "2026-12-28-claude-c1",
+   "tipo": "post",
+   "label": "claude-c1",
+   "data": "2026-12-28",
+   "score": null
+  },
+  {
+   "id": "cta:CLAUDE",
+   "tipo": "cta",
+   "label": "CLAUDE"
+  },
+  {
+   "id": "tema:Sonnet 5.6",
+   "tipo": "tema",
+   "label": "Sonnet 5.6"
+  },
+  {
+   "id": "tema:pedidos",
+   "tipo": "tema",
+   "label": "pedidos"
+  },
+  {
+   "id": "fonte:https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+   "tipo": "fonte",
+   "label": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "id": "2026-12-28-estudo-kit-c1",
+   "tipo": "post",
+   "label": "estudo-kit-c1",
+   "data": "2026-12-28",
+   "score": null
+  },
+  {
+   "id": "tema:ano novo",
+   "tipo": "tema",
+   "label": "ano novo"
+  },
+  {
+   "id": "fonte:https://github.com/go-vikunja/vikunja",
+   "tipo": "fonte",
+   "label": "https://github.com/go-vikunja/vikunja"
   }
  ],
  "links": [
@@ -10922,6 +11101,10 @@
    "target": "2026-12-07-senhas-c3"
   },
   {
+   "source": "tema:segurança",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
    "source": "tema:senhas",
    "target": "2026-11-26-5-jeitos-gratis-de-usar-menos-o-google"
   },
@@ -10968,6 +11151,10 @@
   {
    "source": "tema:senhas",
    "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "tema:senhas",
+   "target": "2026-12-26-golpe-kit-c1"
   },
   {
    "source": "empresa:1Password",
@@ -12914,6 +13101,34 @@
    "target": "2026-12-21-zoom-c3"
   },
   {
+   "source": "rede:instagram",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
+   "source": "rede:instagram",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "rede:tiktok",
    "target": "2026-11-01-anthropic-ipo-p3"
   },
@@ -14768,6 +14983,34 @@
   {
    "source": "rede:tiktok",
    "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
+   "source": "rede:tiktok",
+   "target": "2026-12-28-estudo-kit-c1"
   },
   {
    "source": "rede:youtube",
@@ -16802,6 +17045,34 @@
    "target": "2026-12-21-zoom-c3"
   },
   {
+   "source": "horario:20h",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
+   "source": "horario:20h",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "2026-11-01-github-agentes",
    "target": "tema:programação"
   },
@@ -17526,6 +17797,10 @@
    "target": "2026-11-09-programas-caros-gratis"
   },
   {
+   "source": "tema:open source",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
    "source": "tema:jogos",
    "target": "2026-11-16-gta-fas-no-celular"
   },
@@ -18180,6 +18455,10 @@
   {
    "source": "tema:Claude",
    "target": "2026-11-18-por-que-o-modo-pensar-custa-mais"
+  },
+  {
+   "source": "tema:Claude",
+   "target": "2026-12-28-claude-c1"
   },
   {
    "source": "2026-11-05-10-estilos",
@@ -20090,6 +20369,34 @@
    "target": "2026-12-21-zoom-c3"
   },
   {
+   "source": "paleta:paleta None",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
+   "source": "paleta:paleta None",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "empresa:Anthropic (Claude)",
    "target": "2026-11-07-5-skills"
   },
@@ -20280,6 +20587,10 @@
   {
    "source": "cta:TV",
    "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "cta:TV",
+   "target": "2026-12-27-tv-c1"
   },
   {
    "source": "tema:GitHub em alta",
@@ -22194,6 +22505,34 @@
    "target": "2026-12-21-zoom-c3"
   },
   {
+   "source": "pilar:reel",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
+   "source": "pilar:reel",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "formato:palco",
    "target": "2026-11-07-ia-erra-morango"
   },
@@ -23286,6 +23625,14 @@
    "target": "2026-12-21-kit-mensagem-c3"
   },
   {
+   "source": "cta:KIT",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "cta:KIT",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "fonte:https://www.science.org/doi/10.1126/science.adh2586",
    "target": "2026-11-16-5-coisas-que-a-ia-faz-por-voce"
   },
@@ -23616,6 +23963,10 @@
   {
    "source": "tema:games",
    "target": "2026-11-26-o-que-a-nvidia-nao-queria-5-programas-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:polêmica legal",
+   "target": "2026-12-25-skydive-c1"
   },
   {
    "source": "fonte:https://github.com/valentderah/totk-pc-recomp",
@@ -25360,6 +25711,10 @@
   {
    "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
    "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/moonlight-stream/moonlight-qt",
+   "target": "2026-12-27-tv-c1"
   },
   {
    "source": "fonte:https://github.com/SunshineStream/Sunshine",
@@ -27666,6 +28021,10 @@
    "target": "2026-12-19-tv-c3"
   },
   {
+   "source": "tema:TV",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
    "source": "tema:projetos",
    "target": "2026-11-17-ias-que-trabalham-por-voce"
   },
@@ -27752,6 +28111,10 @@
   {
    "source": "tema:propaganda",
    "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "tema:propaganda",
+   "target": "2026-12-27-tv-c1"
   },
   {
    "source": "tema:Android TV",
@@ -27938,6 +28301,14 @@
    "target": "2026-12-21-kit-mensagem-c3"
   },
   {
+   "source": "tema:assistente",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "tema:assistente",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "tema:kit",
    "target": "2026-11-18-5-coisas-ia-faz-mensagens"
   },
@@ -28054,6 +28425,14 @@
    "target": "2026-12-21-kit-mensagem-c3"
   },
   {
+   "source": "tema:kit",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "tema:kit",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "tema:golpe",
    "target": "2026-11-18-gta6-5-coisas-antes-da-meia-noite"
   },
@@ -28064,6 +28443,10 @@
   {
    "source": "tema:golpe",
    "target": "2026-12-07-kit-golpe-c1"
+  },
+  {
+   "source": "tema:golpe",
+   "target": "2026-12-26-golpe-kit-c1"
   },
   {
    "source": "2026-11-17-5-programas-gratis-pra-editar-o-video-do-seu-jogo",
@@ -29290,6 +29673,34 @@
    "target": "2026-12-21-zoom-c3"
   },
   {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
+   "source": "formato:reel contagem (molde campeão, visual clean)",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "tema:github",
    "target": "2026-11-18-ia-no-pc-sem-placa-nvidia"
   },
@@ -30120,6 +30531,10 @@
   {
    "source": "2026-11-17-jogos-no-celular-e-no-mac",
    "target": "fonte:https://github.com/jhaizhou-ops/S2Arm"
+  },
+  {
+   "source": "cta:JOGOS",
+   "target": "2026-12-26-jogos-c1"
   },
   {
    "source": "tema:PlayStation",
@@ -32306,6 +32721,22 @@
    "target": "2026-12-21-zoom-c3"
   },
   {
+   "source": "tema:grátis",
+   "target": "2026-12-25-skydive-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
+   "source": "tema:grátis",
+   "target": "2026-12-28-claude-c1"
+  },
+  {
    "source": "fonte:https://github.com/AdguardTeam/AdGuardHome",
    "target": "2026-12-07-internet-lenta-c1"
   },
@@ -32758,6 +33189,10 @@
    "target": "2026-12-07-pdf-gratis-c5"
   },
   {
+   "source": "fonte:https://github.com/paperless-ngx/paperless-ngx",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
    "source": "2026-11-21-5-programas-gratis-pra-ver-e-ouvir-tudo",
    "target": "cta:MIDIA"
   },
@@ -33004,6 +33439,10 @@
   {
    "source": "fonte:https://github.com/jellyfin/jellyfin",
    "target": "2026-12-18-stream-c3"
+  },
+  {
+   "source": "fonte:https://github.com/jellyfin/jellyfin",
+   "target": "2026-12-27-tv-c1"
   },
   {
    "source": "2026-11-21-5-programas-gratis-que-mostram-por-que-o-pc-trava",
@@ -33360,6 +33799,10 @@
   {
    "source": "fonte:https://github.com/home-assistant/core",
    "target": "2026-12-19-tv-c3"
+  },
+  {
+   "source": "fonte:https://github.com/home-assistant/core",
+   "target": "2026-12-27-tv-c1"
   },
   {
    "source": "2026-11-21-5-projetos-pra-parar-de-pagar-google-dropbox-netflix",
@@ -34302,6 +34745,10 @@
    "target": "2026-12-03-voce-paga-por-um-app-de-notas-5-gratis-fazem-igual"
   },
   {
+   "source": "fonte:https://github.com/AppFlowy-IO/AppFlowy",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "2026-11-23-cinco-projetos-em-alta-no-github-pro-seu-celular-android",
    "target": "cta:ANDROID"
   },
@@ -34642,6 +35089,14 @@
    "target": "2026-12-17-ads-c5"
   },
   {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-26-golpe-kit-c1"
+  },
+  {
+   "source": "fonte:https://github.com/pi-hole/pi-hole",
+   "target": "2026-12-27-tv-c1"
+  },
+  {
    "source": "fonte:https://github.com/gorhill/uBlock",
    "target": "2026-11-23-o-youtube-nao-queria-esses-5-projetos-gratis-na-sua-tv-e-no-seu-celular"
   },
@@ -34688,6 +35143,10 @@
   {
    "source": "fonte:https://github.com/gorhill/uBlock",
    "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "fonte:https://github.com/gorhill/uBlock",
+   "target": "2026-12-26-golpe-kit-c1"
   },
   {
    "source": "2026-11-23-seu-pc-velho-na-gaveta-vale-ouro-5-projetos-gratis",
@@ -34974,6 +35433,10 @@
    "target": "2026-12-19-kit-ingles-c3"
   },
   {
+   "source": "tema:estudo",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
    "target": "2026-11-26-5-coisas-que-a-ia-faz-por-voce-no-celular-e-no-pc"
   },
@@ -35000,6 +35463,10 @@
   {
    "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
    "target": "2026-12-19-kit-ingles-c3"
+  },
+  {
+   "source": "fonte:https://github.com/LibreTranslate/LibreTranslate",
+   "target": "2026-12-28-estudo-kit-c1"
   },
   {
    "source": "2026-11-26-5-ajudas-pro-seu-negocio-que-a-ia-ja-faz",
@@ -35090,6 +35557,10 @@
    "target": "2026-11-26-5-tarefas-do-seu-negocio-que-a-ia-assume"
   },
   {
+   "source": "fonte:https://github.com/firefly-iii/firefly-iii",
+   "target": "2026-12-27-gastos-c1"
+  },
+  {
    "source": "fonte:https://github.com/chatwoot/chatwoot",
    "target": "2026-11-26-5-coisas-que-a-ia-faz-por-voce-no-seu-negocio-no-pc"
   },
@@ -35120,6 +35591,10 @@
   {
    "source": "fonte:https://github.com/actualbudget/actual",
    "target": "2026-11-26-5-tarefas-do-seu-negocio-que-a-ia-assume"
+  },
+  {
+   "source": "fonte:https://github.com/actualbudget/actual",
+   "target": "2026-12-27-gastos-c1"
   },
   {
    "source": "2026-11-26-5-apps-gratis-pra-quando-o-wi-fi-cai",
@@ -35278,6 +35753,10 @@
    "target": "2026-12-19-kit-ingles-c3"
   },
   {
+   "source": "fonte:https://github.com/ankitects/anki",
+   "target": "2026-12-28-estudo-kit-c1"
+  },
+  {
    "source": "2026-11-26-5-classicos-do-pc-rodam-no-windows-de-hoje-de-graca",
    "target": "cta:CLASSICO"
   },
@@ -35390,6 +35869,10 @@
    "target": "2026-11-26-fas-refizeram-5-jogos-famosos-de-graca-pro-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/OpenTTD/OpenTTD",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
    "source": "fonte:https://github.com/luanti-org/luanti",
    "target": "2026-11-26-5-jogos-da-sua-infancia-rodam-de-graca-no-pc-de-hoje"
   },
@@ -35406,6 +35889,10 @@
    "target": "2026-11-26-fas-refizeram-5-jogos-famosos-de-graca-pro-seu-pc"
   },
   {
+   "source": "fonte:https://github.com/luanti-org/luanti",
+   "target": "2026-12-26-jogos-c1"
+  },
+  {
    "source": "fonte:https://github.com/OpenRCT2/OpenRCT2",
    "target": "2026-11-26-5-jogos-da-sua-infancia-rodam-de-graca-no-pc-de-hoje"
   },
@@ -35436,6 +35923,10 @@
   {
    "source": "fonte:https://github.com/OpenRA/OpenRA",
    "target": "2026-11-26-fas-refizeram-5-jogos-famosos-de-graca-pro-seu-pc"
+  },
+  {
+   "source": "fonte:https://github.com/OpenRA/OpenRA",
+   "target": "2026-12-26-jogos-c1"
   },
   {
    "source": "2026-11-26-5-jeitos-gratis-de-usar-menos-o-google",
@@ -35556,6 +36047,10 @@
   {
    "source": "fonte:https://github.com/beemdevelopment/Aegis",
    "target": "2026-12-07-senhas-c3"
+  },
+  {
+   "source": "fonte:https://github.com/beemdevelopment/Aegis",
+   "target": "2026-12-26-golpe-kit-c1"
   },
   {
    "source": "fonte:https://github.com/organicmaps/organicmaps",
@@ -35784,6 +36279,10 @@
   {
    "source": "tema:assinaturas",
    "target": "2026-11-26-o-que-o-spotify-nao-queria-5-projetos-gratis-no-seu-pc"
+  },
+  {
+   "source": "tema:assinaturas",
+   "target": "2026-12-27-gastos-c1"
   },
   {
    "source": "tema:spotify",
@@ -36312,6 +36811,10 @@
   {
    "source": "fonte:https://github.com/bitwarden/clients",
    "target": "2026-12-20-navegador-c3"
+  },
+  {
+   "source": "fonte:https://github.com/bitwarden/clients",
+   "target": "2026-12-26-golpe-kit-c1"
   },
   {
    "source": "fonte:https://github.com/Anarios/return-youtube-dislike",
@@ -37096,6 +37599,10 @@
   {
    "source": "tema:casa",
    "target": "2026-12-17-ads-c5"
+  },
+  {
+   "source": "tema:casa",
+   "target": "2026-12-27-tv-c1"
   },
   {
    "source": "fonte:https://github.com/alexjustesen/speedtest-tracker",
@@ -39900,6 +40407,110 @@
   {
    "source": "fonte:https://github.com/jitsi/jitsi-meet",
    "target": "2026-12-21-zoom-c3"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "cta:SKYDIVE"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "tema:IA que controla o computador"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "tema:OpenAI"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "tema:Skydive"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "fonte:https://github.com/lymvista/DeskDive"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "fonte:https://github.com/saadkamal/opensky"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "fonte:https://github.com/simular-ai/Agent-S"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "fonte:https://github.com/browser-use/browser-use"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "fonte:https://github.com/walidboulanouar/freefall"
+  },
+  {
+   "source": "2026-12-25-skydive-c1",
+   "target": "fonte:https://betanews.com/article/openai-skydive-chatgpt-mac-voice-control/"
+  },
+  {
+   "source": "2026-12-26-jogos-c1",
+   "target": "tema:jogos grátis"
+  },
+  {
+   "source": "2026-12-26-jogos-c1",
+   "target": "tema:PC fraco"
+  },
+  {
+   "source": "2026-12-26-jogos-c1",
+   "target": "fonte:https://github.com/supertuxkart/stk-code"
+  },
+  {
+   "source": "2026-12-26-jogos-c1",
+   "target": "fonte:https://github.com/Anuken/Mindustry"
+  },
+  {
+   "source": "2026-12-27-gastos-c1",
+   "target": "cta:GASTOS"
+  },
+  {
+   "source": "2026-12-27-gastos-c1",
+   "target": "tema:gastos"
+  },
+  {
+   "source": "2026-12-27-gastos-c1",
+   "target": "tema:orçamento"
+  },
+  {
+   "source": "2026-12-27-gastos-c1",
+   "target": "fonte:https://github.com/ellite/Wallos"
+  },
+  {
+   "source": "2026-12-27-gastos-c1",
+   "target": "fonte:https://github.com/spliit-app/spliit"
+  },
+  {
+   "source": "2026-12-27-tv-c1",
+   "target": "fonte:https://github.com/yuliskov/SmartTube"
+  },
+  {
+   "source": "2026-12-28-claude-c1",
+   "target": "cta:CLAUDE"
+  },
+  {
+   "source": "2026-12-28-claude-c1",
+   "target": "tema:Sonnet 5.6"
+  },
+  {
+   "source": "2026-12-28-claude-c1",
+   "target": "tema:pedidos"
+  },
+  {
+   "source": "2026-12-28-claude-c1",
+   "target": "fonte:https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "source": "2026-12-28-estudo-kit-c1",
+   "target": "tema:ano novo"
+  },
+  {
+   "source": "2026-12-28-estudo-kit-c1",
+   "target": "fonte:https://github.com/go-vikunja/vikunja"
   }
  ]
 }

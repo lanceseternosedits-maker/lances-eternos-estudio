@@ -1,0 +1,49 @@
+{
+ "data": "2026-12-25",
+ "categoria": "novidade",
+ "pilar": "reel",
+ "formato": "reel contagem (molde campeão, visual clean)",
+ "temas": [
+  "IA que controla o computador",
+  "OpenAI",
+  "Skydive",
+  "grátis",
+  "polêmica legal"
+ ],
+ "fontes": [
+  "https://github.com/lymvista/DeskDive",
+  "https://github.com/saadkamal/opensky",
+  "https://github.com/simular-ai/Agent-S",
+  "https://github.com/browser-use/browser-use",
+  "https://github.com/walidboulanouar/freefall",
+  "https://betanews.com/article/openai-skydive-chatgpt-mac-voice-control/"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): DeskDive 5.959, OpenSky 7.949, Agent S 13.315, browser use 124.239, Freefall 42.001; total 193.463.",
+ "cta": "SKYDIVE",
+ "polemica": true,
+ "candidato": "skydive-c1",
+ "primeiro_comentario": "💬 Comenta SKYDIVE que eu te mando os links\nQuer o kit com 10 assistentes prontos? Comenta KIT",
+ "pedido": "Rodada de qui 24/12 (vagas sex 25/12 19:30 a seg 28/12 21:30)",
+ "status": "descartado",
+ "horario": "19:30",
+ "horarios": {
+  "instagram": "2026-12-25 19:30",
+  "tiktok": "2026-12-25 19:30"
+ },
+ "vaga": 1,
+ "conceito": "Escritório de madrugada: cursor fantasma digita e clica sozinho em janelas; mascote de fone observa. Gancho: etiqueta de preço US$ 100 riscada. Nº 1: janela abre outras 5 janelas sozinha. Fechamento: lista numa cortina de blocos.",
+ "elementos": {
+  "etiqueta": "d) faixa diagonal de aviso",
+  "nome": "b) carimbo batendo",
+  "contador": "f) termômetro",
+  "legenda": "c) karaokê com marca-texto deslizando",
+  "transicao": "b) chicote de câmera",
+  "mascote": "fone + cursor na mão, ação: observar e cutucar o cursor",
+  "camera": "c) travelling lateral",
+  "fechamento": "b) pódio",
+  "tipografia": "b) Archivo Black",
+  "som": "trilha 2"
+ },
+ "status_antes_filtro": "roteiro aguardando aprovação",
+ "nota_filtro": "chance 41%, abaixo do corte"
+}

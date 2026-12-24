@@ -1,0 +1,95 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Ano novo, meta de estudar de novo? Quatro projetos grátis e um assistente ajudam de verdade.",
+ "conceito": "5 coisas que a IA faz por você (estudar): biblioteca de manhã, pilhas de livros e cartões flutuando; mascote de óculos e mochila. Nº 1: livro abre e pergunta de volta.",
+ "brinde": "DM do KIT (checkout do Super Assistente de IA) + links dos 4 projetos",
+ "fontes": [
+  "https://github.com/go-vikunja/vikunja",
+  "https://github.com/LibreTranslate/LibreTranslate",
+  "https://github.com/ankitects/anki",
+  "https://github.com/AppFlowy-IO/AppFlowy"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Vikunja 6.457, LibreTranslate 18.173, Anki 33.699, AppFlowy 80.849; total 139.178.",
+ "obs": "Assistente nº 1 = Parceiro de estudos (📚, nº 7 do kit). Anki: grátis no PC e Android; no iPhone o app é pago (não citado).",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "a) caixa creme no topo",
+  "nome": "a) texto embaralhado decifrando",
+  "contador": "b) odômetro de rolinhos",
+  "legenda": "a) bloco de 4 palavras",
+  "transicao": "c) íris circular",
+  "mascote": "óculos + mochila, ação: ler",
+  "camera": "c) travelling lateral",
+  "fechamento": "e) página de caderno",
+  "tipografia": "e) Caveat nos enfeites + Space Grotesk",
+  "som": "trilha 1"
+ },
+ "palavras": 94,
+ "duracao_estimada_s": 33.0,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "ANO NOVO, ESTUDO NOVO",
+   "fala": "Ano novo, meta de estudar de novo? Quatro projetos grátis e um assistente ajudam de verdade.",
+   "legenda": "Ano novo, meta de estudar de novo? Quatro projetos grátis e um assistente ajudam de verdade.",
+   "itens": "estudo-kit-c1",
+   "etiqueta": [
+    "ANO NOVO, ESTUDO NOVO",
+    "4 GRÁTIS, +139 MIL ESTRELAS",
+    "E O Nº 1 É O SEU PARCEIRO DE ESTUDOS"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Vikunja",
+   "fala": "Quinto: Vikunja. Organiza as tarefas de estudo da semana.",
+   "legenda": "Quinto: Vikunja. Organiza as tarefas de estudo da semana.",
+   "repo": "go-vikunja/vikunja",
+   "estrelas": 6457
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "LibreTranslate",
+   "fala": "Quarto: LibreTranslate. Traduz texto no seu PC, sem mandar pra ninguém.",
+   "legenda": "Quarto: LibreTranslate. Traduz texto no seu PC, sem mandar pra ninguém.",
+   "repo": "LibreTranslate/LibreTranslate",
+   "estrelas": 18173
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "Anki",
+   "fala": "Terceiro: Anki. Cartões que fazem você decorar a matéria. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: Anki. Cartões que fazem você decorar a matéria. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "repo": "ankitects/anki",
+   "estrelas": 33699
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "AppFlowy",
+   "fala": "Segundo: AppFlowy. Alternativa grátis ao Notion pra organizar a matéria.",
+   "legenda": "Segundo: AppFlowy. Alternativa grátis ao Notion pra organizar a matéria.",
+   "repo": "AppFlowy-IO/AppFlowy",
+   "estrelas": 80849
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Parceiro de estudos",
+   "fala": "E o primeiro: Parceiro de estudos. Faz perguntas e corrige você até a matéria fixar.",
+   "legenda": "E o primeiro: Parceiro de estudos. Faz perguntas e corrige você até a matéria fixar."
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Qual matéria você mais adia estudar?",
+   "legenda": "Comenta KIT e me segue. Qual matéria você mais adia estudar?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "voz": "Puck",
+ "estilo": "narrador de Reels brasileiro, ritmo firme, 2,8 palavras por segundo",
+ "formato": "reel formato 3 (contagem regressiva com mistério)",
+ "categoria": "novidade",
+ "chave": "KIT",
+ "tese": "Todo fim de ano cai golpe. Quatro projetos grátis e um assistente protegem você.",
+ "conceito": "5 coisas que a IA faz por você (golpes): guichê de segurança de aeroporto, esteira que escaneia mensagens; mascote de crachá e lanterna. Nº 1: esteira rejeita mensagem com carimbo GOLPE.",
+ "brinde": "DM do KIT (checkout do Super Assistente de IA) + links dos 4 projetos",
+ "fontes": [
+  "https://github.com/beemdevelopment/Aegis",
+  "https://github.com/bitwarden/clients",
+  "https://github.com/gorhill/uBlock",
+  "https://github.com/pi-hole/pi-hole"
+ ],
+ "prova_viral": "Estrelas no GitHub (API de busca, 24/12/2026): Aegis 13.911, Bitwarden 14.515, uBlock Origin 70.490, Pi-hole 63.007; total 161.923.",
+ "obs": "Assistente nº 1 = Detector de golpe (🛡️, nº 10 do kit). Pi-hole bloqueia sites suspeitos \"com as listas certas\".",
+ "polemica": false,
+ "elementos": {
+  "etiqueta": "g) placa de rua/aeroporto",
+  "nome": "e) letras caindo e encaixando",
+  "contador": "c) velocímetro/medidor circular",
+  "legenda": "e) tarja de TV/arcade",
+  "transicao": "f) zoom atravessando uma tela",
+  "mascote": "crachá + lanterna, ação: escanear",
+  "camera": "f) plongée/contra-plongée",
+  "fechamento": "f) cartões que viram",
+  "tipografia": "f) Bebas Neue",
+  "som": "trilha 3"
+ },
+ "palavras": 92,
+ "duracao_estimada_s": 32.3,
+ "segmentos": [
+  {
+   "cena": "gancho",
+   "tag": "GOLPE NO FIM DE ANO? PROTEJA-SE",
+   "fala": "Todo fim de ano cai golpe. Quatro projetos grátis e um assistente protegem você.",
+   "legenda": "Todo fim de ano cai golpe. Quatro projetos grátis e um assistente protegem você.",
+   "itens": "golpe-kit-c1",
+   "etiqueta": [
+    "GOLPE NO FIM DE ANO? PROTEJA-SE",
+    "4 GRÁTIS, +161 MIL ESTRELAS",
+    "E O Nº 1 CONFERE A MENSAGEM ANTES DO CLIQUE"
+   ]
+  },
+  {
+   "cena": "n5",
+   "tag": "5º",
+   "item": "Aegis",
+   "fala": "Quinto: Aegis. Guarda seus códigos de verificação, mesmo sem internet.",
+   "legenda": "Quinto: Aegis. Guarda seus códigos de verificação, mesmo sem internet.",
+   "repo": "beemdevelopment/Aegis",
+   "estrelas": 13911
+  },
+  {
+   "cena": "n4",
+   "tag": "4º",
+   "item": "Bitwarden",
+   "fala": "Quarto: Bitwarden. Guarda todas as suas senhas num cofre só.",
+   "legenda": "Quarto: Bitwarden. Guarda todas as suas senhas num cofre só.",
+   "repo": "bitwarden/clients",
+   "estrelas": 14515
+  },
+  {
+   "cena": "n3",
+   "tag": "3º",
+   "item": "uBlock Origin",
+   "fala": "Terceiro: uBlock Origin. Bloqueia anúncio e site perigoso no navegador. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "legenda": "Terceiro: uBlock Origin. Bloqueia anúncio e site perigoso no navegador. Essa é legalzinha… comenta KIT, deixa o like e manda pra um amigo.",
+   "repo": "gorhill/uBlock",
+   "estrelas": 70490
+  },
+  {
+   "cena": "n2",
+   "tag": "2º",
+   "item": "Pi-hole",
+   "fala": "Segundo: Pi-hole. Bloqueia anúncio e site suspeito na casa inteira.",
+   "legenda": "Segundo: Pi-hole. Bloqueia anúncio e site suspeito na casa inteira.",
+   "repo": "pi-hole/pi-hole",
+   "estrelas": 63007
+  },
+  {
+   "cena": "n1",
+   "tag": "1º",
+   "item": "Detector de golpe",
+   "fala": "E o primeiro: Detector de golpe. Confere a mensagem suspeita antes de você clicar.",
+   "legenda": "E o primeiro: Detector de golpe. Confere a mensagem suspeita antes de você clicar."
+  },
+  {
+   "cena": "cta",
+   "fala": "Comenta KIT e me segue. Qual golpe quase pegou você?",
+   "legenda": "Comenta KIT e me segue. Qual golpe quase pegou você?"
+  }
+ ]
+}
