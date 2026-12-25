@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-25 07:44",
+ "em": "2026-12-25 19:40",
  "leitura": "metricool_2026-12-25.json",
- "resumo": "Décima nona leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (~11 dias) e, desde ontem 19h41, os Reels mal se mexeram (+5 views no Instagram, só ESTUDIO +3, PLACA +1 e CLIPE +1; +0 no TikTok). A janela de 14 dias agora começa em 11/12, então os 3 Reels de 10/12 (WINDOWS 738) saíram da conta e a mediana caiu para 142 views em 12 Reels; o gargalo segue sendo publicar, e não há nada agendado depois de 14/12.",
+ "resumo": "Vigésima leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (~11 dias) e, desde 07h42 de hoje, nada mudou no Instagram (mesmos 12 Reels, mesmos números) e o TikTok ganhou 1 view (SKILLS 26→27). Vale tudo da leitura da manhã: mediana de 142 views em 12 Reels, topo COMPUTADOR 396 e ANDROID 390 (marca/objeto de casa com incômodo concreto); o gargalo segue sendo publicar, sem nada agendado depois de 14/12.",
  "itens": [
   {
    "tipo": "alerta",
    "titulo": "Sem Reel novo há 11 dias, e a cauda está zerada",
-   "evidencia": "Último Reel e último TikTok em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 25/12 07h42. De 24/12 19h41 para 25/12 07h42: +5 views no Instagram (ESTUDIO 70→73, PLACA 319→320, CLIPE 131→132) e +0 no TikTok. publicacoes.json não tem nada depois de 14/12 19h45.",
+   "evidencia": "Último Reel e último TikTok em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 25/12 19h39. De 25/12 07h42 para 19h39: +0 views no Instagram (12 Reels idênticos) e +1 no TikTok (SKILLS 26→27). Desde 24/12 19h41, só +5 no Instagram.",
    "acao": "Publicar já as pastas prontas, começando pela manhã (06h–09h) com tema novo de dor de massa; sem post novo não há o que medir e a conta esfria."
   },
   {
