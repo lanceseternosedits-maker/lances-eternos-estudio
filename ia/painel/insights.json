@@ -1,13 +1,13 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-26 07:42",
+ "em": "2026-12-26 19:41",
  "leitura": "metricool_2026-12-26.json",
- "resumo": "21ª leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (~12 dias) e, desde 25/12 19h39, o Instagram ganhou só +7 views e o TikTok +0. A janela de 14 dias perdeu os 3 Reels de 11/12 (WINDOWS ~730 inclusive): agora são 9 Reels, mediana 146, topo COMPUTADOR 397 e ANDROID 391; o gargalo segue sendo publicar.",
+ "resumo": "22ª leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (12 dias) e, desde a leitura das 07h41 de hoje, o Instagram ganhou +0 views e o TikTok +3 (todas no DEVIA). Seguem 9 Reels na janela, mediana 146, topo COMPUTADOR 397 e ANDROID 391; o gargalo continua sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há 12 dias, conta esfriando",
-   "evidencia": "Último Reel e TikTok em 14/12 19h31; o Metricool não traz nada de 15/12 a 26/12 07h41. De 25/12 19h39 para agora: +7 views somadas nos 9 Reels (máx. +2 no CLIPE) e +0 no TikTok. Os 3 Reels de 11/12 saíram da janela de 14 dias.",
+   "titulo": "Sem Reel novo há 12 dias, conta parada",
+   "evidencia": "Último Reel e TikTok em 14/12 19h31; o Metricool não traz nada de 15/12 a 26/12 19h37. De 26/12 07h41 para agora: +0 views somadas nos 9 Reels e +3 no TikTok. Na próxima semana os Reels de 12–14/12 começam a sair da janela de 14 dias.",
    "acao": "Publicar já as pastas prontas, a 1ª na manhã (06h–09h) com tema novo de dor de massa; sem post novo não há o que medir e na próxima semana a janela fica vazia."
   },
   {
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (9 vídeos, 1–90; só CLIPE passou de 20) contra 146 no Instagram; 148 views no total; +0 desde a leitura anterior.",
+   "evidencia": "Mediana de 8 views por vídeo (9 vídeos, 1–90; só CLIPE passou de 20) contra 146 no Instagram; 151 views no total; +3 desde a leitura da manhã (DEVIA 3→6).",
    "acao": "Manter como espelho sem esforço extra até o Instagram voltar a publicar; não mexer em roteiro por causa do TikTok."
   }
  ],

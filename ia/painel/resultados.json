@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-26 07:39",
+ "gerado_em": "2026-12-26 19:39",
  "leitura": "metricool_2026-12-26.json",
- "lido_em": "2026-12-26 07:41",
+ "lido_em": "2026-12-26 19:39",
  "periodo": [
   "2026-12-12",
   "2026-12-26"
@@ -14,7 +14,7 @@
   "envios": 14,
   "comentarios": 22,
   "mediana_views_ig": 146,
-  "views_tiktok_video": 148,
+  "views_tiktok_video": 151,
   "mediana_tiktok_video": 8,
   "mediana_tiktok_fotos": null
  },
@@ -108,11 +108,11 @@
    "tempo_medio_s": 6.453,
    "duracao_s": 32.7,
    "assistido_pct": 19.7,
-   "passou_3s_pct": 27.2,
+   "passou_3s_pct": 27.199997,
    "salvar_pct": 0.9,
    "enviar_pct": 0.0,
    "comentar_pct": 2.8,
-   "tiktok_views": 3,
+   "tiktok_views": 6,
    "vs_mediana": 1.0
   },
   {
@@ -204,7 +204,7 @@
    "tempo_medio_s": 3.87,
    "duracao_s": 30.8,
    "assistido_pct": 12.6,
-   "passou_3s_pct": 27.4,
+   "passou_3s_pct": 27.400002,
    "salvar_pct": 0.0,
    "enviar_pct": 0.0,
    "comentar_pct": 0.9,
@@ -267,7 +267,7 @@
    "n": 3,
    "mediana_views": 146,
    "salvar_pct": 0.9,
-   "passou_3s_pct": 27.4
+   "passou_3s_pct": 27.400002
   },
   {
    "nome": "tarde (12–17h)",
@@ -309,7 +309,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 50.2,
+    "idade_mediana_dias": 50.7,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -361,7 +361,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 45.9,
+    "idade_mediana_dias": 46.4,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -417,7 +417,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 38.3,
+    "idade_mediana_dias": 38.8,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -465,7 +465,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.3,
     "passou_3s_pct": 41.5,
-    "idade_mediana_dias": 13.8,
+    "idade_mediana_dias": 14.3,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
@@ -487,7 +487,7 @@
      }
     },
     "tiktok_videos": 30,
-    "tiktok_views": 497,
+    "tiktok_views": 500,
     "tiktok_mediana": 8.0
    }
   ],
@@ -659,7 +659,7 @@
   },
   {
    "titulo": "5 programas que valem ouro pro Windows",
-   "views": 3,
+   "views": 6,
    "foto": false,
    "pasta": "2026-11-22-o-windows-esconde-5-programas-gratis"
   },
