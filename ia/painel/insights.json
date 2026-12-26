@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-25 19:40",
- "leitura": "metricool_2026-12-25.json",
- "resumo": "Vigésima leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (~11 dias) e, desde 07h42 de hoje, nada mudou no Instagram (mesmos 12 Reels, mesmos números) e o TikTok ganhou 1 view (SKILLS 26→27). Vale tudo da leitura da manhã: mediana de 142 views em 12 Reels, topo COMPUTADOR 396 e ANDROID 390 (marca/objeto de casa com incômodo concreto); o gargalo segue sendo publicar, sem nada agendado depois de 14/12.",
+ "em": "2026-12-26 07:42",
+ "leitura": "metricool_2026-12-26.json",
+ "resumo": "21ª leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (~12 dias) e, desde 25/12 19h39, o Instagram ganhou só +7 views e o TikTok +0. A janela de 14 dias perdeu os 3 Reels de 11/12 (WINDOWS ~730 inclusive): agora são 9 Reels, mediana 146, topo COMPUTADOR 397 e ANDROID 391; o gargalo segue sendo publicar.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há 11 dias, e a cauda está zerada",
-   "evidencia": "Último Reel e último TikTok em 14/12 às 19h31; o Metricool não devolve nada de 15/12 até 25/12 19h39. De 25/12 07h42 para 19h39: +0 views no Instagram (12 Reels idênticos) e +1 no TikTok (SKILLS 26→27). Desde 24/12 19h41, só +5 no Instagram.",
-   "acao": "Publicar já as pastas prontas, começando pela manhã (06h–09h) com tema novo de dor de massa; sem post novo não há o que medir e a conta esfria."
+   "titulo": "Sem Reel novo há 12 dias, conta esfriando",
+   "evidencia": "Último Reel e TikTok em 14/12 19h31; o Metricool não traz nada de 15/12 a 26/12 07h41. De 25/12 19h39 para agora: +7 views somadas nos 9 Reels (máx. +2 no CLIPE) e +0 no TikTok. Os 3 Reels de 11/12 saíram da janela de 14 dias.",
+   "acao": "Publicar já as pastas prontas, a 1ª na manhã (06h–09h) com tema novo de dor de massa; sem post novo não há o que medir e na próxima semana a janela fica vazia."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Dor de massa + marca grande no gancho",
-   "evidencia": "Nos 12 Reels de 11–14/12, os 3 que passaram de 300 têm dor que todo mundo sente: COMPUTADOR (\"Você ainda paga por programa?\") 396 views, 11 salvos/5 envios; ANDROID (YouTube sem anúncio) 390, 8 salvos; PLACA 14/12 (\"Você paga mensalidade de IA?\") 320, 6 salvos/5 envios. Os demais ficaram entre 33 e 145.",
-   "acao": "1ª frase com incômodo que todo mundo tem (mensalidade, propaganda, programa pago) e marca grande no 1º quadro; evitar dor de nicho (cardápio 33, skills de agência 96)."
-  },
-  {
-   "tipo": "alerta",
-   "titulo": "Repetição: PLACA relativiza, mas a regra fica",
-   "evidencia": "PLACA 14/12 repetiu Ollama/llama.cpp do PLACA de 12/12 e fez 320 (o de 12/12 fez 145). Já SEGUNDA (programas do DEVIA) 139 e 1 salvo, CLIPE 132 e 0 salvos, EDITAR 109.",
-   "acao": "Manter: nada de programa repetido em 14 dias. Exceção possível a testar: mesmo tema com gancho bem melhor (PLACA ganhou pelo gancho \"mensalidade\")."
+   "titulo": "Dor de massa + marca/objeto de casa no gancho",
+   "evidencia": "Os 3 Reels acima de 300 têm incômodo que todo mundo sente: COMPUTADOR (\"Você ainda paga por programa?\") 397 views, 11 salvos (3,2%)/5 envios; ANDROID (YouTube sem anúncio) 391, 8 salvos; PLACA 14/12 (\"Você paga mensalidade de IA?\") 321, 6 salvos/5 envios. Os outros 6 ficaram entre 73 e 146.",
+   "acao": "1ª frase com incômodo de massa (mensalidade, propaganda, programa pago) e marca grande ou objeto de casa no 1º quadro; nada de dor de nicho."
   },
   {
    "tipo": "testar",
-   "titulo": "Manhã (06h–11h) segue na frente",
-   "evidencia": "Mediana de views por faixa (4 Reels cada): manhã 264 (passa 3 s 43,3%, salvar 1,65%), noite 138 (32,5%), tarde 126 (33,3%). Sem os Reels de 10/12 a vantagem da manhã encolheu (era 390), mas continua.",
-   "acao": "Tema mais forte do dia às 06h–09h; ainda há mistura de tema e horário, então mais 1 semana de posts antes de mudar a grade."
+   "titulo": "Manhã (06h–11h) segue bem na frente",
+   "evidencia": "Mediana por faixa (3 Reels cada): manhã 391 views (43,9% passam dos 3 s, salvar 2,5%), tarde 144 (34,4%), noite 146 (27,4%, salvar 0,9%). Exceção: SEGUNDA às 06h08 fez 139 apesar de 48% nos 3 s.",
+   "acao": "Colocar os temas mais fortes entre 08h e 10h; noite só para tema já testado."
   },
   {
    "tipo": "corrigir",
    "titulo": "Gancho e retenção ainda baixos",
-   "evidencia": "Mediana de 35,95% passa dos 3 s; piores: EDITAR 22,1%, DEVIA 27,4%, CLIPE 27,6%, SKILLS 29,7%. Quem fica vê ~20% do vídeo; os 3 melhores têm tempo médio de 7,2 a 8,9 s contra 3,1–3,9 s dos piores (CARDÁPIO, SKILLS, CLIPE).",
-   "acao": "Mostrar o resultado (Windows limpo, YouTube sem anúncio) no 1º segundo e trazer o item nº 1 mais cedo; CTA na nº 3."
+   "evidencia": "Mediana de 41,5% passa dos 3 s; piores: DEVIA 27,2%, CLIPE 27,4%, KIT 32,1%. Quem fica vê ~22% do vídeo; os 3 melhores têm 7,2–8,9 s de tempo médio contra 3,9 s do CLIPE.",
+   "acao": "Abrir com pergunta/conflito na 1ª frase e mostrar o item nº 5 já no 2º segundo; nunca abrir com elogio genérico (\"valem ouro\")."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "Repetir programa/tema não paga",
+   "evidencia": "SEGUNDA (programas do DEVIA) 139 e 1 salvo; DEVIA 146 dois dias depois do WINDOWS; CLIPE 134 com 0 salvos. PLACA 14/12 (321) só subiu sobre o PLACA de 12/12 (146) pelo gancho \"mensalidade\".",
+   "acao": "Nada de programa repetido em 14 dias; se repetir tema, só com gancho claramente melhor."
   },
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 9,5 views por vídeo (12 vídeos, 1–90; só CLIPE passou de 40) contra 142 no Instagram; 214 views no total. +0 view desde a leitura anterior.",
-   "acao": "Sem mudança: não gastar roteiro exclusivo para o TikTok até destravar a distribuição."
+   "evidencia": "Mediana de 8 views por vídeo (9 vídeos, 1–90; só CLIPE passou de 20) contra 146 no Instagram; 148 views no total; +0 desde a leitura anterior.",
+   "acao": "Manter como espelho sem esforço extra até o Instagram voltar a publicar; não mexer em roteiro por causa do TikTok."
   }
  ],
  "semanas": [
