@@ -1,43 +1,43 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-26 19:41",
- "leitura": "metricool_2026-12-26.json",
- "resumo": "22ª leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (12 dias) e, desde a leitura das 07h41 de hoje, o Instagram ganhou +0 views e o TikTok +3 (todas no DEVIA). Seguem 9 Reels na janela, mediana 146, topo COMPUTADOR 397 e ANDROID 391; o gargalo continua sendo publicar.",
+ "em": "2026-12-27 07:42",
+ "leitura": "metricool_2026-12-27.json",
+ "resumo": "23ª leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (13 dias) e, desde ontem 19h39, os 6 Reels que restam somaram só +10 views e o TikTok +0. Os 3 Reels de 12/12 (ANDROID 391, PLACA 146, WINDOWS-DEVIA 146) já saíram da janela; restam 6, mediana 143, e em 1 semana ela fica vazia — publicar continua sendo o único gargalo.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Sem Reel novo há 12 dias, conta parada",
-   "evidencia": "Último Reel e TikTok em 14/12 19h31; o Metricool não traz nada de 15/12 a 26/12 19h37. De 26/12 07h41 para agora: +0 views somadas nos 9 Reels e +3 no TikTok. Na próxima semana os Reels de 12–14/12 começam a sair da janela de 14 dias.",
-   "acao": "Publicar já as pastas prontas, a 1ª na manhã (06h–09h) com tema novo de dor de massa; sem post novo não há o que medir e na próxima semana a janela fica vazia."
+   "titulo": "13 dias sem Reel; a janela de 14 dias está esvaziando",
+   "evidencia": "Último Reel e TikTok em 14/12 19h31; nada no Metricool de 15/12 a 27/12 07h37. Hoje saíram da janela os 3 Reels de 12/12 (ANDROID 391, PLACA 146, DEVIA 146): de 9 para 6 Reels. De 26/12 19h39 para agora: +10 views somadas e +0 no TikTok.",
+   "acao": "Publicar já as pastas prontas, a 1ª entre 08h e 10h com dor de massa; até 28/12 sem post novo o painel perde mais Reels e não há o que medir."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Dor de massa + marca/objeto de casa no gancho",
-   "evidencia": "Os 3 Reels acima de 300 têm incômodo que todo mundo sente: COMPUTADOR (\"Você ainda paga por programa?\") 397 views, 11 salvos (3,2%)/5 envios; ANDROID (YouTube sem anúncio) 391, 8 salvos; PLACA 14/12 (\"Você paga mensalidade de IA?\") 321, 6 salvos/5 envios. Os outros 6 ficaram entre 73 e 146.",
+   "titulo": "Dor de massa no gancho segue sendo o que funciona",
+   "evidencia": "Os 2 Reels acima de 300 na janela têm incômodo de todo mundo: COMPUTADOR (\"Você ainda paga por programa?\") 398 views, 11 salvos (3,2%)/5 envios; PLACA 14/12 (\"Você paga mensalidade de IA?\") 323, 6 salvos/5 envios. Os outros 4 ficaram entre 75 e 145. O ANDROID (391, YouTube sem anúncio), que saiu da janela hoje, seguia o mesmo padrão.",
    "acao": "1ª frase com incômodo de massa (mensalidade, propaganda, programa pago) e marca grande ou objeto de casa no 1º quadro; nada de dor de nicho."
   },
   {
    "tipo": "testar",
-   "titulo": "Manhã (06h–11h) segue bem na frente",
-   "evidencia": "Mediana por faixa (3 Reels cada): manhã 391 views (43,9% passam dos 3 s, salvar 2,5%), tarde 144 (34,4%), noite 146 (27,4%, salvar 0,9%). Exceção: SEGUNDA às 06h08 fez 139 apesar de 48% nos 3 s.",
-   "acao": "Colocar os temas mais fortes entre 08h e 10h; noite só para tema já testado."
+   "titulo": "Horário: manhã ainda na frente, mas a amostra encolheu",
+   "evidencia": "Com 2 Reels por faixa: manhã 270 views de mediana (45,6% passam dos 3 s), noite 230 (35,3%), tarde 110 (34,2%, mas salvar 3,6%). A noite subiu só por causa do PLACA 19h31 (323); com os 3 de 12/12 fora, é cedo para cravar.",
+   "acao": "Manter os temas mais fortes entre 08h e 10h e usar a noite só para tema já testado; reavaliar quando houver 3+ Reels novos por faixa."
   },
   {
    "tipo": "corrigir",
    "titulo": "Gancho e retenção ainda baixos",
-   "evidencia": "Mediana de 41,5% passa dos 3 s; piores: DEVIA 27,2%, CLIPE 27,4%, KIT 32,1%. Quem fica vê ~22% do vídeo; os 3 melhores têm 7,2–8,9 s de tempo médio contra 3,9 s do CLIPE.",
-   "acao": "Abrir com pergunta/conflito na 1ª frase e mostrar o item nº 5 já no 2º segundo; nunca abrir com elogio genérico (\"valem ouro\")."
+   "evidencia": "Mediana de 39,75% passa dos 3 s (era 41,5% com os 9 Reels); piores CLIPE 26,9% e KIT 31,8%. Quem fica vê ~22% do vídeo; COMPUTADOR, SEGUNDA e PLACA têm 7,2–8,9 s de tempo médio contra 3,8 s do CLIPE.",
+   "acao": "Abrir com pergunta/conflito na 1ª frase e mostrar o item nº 5 já no 2º segundo; nunca abrir com elogio genérico."
   },
   {
    "tipo": "alerta",
    "titulo": "Repetir programa/tema não paga",
-   "evidencia": "SEGUNDA (programas do DEVIA) 139 e 1 salvo; DEVIA 146 dois dias depois do WINDOWS; CLIPE 134 com 0 salvos. PLACA 14/12 (321) só subiu sobre o PLACA de 12/12 (146) pelo gancho \"mensalidade\".",
+   "evidencia": "SEGUNDA (programas repetidos do DEVIA) 141 views e 1 salvo; CLIPE 136 com 0 salvos; ESTUDIO (Kokoro/whisper.cpp, repetidos no PLACA e KIT) 75. PLACA 14/12 só passou de 300 pelo gancho \"mensalidade\".",
    "acao": "Nada de programa repetido em 14 dias; se repetir tema, só com gancho claramente melhor."
   },
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (9 vídeos, 1–90; só CLIPE passou de 20) contra 146 no Instagram; 151 views no total; +3 desde a leitura da manhã (DEVIA 3→6).",
+   "evidencia": "Mediana de 8 views por vídeo (6 vídeos, 1–90; só CLIPE passou de 20), 123 views no total contra mediana 143 no Instagram; +0 desde ontem à noite.",
    "acao": "Manter como espelho sem esforço extra até o Instagram voltar a publicar; não mexer em roteiro por causa do TikTok."
   }
  ],
@@ -48,6 +48,6 @@
   "Salvar subiu de 0,7% para 2,5% e enviar de 0,0% para 1,0%; comentar igual (1,3%).",
   "Gancho quase igual: 44,3% → 42,5% passam dos 3 s.",
   "TikTok caiu de mediana 29,5 para 8 views (239 views em 15 vídeos).",
-  "S3 dez (15–21/12) ainda sem nenhum Reel publicado."
+  "S3 dez (15–21/12) e S4 dez (22–27/12) sem nenhum Reel publicado."
  ]
 }

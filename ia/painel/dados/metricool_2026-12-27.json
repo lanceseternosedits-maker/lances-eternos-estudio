@@ -1,0 +1,186 @@
+{
+ "lido_em": "2026-12-27 07:40",
+ "periodo": [
+  "2026-12-13",
+  "2026-12-27"
+ ],
+ "instagram_campos": [
+  "data_utc",
+  "url",
+  "views",
+  "alcance",
+  "curtidas",
+  "comentarios",
+  "salvamentos",
+  "envios",
+  "tempo_medio_s",
+  "taxa_3s",
+  "titulo",
+  "pasta"
+ ],
+ "instagram": [
+  [
+   "20261214223112",
+   "https://www.instagram.com/reel/Dg8h_XFRa7l/",
+   323,
+   275,
+   7,
+   1,
+   6,
+   5,
+   7.154,
+   43.8,
+   "5 projetos grátis de IA na placa Nvidia",
+   "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia"
+  ],
+  [
+   "20261214151052",
+   "https://www.instagram.com/reel/Dg7vNPTqw3y/",
+   75,
+   64,
+   2,
+   1,
+   3,
+   0,
+   12.237,
+   36.5,
+   "Estúdio de voz grátis no PC",
+   "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta"
+  ],
+  [
+   "20261214090846",
+   "https://www.instagram.com/reel/Dg7F9J7sZn3/",
+   141,
+   126,
+   3,
+   1,
+   1,
+   0,
+   7.47,
+   48.1,
+   "5 grátis pra começar a segunda",
+   "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  ],
+  [
+   "20261213220337",
+   "https://www.instagram.com/reel/Dg56ComOvKo/",
+   136,
+   119,
+   0,
+   1,
+   0,
+   0,
+   3.819,
+   26.9,
+   "5 grátis pra clipar o GTA 6",
+   "2026-11-17-5-programas-gratis-pra-editar-o-video-do-seu-jogo"
+  ],
+  [
+   "20261213160636",
+   "https://www.instagram.com/reel/Dg5RL9YqxY_/",
+   145,
+   125,
+   2,
+   3,
+   3,
+   1,
+   5.033,
+   31.8,
+   "4 grátis e um assistente de contas",
+   "2026-11-23-5-coisas-que-a-ia-faz-por-voce-no-computador-contas-github"
+  ],
+  [
+   "20261213120454",
+   "https://www.instagram.com/reel/Dg41Q0GhMBu/",
+   398,
+   342,
+   9,
+   6,
+   11,
+   5,
+   8.901,
+   43.0,
+   "5 grátis pro computador",
+   "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade"
+  ]
+ ],
+ "tiktok_campos": [
+  "data_utc",
+  "url",
+  "duracao_s",
+  "views",
+  "curtidas",
+  "comentarios",
+  "envios",
+  "titulo",
+  "pasta"
+ ],
+ "tiktok": [
+  [
+   "20261214223049",
+   "https://www.tiktok.com/@lanceseternoss/video/7719290809228594445?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   33,
+   14,
+   1,
+   0,
+   0,
+   "5 projetos grátis de IA na placa Nvidia",
+   "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia"
+  ],
+  [
+   "20261214150243",
+   "https://www.tiktok.com/@lanceseternoss/video/7719175175765363982?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   32,
+   2,
+   0,
+   0,
+   0,
+   "Estúdio de voz grátis no PC",
+   "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta"
+  ],
+  [
+   "20261214090652",
+   "https://www.tiktok.com/@lanceseternoss/video/7719083293311913246?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   33,
+   5,
+   0,
+   0,
+   0,
+   "5 grátis pra começar a segunda",
+   "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  ],
+  [
+   "20261213220308",
+   "https://www.tiktok.com/@lanceseternoss/video/7718912509347908878?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   30,
+   90,
+   0,
+   0,
+   0,
+   "5 grátis pra clipar o GTA 6",
+   "2026-11-17-5-programas-gratis-pra-editar-o-video-do-seu-jogo"
+  ],
+  [
+   "20261213160355",
+   "https://www.tiktok.com/@lanceseternoss/video/7718819947220094221?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   33,
+   1,
+   0,
+   0,
+   0,
+   "4 grátis e um assistente de contas",
+   "2026-11-23-5-coisas-que-a-ia-faz-por-voce-no-computador-contas-github"
+  ],
+  [
+   "20261213120214",
+   "https://www.tiktok.com/@lanceseternoss/video/7718757230153157901?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   33,
+   11,
+   0,
+   0,
+   0,
+   "5 grátis pro computador",
+   "2026-11-23-cinco-programas-em-alta-no-github-pro-seu-computador-produtividade"
+  ]
+ ]
+}
