@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-27 07:42",
+ "em": "2026-12-27 19:40",
  "leitura": "metricool_2026-12-27.json",
- "resumo": "23ª leitura sem post novo: o último Reel saiu em 14/12 às 19h31 (13 dias) e, desde ontem 19h39, os 6 Reels que restam somaram só +10 views e o TikTok +0. Os 3 Reels de 12/12 (ANDROID 391, PLACA 146, WINDOWS-DEVIA 146) já saíram da janela; restam 6, mediana 143, e em 1 semana ela fica vazia — publicar continua sendo o único gargalo.",
+ "resumo": "24ª leitura sem post novo e a 1ª com variação zero: os 6 Reels e os 6 TikToks têm exatamente os mesmos números da leitura das 07h40 (último post em 14/12 19h31, 13 dias). Amanhã de manhã saem da janela os 3 Reels de 13/12 (COMPUTADOR 398, KIT 145, CLIPE 136) e o painel fica com 3; sem publicar, não há mais o que aprender.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "13 dias sem Reel; a janela de 14 dias está esvaziando",
-   "evidencia": "Último Reel e TikTok em 14/12 19h31; nada no Metricool de 15/12 a 27/12 07h37. Hoje saíram da janela os 3 Reels de 12/12 (ANDROID 391, PLACA 146, DEVIA 146): de 9 para 6 Reels. De 26/12 19h39 para agora: +10 views somadas e +0 no TikTok.",
-   "acao": "Publicar já as pastas prontas, a 1ª entre 08h e 10h com dor de massa; até 28/12 sem post novo o painel perde mais Reels e não há o que medir."
+   "titulo": "Conta parada: 0 view nova em 12 h",
+   "evidencia": "De 27/12 07h40 para 19h38, os 6 Reels somaram +0 views, +0 salvos e +0 comentários (COMPUTADOR 398, PLACA 323, KIT 145, SEGUNDA 141, CLIPE 136, ESTUDIO 75); TikTok também +0 (123 no total). Nada no Metricool de 15/12 a 27/12 19h38. Ontem à noite ainda havia +10 views; agora parou.",
+   "acao": "Não há pasta pronta: os candidatos de 24/12 (TV, gastos, Claude, kits) estão como descartados por ficarem abaixo do corte de 56%. Decidir corte/exceção e publicar ao menos 1 Reel, entre 08h e 10h com dor de massa; na leitura de 28/12 07h40 a janela cai para 3 Reels."
   },
   {
    "tipo": "fazer_mais",
@@ -37,7 +37,7 @@
   {
    "tipo": "alerta",
    "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (6 vídeos, 1–90; só CLIPE passou de 20), 123 views no total contra mediana 143 no Instagram; +0 desde ontem à noite.",
+   "evidencia": "Mediana de 8 views por vídeo (6 vídeos, 1–90; só CLIPE passou de 20), 123 views no total contra mediana 143 no Instagram; +0 desde a leitura das 07h40.",
    "acao": "Manter como espelho sem esforço extra até o Instagram voltar a publicar; não mexer em roteiro por causa do TikTok."
   }
  ],
