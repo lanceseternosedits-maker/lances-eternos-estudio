@@ -2436,5 +2436,14 @@
   "pct_3s_melhores": "SEGUNDA 48,8 · GTA 45,8 · GOOGLE 44,2 · WINDOWS 44,1",
   "pct_3s_piores": "EDITAR 21,3 · DEVIA 27,6 · CLIPE 28,1 · SKILLS 28,9",
   "tiktok": "1–90 views (maioria 1–39), 0 curtidas/comentários"
+ },
+ "leitura_api_2026_12_28": {
+  "periodo": "14/12–28/12 (Instagram e TikTok)",
+  "nota": "Metricool só devolveu 3 Reels, todos de 14/12 (PLACA, ESTUDIO, SEGUNDA); nada publicado nem agendado desde então (getScheduledPosts 28/12–05/01 vazio). Sem dado novo; vale a leitura de 17/12.",
+  "top_views": "PLACA 323 · SEGUNDA 141 · ESTUDIO 75",
+  "pct_3s": "SEGUNDA 48,1 · PLACA 43,8 · ESTUDIO 36,5",
+  "salvos_envios": "PLACA 6/5 · ESTUDIO 3/0 · SEGUNDA 1/0",
+  "tiktok_views": "33 · 32 · 33 (0–14 interações)",
+  "rodada": "28/12: nenhum roteiro escrito; 4 rodadas seguidas (14/12, 17/12, 21/12, 24/12) sem nenhum candidato ≥56% e o Vitor não decidiu corte/exceção; grade vazia há 14 dias."
  }
 }
