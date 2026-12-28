@@ -1,14 +1,14 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-28 07:42",
+ "em": "2026-12-28 19:42",
  "leitura": "metricool_2026-12-28.json",
- "resumo": "25ª leitura sem post novo: saíram da janela os 3 Reels de 13/12 e sobraram só os 3 de 14/12 (PLACA 325, SEGUNDA 142, ESTUDIO 77), com +2, +1 e +2 views em 12 h. Conta parada há 14 dias; com 3 Reels não há aprendizado novo, só o que já estava firme: dor de massa no gancho e tema novo.",
+ "resumo": "26ª leitura sem post novo e nenhuma métrica mexeu em 12 h: os 3 Reels de 14/12 seguem em PLACA 325, SEGUNDA 142 e ESTUDIO 77, TikTok parado em 2–14 views. Conta parada há 14 dias; com 3 Reels não há aprendizado novo, só o que já estava firme: dor de massa no gancho e tema novo.",
  "itens": [
   {
    "tipo": "alerta",
    "titulo": "14 dias sem publicar: a janela ficou com 3 Reels",
-   "evidencia": "Último post em 14/12 19h31. De 27/12 19h38 para 28/12 07h40: PLACA 323→325, ESTUDIO 75→77, SEGUNDA 141→142; TikTok sem mudança (32–33 views). COMPUTADOR (398), KIT (145) e CLIPE (136) saíram da janela de 14 dias. Grade vazia até 31/12 e 4 rodadas seguidas sem candidato acima de 56%.",
-   "acao": "Decidir corte/exceção do filtro de chance e publicar ao menos 1 Reel de tema novo com dor de massa; sem post, a próxima leitura (15/12 em diante) fica vazia."
+   "evidencia": "Último post em 14/12 19h31. De 28/12 07h40 para 19h40: nenhuma mudança (PLACA 325, ESTUDIO 77, SEGUNDA 142; TikTok 14/2/5). Os Reels já pararam de crescer. Grade vazia até 31/12.",
+   "acao": "Publicar ao menos 1 Reel de tema novo com dor de massa; a partir da leitura de 29/12 os Reels de 14/12 saem da janela e o painel fica vazio."
   },
   {
    "tipo": "fazer_mais",
