@@ -1,44 +1,44 @@
 {
  "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
- "em": "2026-12-27 19:40",
- "leitura": "metricool_2026-12-27.json",
- "resumo": "24ª leitura sem post novo e a 1ª com variação zero: os 6 Reels e os 6 TikToks têm exatamente os mesmos números da leitura das 07h40 (último post em 14/12 19h31, 13 dias). Amanhã de manhã saem da janela os 3 Reels de 13/12 (COMPUTADOR 398, KIT 145, CLIPE 136) e o painel fica com 3; sem publicar, não há mais o que aprender.",
+ "em": "2026-12-28 07:42",
+ "leitura": "metricool_2026-12-28.json",
+ "resumo": "25ª leitura sem post novo: saíram da janela os 3 Reels de 13/12 e sobraram só os 3 de 14/12 (PLACA 325, SEGUNDA 142, ESTUDIO 77), com +2, +1 e +2 views em 12 h. Conta parada há 14 dias; com 3 Reels não há aprendizado novo, só o que já estava firme: dor de massa no gancho e tema novo.",
  "itens": [
   {
    "tipo": "alerta",
-   "titulo": "Conta parada: 0 view nova em 12 h",
-   "evidencia": "De 27/12 07h40 para 19h38, os 6 Reels somaram +0 views, +0 salvos e +0 comentários (COMPUTADOR 398, PLACA 323, KIT 145, SEGUNDA 141, CLIPE 136, ESTUDIO 75); TikTok também +0 (123 no total). Nada no Metricool de 15/12 a 27/12 19h38. Ontem à noite ainda havia +10 views; agora parou.",
-   "acao": "Não há pasta pronta: os candidatos de 24/12 (TV, gastos, Claude, kits) estão como descartados por ficarem abaixo do corte de 56%. Decidir corte/exceção e publicar ao menos 1 Reel, entre 08h e 10h com dor de massa; na leitura de 28/12 07h40 a janela cai para 3 Reels."
+   "titulo": "14 dias sem publicar: a janela ficou com 3 Reels",
+   "evidencia": "Último post em 14/12 19h31. De 27/12 19h38 para 28/12 07h40: PLACA 323→325, ESTUDIO 75→77, SEGUNDA 141→142; TikTok sem mudança (32–33 views). COMPUTADOR (398), KIT (145) e CLIPE (136) saíram da janela de 14 dias. Grade vazia até 31/12 e 4 rodadas seguidas sem candidato acima de 56%.",
+   "acao": "Decidir corte/exceção do filtro de chance e publicar ao menos 1 Reel de tema novo com dor de massa; sem post, a próxima leitura (15/12 em diante) fica vazia."
   },
   {
    "tipo": "fazer_mais",
-   "titulo": "Dor de massa no gancho segue sendo o que funciona",
-   "evidencia": "Os 2 Reels acima de 300 na janela têm incômodo de todo mundo: COMPUTADOR (\"Você ainda paga por programa?\") 398 views, 11 salvos (3,2%)/5 envios; PLACA 14/12 (\"Você paga mensalidade de IA?\") 323, 6 salvos/5 envios. Os outros 4 ficaram entre 75 e 145. O ANDROID (391, YouTube sem anúncio), que saiu da janela hoje, seguia o mesmo padrão.",
-   "acao": "1ª frase com incômodo de massa (mensalidade, propaganda, programa pago) e marca grande ou objeto de casa no 1º quadro; nada de dor de nicho."
-  },
-  {
-   "tipo": "testar",
-   "titulo": "Horário: manhã ainda na frente, mas a amostra encolheu",
-   "evidencia": "Com 2 Reels por faixa: manhã 270 views de mediana (45,6% passam dos 3 s), noite 230 (35,3%), tarde 110 (34,2%, mas salvar 3,6%). A noite subiu só por causa do PLACA 19h31 (323); com os 3 de 12/12 fora, é cedo para cravar.",
-   "acao": "Manter os temas mais fortes entre 08h e 10h e usar a noite só para tema já testado; reavaliar quando houver 3+ Reels novos por faixa."
+   "titulo": "Dor de massa + objeto de casa segue no topo",
+   "evidencia": "PLACA (\"Você paga mensalidade de IA?\") 325 views, 6 salvos (2,2%) e 5 envios: 2,3× a mediana de 142. Nas leituras anteriores o mesmo padrão deu COMPUTADOR 398 e ANDROID 391; ESTUDIO (\"Você paga locutor?\", dor de nicho) ficou em 77.",
+   "acao": "1ª frase com incômodo que todo mundo tem (mensalidade, propaganda, programa pago) e marca grande ou objeto de casa no 1º quadro."
   },
   {
    "tipo": "corrigir",
-   "titulo": "Gancho e retenção ainda baixos",
-   "evidencia": "Mediana de 39,75% passa dos 3 s (era 41,5% com os 9 Reels); piores CLIPE 26,9% e KIT 31,8%. Quem fica vê ~22% do vídeo; COMPUTADOR, SEGUNDA e PLACA têm 7,2–8,9 s de tempo médio contra 3,8 s do CLIPE.",
-   "acao": "Abrir com pergunta/conflito na 1ª frase e mostrar o item nº 5 já no 2º segundo; nunca abrir com elogio genérico."
+   "titulo": "Gancho abaixo da metade",
+   "evidencia": "Mediana de 43,9% passa dos 3 s (SEGUNDA 48,5% · PLACA 43,9% · ESTUDIO 38,5%); quem fica vê ~22% do vídeo. Referência de nov.: APPLE/PLAY 52%+, MOBILE 59%.",
+   "acao": "Mostrar o objeto/marca e o conflito no 1º segundo e o item nº 5 já no 2º; nada de abertura genérica."
   },
   {
    "tipo": "alerta",
-   "titulo": "Repetir programa/tema não paga",
-   "evidencia": "SEGUNDA (programas repetidos do DEVIA) 141 views e 1 salvo; CLIPE 136 com 0 salvos; ESTUDIO (Kokoro/whisper.cpp, repetidos no PLACA e KIT) 75. PLACA 14/12 só passou de 300 pelo gancho \"mensalidade\".",
-   "acao": "Nada de programa repetido em 14 dias; se repetir tema, só com gancho claramente melhor."
+   "titulo": "Tema repetido não paga",
+   "evidencia": "SEGUNDA reaproveitou programas do DEVIA e fez 142 views com 1 salvo, mesmo com o melhor gancho da janela (48,5%). Foi a 5ª falha de tema repetido em dezembro (SKILLS 95, EDITAR 108, DEVIA 135, CLIPE 136).",
+   "acao": "Nenhum tema ou programa já usado nos últimos 14 dias; ganho de gancho não compensa tema batido."
+  },
+  {
+   "tipo": "testar",
+   "titulo": "Comentário segue fraco",
+   "evidencia": "Salvar 2,2% do alcance contra 0,8% de comentário; cada Reel da janela teve 1 comentário só.",
+   "acao": "Pergunta de vida concreta na ponte da nº 3 (\"qual desses você usaria hoje?\") junto do CTA do meio."
   },
   {
    "tipo": "alerta",
-   "titulo": "TikTok travado",
-   "evidencia": "Mediana de 8 views por vídeo (6 vídeos, 1–90; só CLIPE passou de 20), 123 views no total contra mediana 143 no Instagram; +0 desde a leitura das 07h40.",
-   "acao": "Manter como espelho sem esforço extra até o Instagram voltar a publicar; não mexer em roteiro por causa do TikTok."
+   "titulo": "TikTok sem tração",
+   "evidencia": "3 vídeos com 2–14 views (mediana 5) contra 142 no Instagram; nenhum comentário ou envio.",
+   "acao": "Seguir postando o mesmo vídeo sem esforço extra; prioridade é voltar a publicar no Instagram."
   }
  ],
  "semanas": [

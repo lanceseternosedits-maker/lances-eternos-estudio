@@ -1,0 +1,111 @@
+{
+ "lido_em": "2026-12-28 07:40",
+ "periodo": [
+  "2026-12-14",
+  "2026-12-28"
+ ],
+ "instagram_campos": [
+  "data_utc",
+  "url",
+  "views",
+  "alcance",
+  "curtidas",
+  "comentarios",
+  "salvamentos",
+  "envios",
+  "tempo_medio_s",
+  "taxa_3s",
+  "titulo",
+  "pasta"
+ ],
+ "instagram": [
+  [
+   "20261214223112",
+   "https://www.instagram.com/reel/Dg8h_XFRa7l/",
+   325,
+   277,
+   7,
+   1,
+   6,
+   5,
+   7.177,
+   43.9,
+   "5 projetos grátis de IA na placa Nvidia",
+   "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia"
+  ],
+  [
+   "20261214151052",
+   "https://www.instagram.com/reel/Dg7vNPTqw3y/",
+   77,
+   66,
+   2,
+   1,
+   3,
+   0,
+   12.169,
+   38.5,
+   "Estúdio de voz grátis no PC",
+   "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta"
+  ],
+  [
+   "20261214090846",
+   "https://www.instagram.com/reel/Dg7F9J7sZn3/",
+   142,
+   127,
+   3,
+   1,
+   1,
+   0,
+   7.456,
+   48.5,
+   "5 grátis pra começar a segunda",
+   "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  ]
+ ],
+ "tiktok_campos": [
+  "data_utc",
+  "url",
+  "duracao_s",
+  "views",
+  "curtidas",
+  "comentarios",
+  "envios",
+  "titulo",
+  "pasta"
+ ],
+ "tiktok": [
+  [
+   "20261214223049",
+   "https://www.tiktok.com/@lanceseternoss/video/7719290809228594445?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   33,
+   14,
+   1,
+   0,
+   0,
+   "5 projetos grátis de IA na placa Nvidia",
+   "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia"
+  ],
+  [
+   "20261214150243",
+   "https://www.tiktok.com/@lanceseternoss/video/7719175175765363982?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   32,
+   2,
+   0,
+   0,
+   0,
+   "Estúdio de voz grátis no PC",
+   "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta"
+  ],
+  [
+   "20261214090652",
+   "https://www.tiktok.com/@lanceseternoss/video/7719083293311913246?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c",
+   33,
+   5,
+   0,
+   0,
+   0,
+   "5 grátis pra começar a segunda",
+   "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
+  ]
+ ]
+}
