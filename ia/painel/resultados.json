@@ -1,145 +1,28 @@
 {
- "gerado_em": "2026-12-28 19:39",
- "leitura": "metricool_2026-12-28.json",
- "lido_em": "2026-12-28 19:40",
+ "gerado_em": "2026-12-29 07:39",
+ "leitura": "metricool_2026-12-29.json",
+ "lido_em": "2026-12-29 07:45",
  "periodo": [
-  "2026-12-14",
-  "2026-12-28"
+  "2026-12-15",
+  "2026-12-29"
  ],
  "totais": {
-  "reels_medidos": 3,
-  "views_ig": 544,
-  "alcance_ig": 470,
-  "salvamentos": 10,
-  "envios": 5,
-  "comentarios": 3,
-  "mediana_views_ig": 142,
-  "views_tiktok_video": 21,
-  "mediana_tiktok_video": 5,
+  "reels_medidos": 0,
+  "views_ig": 0,
+  "alcance_ig": 0,
+  "salvamentos": 0,
+  "envios": 0,
+  "comentarios": 0,
+  "mediana_views_ig": 1,
+  "views_tiktok_video": 0,
+  "mediana_tiktok_video": null,
   "mediana_tiktok_fotos": null
  },
- "reels": [
-  {
-   "pasta": "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia",
-   "titulo": "5 projetos grátis de IA na placa Nvidia",
-   "url": "https://www.instagram.com/reel/Dg8h_XFRa7l/",
-   "quando": "2026-12-14 19:31",
-   "faixa": "noite (18h+)",
-   "categoria": "novidade",
-   "formato": "contagem (formato 3)",
-   "views": 325,
-   "alcance": 277,
-   "curtidas": 7,
-   "comentarios": 1,
-   "salvamentos": 6,
-   "envios": 5,
-   "tempo_medio_s": 7.177,
-   "duracao_s": 33.1,
-   "assistido_pct": 21.7,
-   "passou_3s_pct": 43.9,
-   "salvar_pct": 2.2,
-   "enviar_pct": 1.8,
-   "comentar_pct": 0.4,
-   "tiktok_views": 14,
-   "vs_mediana": 2.3
-  },
-  {
-   "pasta": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido",
-   "titulo": "5 grátis pra começar a segunda",
-   "url": "https://www.instagram.com/reel/Dg7F9J7sZn3/",
-   "quando": "2026-12-14 06:08",
-   "faixa": "manhã (6–11h)",
-   "categoria": "novidade",
-   "formato": "contagem (formato 3)",
-   "views": 142,
-   "alcance": 127,
-   "curtidas": 3,
-   "comentarios": 1,
-   "salvamentos": 1,
-   "envios": 0,
-   "tempo_medio_s": 7.456,
-   "duracao_s": 33.9,
-   "assistido_pct": 22.0,
-   "passou_3s_pct": 48.5,
-   "salvar_pct": 0.8,
-   "enviar_pct": 0.0,
-   "comentar_pct": 0.8,
-   "tiktok_views": 5,
-   "vs_mediana": 1.0
-  },
-  {
-   "pasta": "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta",
-   "titulo": "Estúdio de voz grátis no PC",
-   "url": "https://www.instagram.com/reel/Dg7vNPTqw3y/",
-   "quando": "2026-12-14 12:10",
-   "faixa": "tarde (12–17h)",
-   "categoria": "novidade",
-   "formato": "contagem (formato 3)",
-   "views": 77,
-   "alcance": 66,
-   "curtidas": 2,
-   "comentarios": 1,
-   "salvamentos": 3,
-   "envios": 0,
-   "tempo_medio_s": 12.169,
-   "duracao_s": 32.7,
-   "assistido_pct": 37.2,
-   "passou_3s_pct": 38.5,
-   "salvar_pct": 4.5,
-   "enviar_pct": 0.0,
-   "comentar_pct": 1.5,
-   "tiktok_views": 2,
-   "vs_mediana": 0.5
-  }
- ],
- "por_formato": [
-  {
-   "nome": "contagem (formato 3)",
-   "n": 3,
-   "mediana_views": 142,
-   "salvar_pct": 2.2,
-   "passou_3s_pct": 43.9
-  }
- ],
- "por_categoria": [
-  {
-   "nome": "novidade",
-   "n": 3,
-   "mediana_views": 142,
-   "salvar_pct": 2.2,
-   "passou_3s_pct": 43.9
-  }
- ],
- "por_faixa": [
-  {
-   "nome": "noite (18h+)",
-   "n": 1,
-   "mediana_views": 325,
-   "salvar_pct": 2.2,
-   "passou_3s_pct": 43.9
-  },
-  {
-   "nome": "manhã (6–11h)",
-   "n": 1,
-   "mediana_views": 142,
-   "salvar_pct": 0.8,
-   "passou_3s_pct": 48.5
-  },
-  {
-   "nome": "tarde (12–17h)",
-   "n": 1,
-   "mediana_views": 77,
-   "salvar_pct": 4.5,
-   "passou_3s_pct": 38.5
-  }
- ],
- "insights_auto": [
-  "Melhor Reel: 5 projetos grátis de IA na placa Nvidia com 325 views (2,3× a mediana); salvamento 2,2% e envio 1,8% do alcance.",
-  "Gancho: só 43,9% (mediana) passa dos 3 primeiros segundos. Mais da metade sai antes do 1º item: o 1º quadro e a 1ª frase precisam de conflito.",
-  "Retenção: quem fica assiste em média 22% do vídeo. O CTA do meio (na nº 3) pega mais gente que o do fim.",
-  "O público salva (2,2% do alcance) mais do que comenta (0,8%). Conteúdo útil funciona; o comentário ainda é o ponto fraco.",
-  "TikTok travado: mediana de 5 views por vídeo contra 142 no Instagram."
- ],
+ "reels": [],
+ "por_formato": [],
+ "por_categoria": [],
+ "por_faixa": [],
+ "insights_auto": [],
  "semana_x_semana": {
   "semanas": [
    {
@@ -165,7 +48,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.0,
     "passou_3s_pct": 45.6,
-    "idade_mediana_dias": 52.7,
+    "idade_mediana_dias": 53.2,
     "top": [
      {
       "titulo": "5 projetos pra TV e celular",
@@ -217,7 +100,7 @@
     "enviar_pct": 0.6,
     "comentar_pct": 0.9,
     "passou_3s_pct": 44.7,
-    "idade_mediana_dias": 48.4,
+    "idade_mediana_dias": 48.9,
     "top": [
      {
       "titulo": "10 estilos de animação",
@@ -273,7 +156,7 @@
     "enviar_pct": 0.0,
     "comentar_pct": 1.3,
     "passou_3s_pct": 44.349999999999994,
-    "idade_mediana_dias": 40.8,
+    "idade_mediana_dias": 41.3,
     "top": [
      {
       "titulo": "TV sem propaganda",
@@ -321,7 +204,7 @@
     "enviar_pct": 0.9,
     "comentar_pct": 1.3,
     "passou_3s_pct": 41.5,
-    "idade_mediana_dias": 16.3,
+    "idade_mediana_dias": 16.8,
     "top": [
      {
       "titulo": "5 programas pro Windows limpo",
@@ -476,24 +359,5 @@
    }
   ]
  },
- "tiktok": [
-  {
-   "titulo": "5 projetos grátis de IA na placa Nvidia",
-   "views": 14,
-   "foto": false,
-   "pasta": "2026-11-23-esses-5-projetos-gratis-em-alta-no-github-rodam-ia-na-sua-placa-nvidia"
-  },
-  {
-   "titulo": "Estúdio de voz grátis no PC",
-   "views": 2,
-   "foto": false,
-   "pasta": "2026-11-23-um-estudio-de-voz-gratis-no-seu-computador-5-programas-em-alta"
-  },
-  {
-   "titulo": "5 grátis pra começar a segunda",
-   "views": 5,
-   "foto": false,
-   "pasta": "2026-11-23-5-programas-gratis-pra-comecar-a-segunda-mais-rapido"
-  }
- ]
+ "tiktok": []
 }
