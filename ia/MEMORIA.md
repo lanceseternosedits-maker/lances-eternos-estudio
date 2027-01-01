@@ -2,6 +2,11 @@
 
 Toda sessão nova do painel lê este arquivo junto com o CLAUDE.md. Ele guarda o que está **em andamento** e o que **depende do Vitor**; as regras permanentes ficam no CLAUDE.md e no AGENTE.md, e a história completa no `git log`. Ao fim de cada dia (ou ao trocar de conversa), a sessão atualiza este arquivo: apaga o que terminou e anota o que ficou pendente. Máximo ~60 linhas.
 
+## ⛔ Operação encerrada (Vitor, 01/01/2027: "Encerrar a operacao")
+- As 4 rotinas do IA em 60s foram **pausadas**, não apagadas: turno da madrugada (trig_012KFtKmvhz14D6Cx5MBArXX), caçador (trig_01QyH3VyET5UTTkQZtaX8is5), produção seg/qui (trig_01MUv2TjDYcQP8Y5Uhw3jqbW) e analista (trig_01WfTRmmytQYiA2TZXpNqBhY). Para voltar: reativar (enabled=true).
+- Último post: 14/12. Estado na pausa: fila vazia (0 roteiros ≥ 56% desde 14/12), Gemini sem crédito (402).
+- Continua no ar (não é rotina da Claude): Worker `painel-iaem60s` (painel, robô de comentários a cada 10 min, webhook da Kiwify, iaem60s.com). Desligar só por ordem do Vitor.
+
 ## Como trabalhamos (Vitor, 09/11)
 - Uma conversa do painel por dia (ou por semana); a anterior continua no app para consulta. Trabalho pesado (vídeo, landing, produto) vai para sessão nova e curta; o painel só orquestra.
 - Sessões filhas abertas: produção `session_01Q8XwFp4PbQRk1Sr59ew9Br` (turno da madrugada 01:13 acorda ela), produto Estúdio de Reels `session_01Q8XwFoaqQJd2NFNhsrcEXt`.
