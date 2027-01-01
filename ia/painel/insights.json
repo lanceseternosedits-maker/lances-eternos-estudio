@@ -1,13 +1,13 @@
 {
   "_como_preencher": "o agente analista reescreve a cada leitura (2x por dia): no máximo 6 itens, cada um com o número que prova e uma ação concreta para a produção. tipo: fazer_mais | corrigir | testar | alerta",
-  "em": "2026-12-31 19:37",
-  "leitura": "metricool_2026-12-31.json",
-  "resumo": "Leitura de 31/12 19:37 segue vazia: 0 Reels e 0 TikToks em 17–31/12, último post em 14/12 (17 dias parado); nada mudou desde a de 31/12 07:40. Sem dado novo; valem os aprendizados firmes de dezembro: tema novo, marca grande/objeto de casa e incômodo concreto no 1º segundo.",
+  "em": "2027-01-01 07:38",
+  "leitura": "metricool_2027-01-01.json",
+  "resumo": "Leitura de 01/01 07:38 segue vazia: 0 Reels e 0 TikToks em 18/12–01/01, último post em 14/12 (18 dias parado); nada mudou desde a de 31/12 19:37. Sem dado novo; valem os aprendizados firmes de dezembro: tema novo, marca grande/objeto de casa e incômodo concreto no 1º segundo.",
   "itens": [
     {
       "tipo": "alerta",
-      "titulo": "17 dias sem publicar: painel sem Reels",
-      "evidencia": "Último post em 14/12 19h31. Leituras de 30/12 19:40, 31/12 07:40 e 31/12 19:37 (17/12–31/12): 0 Reels e 0 TikToks. Na última leitura com dado (28/12) os 3 de 14/12 pararam em PLACA 325, SEGUNDA 142 e ESTUDIO 77.",
+      "titulo": "18 dias sem publicar: painel sem Reels",
+      "evidencia": "Último post em 14/12 19h31. Leituras de 31/12 07:40, 31/12 19:37 e 01/01 07:38 (18/12–01/01): 0 Reels e 0 TikToks. Na última leitura com dado (28/12) os 3 de 14/12 pararam em PLACA 325, SEGUNDA 142 e ESTUDIO 77.",
       "acao": "Publicar ao menos 1 Reel de tema novo com dor de massa; sem post, as próximas leituras seguem vazias e não há o que medir."
     },
     {
