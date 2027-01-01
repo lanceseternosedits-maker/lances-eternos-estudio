@@ -5,7 +5,7 @@ Toda sessão nova do painel lê este arquivo junto com o CLAUDE.md. Ele guarda o
 ## ⛔ Operação encerrada (Vitor, 01/01/2027: "Encerrar a operacao")
 - As 4 rotinas do IA em 60s foram **pausadas**, não apagadas: turno da madrugada (trig_012KFtKmvhz14D6Cx5MBArXX), caçador (trig_01QyH3VyET5UTTkQZtaX8is5), produção seg/qui (trig_01MUv2TjDYcQP8Y5Uhw3jqbW) e analista (trig_01WfTRmmytQYiA2TZXpNqBhY). Para voltar: reativar (enabled=true).
 - Último post: 14/12. Estado na pausa: fila vazia (0 roteiros ≥ 56% desde 14/12), Gemini sem crédito (402).
-- Continua no ar (não é rotina da Claude): Worker `painel-iaem60s` (painel, robô de comentários a cada 10 min, webhook da Kiwify, iaem60s.com). Desligar só por ordem do Vitor.
+- Robô desligado (Vitor, 01/01: "Desligar"): `config.pausado = 1` no D1 e o cron `*/5 * * * *` do Worker `painel-iaem60s` removido (sem robô de comentários, sem 🔔 de pendentes). Para religar: `pausado = 0` e recolocar o cron (PUT .../workers/scripts/painel-iaem60s/schedules com `[{"cron":"*/5 * * * *"}]`). O site continua respondendo (painel só leitura, iaem60s.com, /kit e webhook da Kiwify).
 
 ## Como trabalhamos (Vitor, 09/11)
 - Uma conversa do painel por dia (ou por semana); a anterior continua no app para consulta. Trabalho pesado (vídeo, landing, produto) vai para sessão nova e curta; o painel só orquestra.
